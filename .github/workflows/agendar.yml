@@ -1,0 +1,26 @@
+name: Agendar Instagram (Buffer)
+on:
+  schedule: [{ cron: '17 * * * *' }]   # de hora em hora (UTC)
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: agendar-instagram, cancel-in-progress: false }
+jobs:
+  agendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Agendar no Buffer e conferir publicações
+        env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          BUFFER_ORG: ${{ vars.BUFFER_ORG }}
+          BUFFER_CANAL: ${{ vars.BUFFER_CANAL }}
+          MIDIA_BASE: https://coinpilotgestao-lab.github.io/coinpilot-midia/midia
+        run: node publicador/buffer.mjs
+      - name: Registrar estado da fila
+        if: always()
+        run: |
+          git config user.name "coinpilot-agendador"; git config user.email "agendador@users.noreply.github.com"
+          git add conteudo/fila.json relatorios/ultima_execucao.json && git commit -m "fila: $(date -u +%F_%H%M)" && git push || echo "nada novo"

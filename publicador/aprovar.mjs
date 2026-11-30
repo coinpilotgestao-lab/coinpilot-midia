@@ -1,0 +1,50 @@
+// Registro das decisões do PROPRIETÁRIO sobre cada conteúdo. Só é executado depois de uma mensagem explícita dele
+// (aprovação ou pedido de ajuste), nunca por iniciativa da automação. Uso:
+//   node publicador/aprovar.mjs status
+//   node publicador/aprovar.mjs aprovar  --por "Donelli, chat 30/11 15:02" <id> [<id> ...]
+//   node publicador/aprovar.mjs ajustes  --nota "trocar a capa" <id> [<id> ...]
+//   node publicador/aprovar.mjs revogar  <id> [<id> ...]
+import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { aprovacaoValida, hashItem, lerAprovacoes } from './aprovacao.mjs';
+import { validarItem } from './validar.mjs';
+
+const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const FILA = resolve(RAIZ, 'conteudo/fila.json');
+const APROV = resolve(RAIZ, 'conteudo/aprovacoes.json');
+const MIDIA = resolve(RAIZ, 'midia');
+const fila = JSON.parse(readFileSync(FILA, 'utf8'));
+const aprov = lerAprovacoes(APROV);
+const [cmd, ...resto] = process.argv.slice(2);
+const opc = (n) => { const i = resto.indexOf(n); if (i < 0) return undefined; const v = resto[i + 1]; resto.splice(i, 2); return v; };
+const por = opc('--por'); const nota = opc('--nota');
+const porId = new Map(fila.itens.map((i) => [i.id, i]));
+const agora = new Date().toISOString();
+
+if (cmd === 'status') {
+  for (const it of fila.itens) console.log(`${it.estado.padEnd(21)} ${aprovacaoValida(it, aprov, MIDIA) ? 'OK ' : '-- '} ${it.id}`);
+} else if (['aprovar', 'ajustes', 'revogar'].includes(cmd)) {
+  if (cmd === 'aprovar' && !por) throw new Error('informe --por (quem aprovou e onde)');
+  if (!resto.length) throw new Error('informe os ids');
+  for (const id of resto) {
+    const it = porId.get(id);
+    if (!it) throw new Error(`id não existe na fila: ${id}`);
+    if (it.estado === 'publicado') { console.log('já publicado, sem mudança:', id); continue; }
+    if (cmd === 'aprovar') {
+      const e = validarItem(it, MIDIA);
+      if (e.length) { console.log('NÃO aprovado (falha na validação):', id, e.join('; ')); continue; }
+      aprov.itens[id] = { hash: hashItem(it, MIDIA), por, aprovado_em: agora };
+      it.estado = it.buffer_id ? 'agendado' : 'aprovado'; delete it.nota_ajuste;
+    } else {
+      delete aprov.itens[id];
+      it.estado = cmd === 'ajustes' ? 'ajustes_solicitados' : 'aguardando_aprovacao';
+      if (nota) it.nota_ajuste = nota;
+    }
+    console.log(cmd, id, '->', it.estado);
+  }
+  writeFileSync(APROV, JSON.stringify(aprov, null, 1));
+  writeFileSync(FILA, JSON.stringify(fila, null, 1));
+} else {
+  console.log('comandos: status | aprovar --por "..." <ids> | ajustes --nota "..." <ids> | revogar <ids>');
+}

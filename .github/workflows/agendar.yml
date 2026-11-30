@@ -2,6 +2,7 @@ name: Agendar Instagram (Buffer)
 on:
   schedule: [{ cron: '17 * * * *' }]   # de hora em hora (UTC)
   workflow_dispatch: {}
+  push: { paths: ['conteudo/**', 'publicador/**'] }   # aprovação nova ou revogada vale na hora
 permissions: { contents: write }
 concurrency: { group: agendar-instagram, cancel-in-progress: false }
 jobs:

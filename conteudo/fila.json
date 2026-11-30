@@ -18,6 +18,40 @@
    "link": "https://www.instagram.com/stories/coinpilotbr/4041688710786104624"
   },
   {
+   "id": "2026-12-01_reel1_r01_despertador_inimigo",
+   "tipo": "reel",
+   "tema": "r01_despertador_inimigo",
+   "data": "2026-11-30T22:00:00.000Z",
+   "arquivos": [
+    "2026-12-01_reel1_r01_despertador_inimigo.mp4"
+   ],
+   "legenda": "O despertador inimigo. ⏰😅\n\nCom a CoinPilot, a coleta diária roda sozinha no horário programado (com o computador ligado e o Chrome aberto). Se o Chrome estiver fechado nessa hora, ela acontece assim que você abrir, no mesmo dia.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #rotina #automacao",
+   "capa_s": 4.8,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo B",
+    "tema": "acordar atrasado, quase correr para o computador e lembrar que a coleta diária já está programada",
+    "objetivo": "humor de identificação + demonstração real das condições da coleta automática",
+    "duracao": "47 s",
+    "ideia": "despertador tocando e o Pilot desligando ainda deitado",
+    "estrutura": "curta de animação em 6 cenas com virada cômica e fecho de piada",
+    "roteiro": [
+     "MEU DEUS! Esqueci das minhas moedas!",
+     "Peraí... Ah, é verdade! Eu assinei a CoinPilot!",
+     "Ufa! Minha coleta diária já está programada!",
+     "Com a CoinPilot, a coleta diária roda sozinha no horário programado, com o computador ligado e o Chrome aberto.",
+     "Se o Chrome estiver fechado nessa hora, ela acontece assim que você abrir, no mesmo dia.",
+     "Agora sim... mais cinco minutinhos.",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V01",
+   "titulo": "O despertador inimigo",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
+  },
+  {
    "id": "2026-12-01_img1_planos_comparativo",
    "tipo": "carrossel",
    "tema": "planos_comparativo",
@@ -138,43 +172,6 @@
    "estado": "substituido",
    "linha": "direcao_criativa_v2",
    "substituido_por": "2026-12-01_reel1_r01_despertador_inimigo"
-  },
-  {
-   "id": "2026-12-01_reel1_r01_despertador_inimigo",
-   "tipo": "reel",
-   "tema": "r01_despertador_inimigo",
-   "data": "2026-11-30T22:00:00.000Z",
-   "arquivos": [
-    "2026-12-01_reel1_r01_despertador_inimigo.mp4"
-   ],
-   "legenda": "O despertador inimigo. ⏰😅\n\nCom a CoinPilot, a coleta diária roda sozinha no horário programado (com o computador ligado e o Chrome aberto). Se o Chrome estiver fechado nessa hora, ela acontece assim que você abrir, no mesmo dia.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #rotina #automacao",
-   "capa_s": 4.8,
-   "ficha": {
-    "serie": "As aventuras do Pilot",
-    "formato": "Reel tipo B",
-    "tema": "acordar atrasado, quase correr para o computador e lembrar que a coleta diária já está programada",
-    "objetivo": "humor de identificação + demonstração real das condições da coleta automática",
-    "duracao": "47 s",
-    "ideia": "despertador tocando e o Pilot desligando ainda deitado",
-    "estrutura": "curta de animação em 6 cenas com virada cômica e fecho de piada",
-    "roteiro": [
-     "MEU DEUS! Esqueci das minhas moedas!",
-     "Peraí... Ah, é verdade! Eu assinei a CoinPilot!",
-     "Ufa! Minha coleta diária já está programada!",
-     "Com a CoinPilot, a coleta diária roda sozinha no horário programado, com o computador ligado e o Chrome aberto.",
-     "Se o Chrome estiver fechado nessa hora, ela acontece assim que você abrir, no mesmo dia.",
-     "Agora sim... mais cinco minutinhos.",
-     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
-    ]
-   },
-   "estado": "agendado",
-   "linha": "direcao_criativa_v2",
-   "codigo": "V01",
-   "titulo": "O despertador inimigo",
-   "enviado_chat": "2026-11-30T21:25:46.486Z",
-   "buffer_id": "6b0deae645b218e42c42be30",
-   "chave": "9a5a41f0809ddbff",
-   "agendado_em": "2026-11-30T21:30:14.703Z"
   },
   {
    "id": "2026-12-01_img2_standard_8h",

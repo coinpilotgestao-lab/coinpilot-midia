@@ -12,7 +12,7 @@ export const STATUS = ['aguardando_aprovacao', 'ajustes_solicitados', 'aprovado'
 
 export function hashItem(it, raizMidia) {
   const h = createHash('sha256');
-  h.update(JSON.stringify([it.id, it.tipo, new Date(it.data).toISOString(), it.legenda || '', it.alt || '', it.capa_s ?? null, it.rede || 'instagram']));
+  h.update(JSON.stringify([it.id, it.tipo, it.data ? new Date(it.data).toISOString() : null, it.legenda || '', it.alt || '', it.capa_s ?? null, it.rede || 'instagram']));
   for (const a of it.arquivos || []) {
     const f = resolve(raizMidia, a);
     h.update(`|${a}|`);

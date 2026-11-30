@@ -1,0 +1,45 @@
+{
+ "nota": "Conteúdos fora do Buffer que também precisam da aprovação do proprietário (correção de legenda já publicada, materiais de parceiros). Mesma regra: aprovação presa ao hash.",
+ "itens": [
+  {
+   "id": "correcao_legenda_conheca_coinpilot",
+   "grupo": "Correção de publicação já no ar",
+   "tipo": "legenda",
+   "titulo": "Carrossel 'Conheça a CoinPilot' (publicado em 30/11): texto a acrescentar ao fim da legenda",
+   "texto": "Atualização: no Standard, o check-in e as moedas diárias rodam sozinhos todo dia às 8h (1 conta incluída). Resgate de moedas complementares, tarefas, quiz, agenda do seu jeito e segurança avançada são do Premium (2 contas). Compare em coinpilot.com.br.",
+   "arquivos": []
+  },
+  {
+   "id": "parceiros_banner_divulgacao",
+   "grupo": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+   "tipo": "material",
+   "titulo": "Banner de divulgação dos parceiros",
+   "texto": "Banner de divulgação para os parceiros (recursos exclusivos marcados como Premium).",
+   "arquivos": ["revisao/parceiros/banner_parceiros.png"]
+  },
+  {
+   "id": "parceiros_convite_oficial",
+   "grupo": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+   "tipo": "material",
+   "titulo": "Convite Parceiro Oficial",
+   "texto": "Convite enviado a quem vira Parceiro Oficial.",
+   "arquivos": ["revisao/parceiros/convite_parceiro.png"]
+  },
+  {
+   "id": "parceiros_video_oficial",
+   "grupo": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+   "tipo": "material",
+   "titulo": "Vídeo oficial (versão WhatsApp; a versão Alta Qualidade é o mesmo vídeo em qualidade maior)",
+   "texto": "Vídeo oficial com os planos novos (3 min 1 s).",
+   "arquivos": ["revisao/parceiros/video_oficial_whatsapp.mp4"]
+  },
+  {
+   "id": "parceiros_guia_pdf",
+   "grupo": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+   "tipo": "material",
+   "titulo": "Guia do Parceiro e Afiliado (PDF)",
+   "texto": "Guia do parceiro com regras, comissões e os planos novos.",
+   "arquivos": ["revisao/parceiros/guia_parceiro.pdf"]
+  }
+ ]
+}

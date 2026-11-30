@@ -4,7 +4,7 @@
 //   node publicador/aprovar.mjs aprovar  --por "Donelli, chat 30/11 15:02" <id> [<id> ...]
 //   node publicador/aprovar.mjs ajustes  --nota "trocar a capa" <id> [<id> ...]
 //   node publicador/aprovar.mjs revogar  <id> [<id> ...]
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aprovacaoValida, hashItem, lerAprovacoes } from './aprovacao.mjs';
@@ -20,9 +20,15 @@ const [cmd, ...resto] = process.argv.slice(2);
 const opc = (n) => { const i = resto.indexOf(n); if (i < 0) return undefined; const v = resto[i + 1]; resto.splice(i, 2); return v; };
 const por = opc('--por'); const nota = opc('--nota');
 const porId = new Map(fila.itens.map((i) => [i.id, i]));
+// materiais fora do Buffer (correção de legenda, parceiros): arquivos relativos à raiz do repositório
+const MAT = resolve(RAIZ, 'conteudo/materiais.json');
+const materiais = existsSync(MAT) ? JSON.parse(readFileSync(MAT, 'utf8')).itens : [];
+const ehMaterial = new Set(materiais.map((m) => m.id));
+for (const m of materiais) porId.set(m.id, { id: m.id, tipo: m.tipo, legenda: m.texto, arquivos: m.arquivos, estado: 'material' });
 const agora = new Date().toISOString();
 
 if (cmd === 'status') {
+  for (const m of materiais) console.log(`${(aprov.itens[m.id] ? 'aprovado' : 'aguardando_aprovacao').padEnd(21)} ${aprov.itens[m.id]?.hash === hashItem(porId.get(m.id), RAIZ) ? 'OK ' : '-- '} ${m.id}`);
   for (const it of fila.itens) console.log(`${it.estado.padEnd(21)} ${aprovacaoValida(it, aprov, MIDIA) ? 'OK ' : '-- '} ${it.id}`);
 } else if (['aprovar', 'ajustes', 'revogar'].includes(cmd)) {
   if (cmd === 'aprovar' && !por) throw new Error('informe --por (quem aprovou e onde)');
@@ -31,6 +37,11 @@ if (cmd === 'status') {
     const it = porId.get(id);
     if (!it) throw new Error(`id não existe na fila: ${id}`);
     if (it.estado === 'publicado') { console.log('já publicado, sem mudança:', id); continue; }
+    if (ehMaterial.has(id)) {
+      if (cmd === 'aprovar') aprov.itens[id] = { hash: hashItem(it, RAIZ), por, aprovado_em: agora, material: true };
+      else { delete aprov.itens[id]; if (nota) aprov.ajustes = { ...(aprov.ajustes || {}), [id]: nota }; }
+      console.log(cmd, id, '(material)'); continue;
+    }
     if (cmd === 'aprovar') {
       const e = validarItem(it, MIDIA);
       if (e.length) { console.log('NÃO aprovado (falha na validação):', id, e.join('; ')); continue; }

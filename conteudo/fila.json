@@ -274,6 +274,43 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-02_img1_mito_verdade_01",
+   "titulo": "Mito ou verdade? (ep. 1)",
+   "tipo": "carrossel",
+   "tema": "mito_verdade_01",
+   "data": "2026-12-02T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-02_img1_mito_verdade_01_1.jpg",
+    "2026-12-02_img1_mito_verdade_01_2.jpg",
+    "2026-12-02_img1_mito_verdade_01_3.jpg",
+    "2026-12-02_img1_mito_verdade_01_4.jpg",
+    "2026-12-02_img1_mito_verdade_01_5.jpg",
+    "2026-12-02_img1_mito_verdade_01_6.jpg",
+    "2026-12-02_img1_mito_verdade_01_7.jpg"
+   ],
+   "legenda": "Mito ou verdade? 🤔 Arrasta e confere.\n\n1. Chrome aberto o dia inteiro: MITO\n2. Ela compra coisas por mim: MITO\n3. Para na verificação humana: VERDADE\n4. O Premium garante que nunca haverá bloqueio: MITO\n5. O Standard também tem coleta diária automática: VERDADE\n\nFicou alguma dúvida? Pergunta aqui nos comentários que a gente responde. 👇\n\ncoinpilot.com.br\n\n#CoinPilot #MitoOuVerdade #automacao #rotina",
+   "alt": "mitos e verdades sobre como a CoinPilot funciona",
+   "ficha": {
+    "serie": "Mito ou verdade",
+    "formato": "Carrossel (7 slides)",
+    "tema": "mitos e verdades sobre como a CoinPilot funciona",
+    "objetivo": "tirar dúvidas comuns com informação real e abrir conversa nos comentários",
+    "estrutura": "quiz (capa + 5 afirmações com resposta + fecho com pergunta)",
+    "roteiro": [
+     "Quiz: Mito ou verdade?",
+     "MITO: “Preciso deixar o Chrome aberto o dia inteiro.”",
+     "MITO: “Ela compra coisas por mim.”",
+     "VERDADE: “Se aparecer verificação humana, ela para.”",
+     "MITO: “O Premium garante que nunca haverá bloqueio.”",
+     "VERDADE: “O Standard também tem coleta diária automática.”",
+     "Quantas você acertou?"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I03"
+  },
+  {
    "id": "2026-12-02_reel1_comparativo",
    "tipo": "reel",
    "tema": "comparativo",
@@ -304,6 +341,31 @@
    "erro": "Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel.",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-02_img2_ficha_pilot",
+   "titulo": "Ficha do personagem: Pilot",
+   "tipo": "post",
+   "tema": "ficha_pilot",
+   "data": "2026-12-02T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-02_img2_ficha_pilot.jpg"
+   ],
+   "legenda": "Muito prazer, eu sou o Pilot! 👋\n\nFunção: cuidar da sua coleta diária no horário programado.\nPoder especial: não esquecer nunca.\nRitmo: calmo, uma conta de cada vez.\nRegra de ouro: verificação humana apareceu? Eu paro e espero você.\nPonto fraco: despertador. 😅\n\nE você, qual é o seu ponto fraco na rotina? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #BastidoresDoPilot #mascote #rotina",
+   "alt": "ficha do personagem Pilot (quem é, o que faz, ponto fraco)",
+   "ficha": {
+    "serie": "Bastidores do Pilot",
+    "formato": "Imagem",
+    "tema": "ficha do personagem Pilot (quem é, o que faz, ponto fraco)",
+    "objetivo": "criar vínculo com o mascote e reforçar, com humor, o que a extensão faz",
+    "estrutura": "ficha de personagem (pôster com atributos)",
+    "roteiro": [
+     "Muito prazer, eu sou o Pilot."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I04"
   },
   {
    "id": "2026-12-02_reel2_pausa_preventiva",

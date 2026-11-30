@@ -10,10 +10,12 @@
     "teste_story_dica_checkin.jpg"
    ],
    "legenda": "",
-   "estado": "agendado",
+   "estado": "publicado",
    "buffer_id": "6b0d2c7e15035160ec1181bd",
    "chave": "b267293d8118c596",
-   "agendado_em": "2026-11-30T07:57:50.412Z"
+   "agendado_em": "2026-11-30T07:57:50.412Z",
+   "publicado_em": "2026-11-30T08:23:58.007Z",
+   "link": "https://www.instagram.com/stories/coinpilotbr/4041688710786104624"
   }
  ]
 }

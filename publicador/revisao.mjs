@@ -13,7 +13,7 @@ const mat = existsSync(resolve(RAIZ, 'conteudo/materiais.json')) ? JSON.parse(re
 const aprov = lerAprovacoes(resolve(RAIZ, 'conteudo/aprovacoes.json'));
 const brt = (d) => new Date(Date.parse(d) - 3 * 3600000);
 const DIAS = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
-const itens = fila.itens.filter((i) => i.estado !== 'publicado').map((i) => {
+const itens = fila.itens.filter((i) => !['publicado', 'substituido'].includes(i.estado)).map((i) => {
   const b = brt(i.data);
   const capa = i.tipo === 'reel' && existsSync(resolve(RAIZ, 'revisao/capas', i.arquivos[0].replace(/\.mp4$/, '_capa.jpg'))) ? `capas/${i.arquivos[0].replace(/\.mp4$/, '_capa.jpg')}` : '';
   return { id: i.id, grupo: `${DIAS[b.getUTCDay()]}, ${String(b.getUTCDate()).padStart(2, '0')}/${String(b.getUTCMonth() + 1).padStart(2, '0')}`,

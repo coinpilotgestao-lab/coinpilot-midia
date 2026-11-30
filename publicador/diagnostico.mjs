@@ -16,6 +16,6 @@ async function tipo(n) {
   if (n === 'Query' || n === 'Mutation') for (const f of t.fields || []) if (/post|channel/i.test(f.name)) console.log('   ', f.name, '(', f.args.map((a) => a.name + ':' + fmt(a.type)).join(', '), ')');
 }
 for (const n of ['Query', 'Mutation', 'PostsInput', 'PostsFiltersInput', 'PostStatus', 'CreatePostInput', 'AssetsInput', 'ImageAssetInput',
-  'VideoAssetInput', 'PostInputMetaData', 'InstagramPostMetadataInput', 'PostType', 'SchedulingType', 'ShareMode', 'PostsSortInput']) await tipo(n);
+  'VideoAssetInput', 'PostInputMetaData', 'InstagramPostMetadataInput', 'PostType', 'SchedulingType', 'ShareMode', 'PostSortInput', 'DateTimeComparator', 'ChannelInput']) await tipo(n);
 const c = await gql('query($org:OrganizationId!){ channels(input:{organizationId:$org}) { id name service isQueuePaused } }', { org: ORG });
 console.log('CANAIS', JSON.stringify(c.data || c.errors).slice(0, 400), 'esperado', CANAL);

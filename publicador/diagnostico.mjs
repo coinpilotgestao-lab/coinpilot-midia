@@ -7,15 +7,16 @@ async function gql(query, variables = {}) {
 const fmt = (x) => x ? (x.name || (x.kind + '<' + fmt(x.ofType) + '>')) : '';
 const T_REF = 'type{kind name ofType{kind name ofType{kind name ofType{name}}}}';
 async function tipo(n) {
-  const j = await gql(`query($n:String!){__type(name:$n){name kind inputFields{name ${T_REF}} enumValues{name} fields{name args{name ${T_REF}}}}}`, { n });
+  const j = await gql(`query($n:String!){__type(name:$n){name kind inputFields{name ${T_REF}} enumValues{name} possibleTypes{name} fields{name type{kind name ofType{kind name}} args{name ${T_REF}}}}}`, { n });
   const t = j.data?.__type;
   if (!t) { console.log(n, '->', JSON.stringify(j.errors || j).slice(0, 200)); return; }
   console.log(`== ${n} (${t.kind})`);
   for (const f of t.inputFields || []) console.log('   ', f.name, fmt(f.type));
   for (const e of t.enumValues || []) console.log('    enum', e.name);
+  for (const p of t.possibleTypes || []) console.log('    union', p.name);
+  if (t.kind === 'OBJECT' && n !== 'Query' && n !== 'Mutation') for (const f of t.fields || []) console.log('   ', f.name, fmt(f.type));
   if (n === 'Query' || n === 'Mutation') for (const f of t.fields || []) if (/post|channel/i.test(f.name)) console.log('   ', f.name, '(', f.args.map((a) => a.name + ':' + fmt(a.type)).join(', '), ')');
 }
-for (const n of ['Query', 'Mutation', 'PostsInput', 'PostsFiltersInput', 'PostStatus', 'CreatePostInput', 'AssetsInput', 'ImageAssetInput',
-  'VideoAssetInput', 'PostInputMetaData', 'InstagramPostMetadataInput', 'PostType', 'SchedulingType', 'ShareMode', 'PostSortInput', 'DateTimeComparator', 'ChannelInput']) await tipo(n);
+for (const n of ['AssetInput', 'ImageMetadataInput', 'VideoMetadataInput', 'PostSortableKey', 'SortDirection', 'CreatePostPayload', 'Post', 'PostActionSuccess', 'MutationError', 'DeletePostInput']) await tipo(n);
 const c = await gql('query($org:OrganizationId!){ channels(input:{organizationId:$org}) { id name service isQueuePaused } }', { org: ORG });
 console.log('CANAIS', JSON.stringify(c.data || c.errors).slice(0, 400), 'esperado', CANAL);

@@ -9,8 +9,8 @@
 //   node publicador/chat.mjs enviado V01 I01   -> marca como enviado ao chat
 //   node publicador/chat.mjs pendentes         -> resumo curto (para o gancho do chat)
 import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -62,6 +62,8 @@ export function ficha(it, material, aprov) {
     duracao_s: d, publicacao: material ? null : brt(it.data), estado: material ? (aprov?.itens?.[it.id] ? 'aprovado' : 'aguardando_aprovacao') : it.estado,
     nota_ajuste: it.nota_ajuste || null, legenda: material ? it.texto : it.legenda,
     arquivos: arq, capa: capa && existsSync(capa) ? capa : null, enviado_chat: it.enviado_chat || null,
+    // o chat aceita até 30 MiB por arquivo: acima disso vai o link direto (GitHub Pages)
+    grandes: arq.filter((f) => existsSync(f) && statSync(f).size > 29 * 1048576).map((f) => `https://coinpilotgestao-lab.github.io/coinpilot-midia/${relative(RAIZ, f).split(/[\\/]/).join('/')}`),
   };
 }
 
@@ -81,7 +83,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const lista = pendentes(dados, args.includes('--todos'));
     writeFileSync(resolve(RAIZ, 'relatorios/pacote_chat.json'), JSON.stringify(lista, null, 1));
     console.log(`códigos novos: ${n} · no pacote: ${lista.length}`);
-    for (const f of lista) console.log(`${f.codigo} — ${f.titulo} · ${f.formato}${f.duracao_s ? ` · ${f.duracao_s} s` : ''}${f.publicacao ? ` · ${f.publicacao}` : ''}${f.nota_ajuste ? ` · AJUSTE: ${f.nota_ajuste}` : ''}`);
+    for (const f of lista) console.log(`${f.codigo} — ${f.titulo} · ${f.formato}${f.duracao_s ? ` · ${f.duracao_s} s` : ''}${f.publicacao ? ` · ${f.publicacao}` : ''}${f.nota_ajuste ? ` · AJUSTE: ${f.nota_ajuste}` : ''}${f.grandes.length ? ` · LINK (>29 MB): ${f.grandes.join(' ')}` : ''}`);
   } else if (cmd === 'enviado') {
     const mapa = mapaCodigos(dados); const agora = new Date().toISOString();
     for (const c of args) {

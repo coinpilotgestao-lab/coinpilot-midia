@@ -20,7 +20,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_7.jpg"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "V01",
@@ -37,7 +38,10 @@
    "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_reel1_r01_despertador_inimigo.mp4"
   ],
   "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-01_reel1_r01_despertador_inimigo_capa.jpg",
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": [
+   "https://coinpilotgestao-lab.github.io/coinpilot-midia/midia/2026-12-01_reel1_r01_despertador_inimigo.mp4"
+  ]
  },
  {
   "codigo": "I02",
@@ -54,7 +58,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img2_premium_tudo_e_mais.jpg"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "V02",
@@ -71,7 +76,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_reel2_central_01_protecao.mp4"
   ],
   "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-01_reel2_central_01_protecao_capa.jpg",
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "M01",
@@ -86,7 +92,8 @@
   "legenda": "Atualização: no Standard, o check-in e as moedas diárias rodam sozinhos todo dia às 8h (1 conta incluída). Resgate de moedas complementares, tarefas, quiz, agenda do seu jeito e segurança avançada são do Premium (2 contas). Compare em coinpilot.com.br.",
   "arquivos": [],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "M02",
@@ -103,7 +110,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\banner_parceiros.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "M03",
@@ -120,7 +128,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\convite_parceiro.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "M05",
@@ -137,7 +146,10 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\video_oficial_whatsapp.mp4"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": [
+   "https://coinpilotgestao-lab.github.io/coinpilot-midia/revisao/parceiros/video_oficial_whatsapp.mp4"
+  ]
  },
  {
   "codigo": "M04",
@@ -154,7 +166,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\guia_parceiro.pdf"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "C01",
@@ -171,7 +184,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_01_conheca.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "C02",
@@ -188,7 +202,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_02_como_usar.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "C03",
@@ -205,7 +220,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_03_planos.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "C04",
@@ -222,7 +238,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_04_seguranca.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "C05",
@@ -239,7 +256,8 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_05_parceiros.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  },
  {
   "codigo": "C06",
@@ -256,6 +274,7 @@
    "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_06_comunidade.png"
   ],
   "capa": null,
-  "enviado_chat": null
+  "enviado_chat": null,
+  "grandes": []
  }
 ]

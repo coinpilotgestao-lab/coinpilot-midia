@@ -19,7 +19,8 @@
    "arquivos": [
     "revisao/parceiros/banner_parceiros.png"
    ],
-   "codigo": "M02"
+   "codigo": "M02",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "parceiros_convite_oficial",
@@ -30,7 +31,8 @@
    "arquivos": [
     "revisao/parceiros/convite_parceiro.png"
    ],
-   "codigo": "M03"
+   "codigo": "M03",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "parceiros_video_oficial",
@@ -41,7 +43,8 @@
    "arquivos": [
     "revisao/parceiros/video_oficial_whatsapp.mp4"
    ],
-   "codigo": "M05"
+   "codigo": "M05",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "parceiros_guia_pdf",
@@ -52,7 +55,8 @@
    "arquivos": [
     "revisao/parceiros/guia_parceiro.pdf"
    ],
-   "codigo": "M04"
+   "codigo": "M04",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "destaque_capa_01_conheca",
@@ -63,7 +67,8 @@
    "arquivos": [
     "revisao/destaques/capa_01_conheca.png"
    ],
-   "codigo": "C01"
+   "codigo": "C01",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "destaque_capa_02_como_usar",
@@ -74,7 +79,8 @@
    "arquivos": [
     "revisao/destaques/capa_02_como_usar.png"
    ],
-   "codigo": "C02"
+   "codigo": "C02",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "destaque_capa_03_planos",
@@ -85,7 +91,8 @@
    "arquivos": [
     "revisao/destaques/capa_03_planos.png"
    ],
-   "codigo": "C03"
+   "codigo": "C03",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "destaque_capa_04_seguranca",
@@ -96,7 +103,8 @@
    "arquivos": [
     "revisao/destaques/capa_04_seguranca.png"
    ],
-   "codigo": "C04"
+   "codigo": "C04",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "destaque_capa_05_parceiros",
@@ -107,7 +115,8 @@
    "arquivos": [
     "revisao/destaques/capa_05_parceiros.png"
    ],
-   "codigo": "C05"
+   "codigo": "C05",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "destaque_capa_06_comunidade",
@@ -118,7 +127,8 @@
    "arquivos": [
     "revisao/destaques/capa_06_comunidade.png"
    ],
-   "codigo": "C06"
+   "codigo": "C06",
+   "enviado_chat": "2026-11-30T21:25:46.486Z"
   },
   {
    "id": "destaque_capa_07_clientes_futuro",

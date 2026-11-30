@@ -1,7 +1,10 @@
 {
- "quando": "2026-11-30T09:43:34.917Z",
+ "quando": "2026-11-30T10:18:01.691Z",
  "teste": false,
- "criados": 0,
- "naFila": 0,
- "alertas": []
+ "criados": 6,
+ "naFila": 6,
+ "alertas": [
+  "2026-12-01_planos_comparativo: falha ao agendar (Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel.)",
+  "2026-12-02_pausa_preventiva: falha ao agendar (Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel.)"
+ ]
 }

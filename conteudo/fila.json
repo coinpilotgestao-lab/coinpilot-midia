@@ -30,14 +30,50 @@
    ],
    "legenda": "Standard ou Premium? Os dois fazem o check-in sozinhos. O Premium tem tudo do Standard e muito mais: 2 contas, segurança avançada, moedas complementares, tarefas, quiz, agenda do seu jeito, comunidade exclusiva de networking e suporte prioritário. 👑\n\nSegurança avançada = ferramentas de controle; não eliminam riscos.\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Standard ou Premium? Os dois fazem o check-in sozinhos. O Premium tem tudo do Standard e muito mais: 2 contas, segurança",
-   "estado": "ajustes_solicitados",
+   "estado": "substituido",
    "historico": [
     {
      "ajuste": "Donelli 30/11: no Premium, selo 'Tudo do Standard' + todos os extras (grupo de networking etc.)",
      "refeito_em": "2026-11-30T15:05:26.254Z"
     }
    ],
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-01_img1_manual_erros_5",
+   "tipo": "carrossel",
+   "tema": "manual_erros_5",
+   "data": "2026-12-01T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-01_img1_manual_erros_5_1.jpg",
+    "2026-12-01_img1_manual_erros_5_2.jpg",
+    "2026-12-01_img1_manual_erros_5_3.jpg",
+    "2026-12-01_img1_manual_erros_5_4.jpg",
+    "2026-12-01_img1_manual_erros_5_5.jpg",
+    "2026-12-01_img1_manual_erros_5_6.jpg",
+    "2026-12-01_img1_manual_erros_5_7.jpg"
+   ],
+   "legenda": "Qual desses você já cometeu? 👀\n\n1. Deixar para depois\n2. Confiar só na memória\n3. Perder a sequência\n4. Gastar tempo com o repetitivo\n5. Fazer tudo na correria\n\nO Pilot cuida do check-in diário no horário programado, com ritmo calmo. Você só confere o histórico.\n\nConheça em coinpilot.com.br\n\n#CoinPilot #ManualXAutomatico #produtividade #rotina #automacao",
+   "alt": "5 erros de quem faz tudo no manual",
+   "ficha": {
+    "serie": "Manual × automático",
+    "formato": "Carrossel (7 slides)",
+    "tema": "5 erros de quem faz tudo no manual",
+    "objetivo": "identificação com a dor + apresentar a solução sem prometer ganho",
+    "estrutura": "erros comuns (capa + 5 erros + fecho)",
+    "roteiro": [
+     "Carrossel: 5 erros de quem ainda faz tudo no manual",
+     "ERRO 1: Deixar para depois",
+     "ERRO 2: Confiar só na memória",
+     "ERRO 3: Perder a sequência",
+     "ERRO 4: Gastar tempo com o repetitivo",
+     "ERRO 5: Fazer tudo na correria",
+     "Manual cansa. Automático descansa."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2"
   },
   {
    "id": "2026-12-01_reel1_bom_dia_standard",
@@ -63,8 +99,38 @@
    ],
    "legenda": "Assinante Premium entra na Comunidade Oficial da CoinPilot no WhatsApp: networking entre os membros e a Central Oficial com novidades e avisos. 🤝 Entrada aprovada pela equipe.\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-01_reel1_aventuras_01_despertador",
+   "tipo": "reel",
+   "tema": "aventuras_01_despertador",
+   "data": "2026-12-01T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-01_reel1_aventuras_01_despertador.mp4"
+   ],
+   "legenda": "Todo mundo já acordou atrasado. O Pilot também... 😅\n\nA diferença é que o check-in diário já estava feito, no horário programado.\n\nCheck-in diário no automático, nos dois planos. Compare em coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #automacao #rotina #produtividade",
+   "capa_s": 2.5,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "check-in diário automático (os dois planos)",
+    "objetivo": "humor + lembrar que o check-in diário é automático",
+    "duracao": "31 s",
+    "ideia": "despertador tocando 08:47 e o Pilot em pânico",
+    "estrutura": "mini-história com virada cômica",
+    "roteiro": [
+     "Oito e quarenta e sete?! Eu perdi a hora!",
+     "E o check-in de hoje? Cadê o computador? Cadê o computador?!",
+     "Ah, é. Às oito em ponto eu mesmo já tinha feito.",
+     "Pois é. Eu automatizei até o meu susto.",
+     "Check-in diário no automático, no horário programado. Conheça a CoinPilot."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2"
   },
   {
    "id": "2026-12-01_img2_standard_8h",
@@ -76,8 +142,32 @@
    ],
    "legenda": "No Standard, o check-in e as moedas diárias acontecem sozinhos, todo dia às 8h. Você não precisa lembrar. ☕\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "No Standard, o check-in e as moedas diárias acontecem sozinhos, todo dia às 8h. Você não precisa lembrar. ☕",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-01_img2_premium_tudo_e_mais",
+   "tipo": "post",
+   "tema": "premium_tudo_e_mais",
+   "data": "2026-12-01T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-01_img2_premium_tudo_e_mais.jpg"
+   ],
+   "legenda": "Premium: tudo do Standard. E muito mais. 👑\n\n✓ 2 contas incluídas\n✓ Segurança avançada (monitoramento, pausa preventiva e avisos)\n✓ Moedas complementares, inclusive de compras\n✓ Tarefas de visita e quiz\n✓ Agenda Recomendada ou Personalizada\n✓ Comunidade exclusiva de networking\n✓ Suporte prioritário\n\nSegurança avançada = ferramentas de controle; não eliminam riscos.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #UniversoPremium #automacao",
+   "alt": "Premium = tudo do Standard + extras",
+   "ficha": {
+    "serie": "Universo Premium",
+    "formato": "Imagem",
+    "tema": "Premium = tudo do Standard + extras",
+    "objetivo": "mostrar o pacote completo do Premium com o selo \"Tudo do Standard\"",
+    "estrutura": "pôster com grade de benefícios",
+    "roteiro": [
+     "Tudo do Standard. E muito mais."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2"
   },
   {
    "id": "2026-12-01_reel2_seguranca_premium",
@@ -89,8 +179,41 @@
    ],
    "legenda": "Segurança avançada no Premium: monitoramento, pausa preventiva e avisos. Ferramentas de controle, sem promessas mágicas. 🛡️\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-01_reel2_central_01_protecao",
+   "tipo": "reel",
+   "tema": "central_01_protecao",
+   "data": "2026-12-02T00:00:00.000Z",
+   "arquivos": [
+    "2026-12-01_reel2_central_01_protecao.mp4"
+   ],
+   "legenda": "Bem-vindo à minha central de proteção. 🛡️\n\nEm todos os planos: paro na verificação humana, uma rodada por conta de cada vez, ritmo calmo e nunca compro nada.\n\nNo Premium, a segurança avançada: histórico de cada rodada, pausa preventiva automática depois de duas rodadas seguidas com problema, avisos no Chrome e pausa de 1 ou 3 dias quando você quiser.\n\nFerramentas de controle: não eliminam riscos.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #CentralDeProtecao #seguranca #automacao",
+   "capa_s": 2.4,
+   "ficha": {
+    "serie": "Central de proteção",
+    "formato": "Reel tipo B",
+    "tema": "proteções essenciais × segurança avançada do Premium",
+    "objetivo": "educar e dar confiança; levar ao Premium sem prometer imunidade",
+    "duracao": "60 s",
+    "ideia": "luzes da central acendendo e o Pilot dando boas-vindas",
+    "estrutura": "tour guiado por painéis holográficos",
+    "roteiro": [
+     "Bem-vindo à minha central de proteção. Aqui eu cuido das suas rodadas com calma.",
+     "Em todos os planos, eu sigo o essencial: paro na verificação humana, faço uma rodada por conta de cada vez, num ritmo calmo, e nunca compro nada.",
+     "No Premium, a central ganha um reforço: a segurança avançada.",
+     "Eu registro como foi cada rodada, para você acompanhar tudo pelo histórico.",
+     "Se duas rodadas seguidas derem problema, eu pauso as rodadas automáticas por vinte e quatro horas e te aviso no Chrome.",
+     "E quando você quiser, pausa por um ou três dias, e retoma com um clique.",
+     "Isso é controle, não mágica: nenhuma ferramenta elimina riscos. Mas com a central, você fica no comando.",
+     "Segurança avançada é exclusiva do Premium. Compare os planos em coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2"
   },
   {
    "id": "2026-12-02_img1_premium_seguranca",
@@ -102,8 +225,9 @@
    ],
    "legenda": "Segurança avançada no Premium: monitoramento das rodadas, pausa preventiva e avisos. Mais controle e mais tranquilidade. 🛡️\n\nFerramentas de controle: não eliminam riscos.\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Segurança avançada no Premium: monitoramento das rodadas, pausa preventiva e avisos. Mais controle e mais tranquilidade.",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-02_reel1_comparativo",
@@ -115,8 +239,9 @@
    ],
    "legenda": "Standard × Premium em 12 segundos. 👑\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-02_img2_pausa_preventiva",
@@ -130,10 +255,11 @@
    ],
    "legenda": "Como funciona a pausa preventiva do Premium, em 3 slides. 🛡️\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Como funciona a pausa preventiva do Premium, em 3 slides. 🛡️",
-   "estado": "ajustes_solicitados",
+   "estado": "substituido",
    "tentativas": 1,
    "erro": "Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel.",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-02_reel2_pausa_preventiva",
@@ -145,8 +271,9 @@
    ],
    "legenda": "Duas rodadas seguidas com problema? No Premium eu pauso as automáticas por 24 h e te aviso. 🔔\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-03_img1_duas_contas",
@@ -158,8 +285,9 @@
    ],
    "legenda": "O Premium inclui 2 contas. O Standard inclui 1. Precisa de mais? Moedas CoinPilot nos dois planos. 🪙\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "O Premium inclui 2 contas. O Standard inclui 1. Precisa de mais? Moedas CoinPilot nos dois planos. 🪙",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-03_reel1_duas_contas",
@@ -171,8 +299,9 @@
    ],
    "legenda": "Premium com 2 contas incluídas. Standard com 1. Mais contas nos dois planos com Moedas CoinPilot. 🪙\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",
@@ -186,8 +315,9 @@
    ],
    "legenda": "Moedas CoinPilot: vagas para vincular mais contas que você já possui. R$ 6,00/mês cada, nos dois planos.\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Moedas CoinPilot: vagas para vincular mais contas que você já possui. R$ 6,00/mês cada, nos dois planos.",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",
@@ -199,8 +329,9 @@
    ],
    "legenda": "O botão Comprar Moedas CoinPilot fica perto do seu saldo, na extensão e no site. Vaga liberada após o pagamento confirmado.\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-04_img1_protecoes_essenciais",
@@ -212,8 +343,9 @@
    ],
    "legenda": "Proteções essenciais em todos os planos: paro na verificação humana, uma rodada por conta de cada vez e nunca compro nada. ✅\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Proteções essenciais em todos os planos: paro na verificação humana, uma rodada por conta de cada vez e nunca compro nad",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-04_reel1_protecoes",
@@ -225,8 +357,9 @@
    ],
    "legenda": "Proteções essenciais valem nos dois planos. ✅\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-04_img2_premium_completo",
@@ -240,8 +373,9 @@
    ],
    "legenda": "Tudo o que vem no Premium, em 3 slides. 👑\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Tudo o que vem no Premium, em 3 slides. 👑",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-04_reel2_um_dia",
@@ -253,8 +387,9 @@
    ],
    "legenda": "Um dia com a CoinPilot. 🌅\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-05_img1_dica_rodar_agora",
@@ -266,8 +401,9 @@
    ],
    "legenda": "Quer adiantar o dia? Clique em \"Rodar agora\" e o check-in acontece na hora. ⚡\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Quer adiantar o dia? Clique em \"Rodar agora\" e o check-in acontece na hora. ⚡",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-05_reel1_rodar_agora",
@@ -279,8 +415,9 @@
    ],
    "legenda": "Quer adiantar? Rodar agora e pronto. ⚡\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-05_img2_agenda_seu_jeito",
@@ -292,8 +429,9 @@
    ],
    "legenda": "No Premium, a agenda é do seu jeito: Recomendada, dentro da janela que você escolher, ou Personalizada, dia a dia. 🗓️\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "No Premium, a agenda é do seu jeito: Recomendada, dentro da janela que você escolher, ou Personalizada, dia a dia. 🗓️",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-05_reel2_agenda_premium",
@@ -305,8 +443,9 @@
    ],
    "legenda": "No Premium, a agenda é do seu jeito. 🗓️\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-06_img1_primeiros_passos",
@@ -320,8 +459,9 @@
    ],
    "legenda": "Primeiros passos com a CoinPilot, do zero ao check-in automático. 🚀\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Primeiros passos com a CoinPilot, do zero ao check-in automático. 🚀",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-06_reel1_tarefas_quiz",
@@ -333,8 +473,9 @@
    ],
    "legenda": "Tarefas de visita e quiz no Premium: eu faço, no meu ritmo calmo. 🧠\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-06_img2_pergunta_horario",
@@ -346,8 +487,9 @@
    ],
    "legenda": "Pergunta do dia: qual horário combina mais com a sua rotina? Conta aqui nos comentários! 💬\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Pergunta do dia: qual horário combina mais com a sua rotina? Conta aqui nos comentários! 💬",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-06_reel2_instalar",
@@ -359,8 +501,9 @@
    ],
    "legenda": "Do zero ao check-in automático em 3 passos. 🚀\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-07_img1_moedas_complementares",
@@ -372,8 +515,9 @@
    ],
    "legenda": "No Premium, além da coleta diária, eu resgato as moedas complementares, inclusive as liberadas por compras. 🪙\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "No Premium, além da coleta diária, eu resgato as moedas complementares, inclusive as liberadas por compras. 🪙",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-07_reel1_fim_de_semana",
@@ -385,8 +529,9 @@
    ],
    "legenda": "Fim de semana sem esquecer o check-in. 😌\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-07_img2_semana_resumo",
@@ -398,8 +543,9 @@
    ],
    "legenda": "Resumo dos planos: Standard = automação essencial. Premium = experiência completa com segurança avançada. Qual é o seu? 👇\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Resumo dos planos: Standard = automação essencial. Premium = experiência completa com segurança avançada. Qual é o seu? ",
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
    "id": "2026-12-07_reel2_resumo_planos",
@@ -411,8 +557,9 @@
    ],
    "legenda": "Resumo: Standard = automação essencial. Premium = experiência completa com 2 contas e segurança avançada. 👑\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "ajustes_solicitados",
-   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo"
+   "estado": "substituido",
+   "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
+   "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   }
  ]
 }

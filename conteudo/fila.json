@@ -129,6 +129,38 @@
      "Check-in diário no automático, no horário programado. Conheça a CoinPilot."
     ]
    },
+   "estado": "substituido",
+   "linha": "direcao_criativa_v2",
+   "substituido_por": "2026-12-01_reel1_r01_despertador_inimigo"
+  },
+  {
+   "id": "2026-12-01_reel1_r01_despertador_inimigo",
+   "tipo": "reel",
+   "tema": "r01_despertador_inimigo",
+   "data": "2026-12-01T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-01_reel1_r01_despertador_inimigo.mp4"
+   ],
+   "legenda": "O despertador inimigo. ⏰😅\n\nCom a CoinPilot, a coleta diária roda sozinha no horário programado (com o computador ligado e o Chrome aberto). Se o Chrome estiver fechado nessa hora, ela acontece assim que você abrir, no mesmo dia.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #rotina #automacao",
+   "capa_s": 4.8,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo B",
+    "tema": "acordar atrasado, quase correr para o computador e lembrar que a coleta diária já está programada",
+    "objetivo": "humor de identificação + demonstração real das condições da coleta automática",
+    "duracao": "47 s",
+    "ideia": "despertador tocando e o Pilot desligando ainda deitado",
+    "estrutura": "curta de animação em 6 cenas com virada cômica e fecho de piada",
+    "roteiro": [
+     "MEU DEUS! Esqueci das minhas moedas!",
+     "Peraí... Ah, é verdade! Eu assinei a CoinPilot!",
+     "Ufa! Minha coleta diária já está programada!",
+     "Com a CoinPilot, a coleta diária roda sozinha no horário programado, com o computador ligado e o Chrome aberto.",
+     "Se o Chrome estiver fechado nessa hora, ela acontece assim que você abrir, no mesmo dia.",
+     "Agora sim... mais cinco minutinhos.",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
    "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2"
   },
@@ -191,24 +223,24 @@
    "arquivos": [
     "2026-12-01_reel2_central_01_protecao.mp4"
    ],
-   "legenda": "Bem-vindo à minha central de proteção. 🛡️\n\nEm todos os planos: paro na verificação humana, uma rodada por conta de cada vez, ritmo calmo e nunca compro nada.\n\nNo Premium, a segurança avançada: histórico de cada rodada, pausa preventiva automática depois de duas rodadas seguidas com problema, avisos no Chrome e pausa de 1 ou 3 dias quando você quiser.\n\nFerramentas de controle: não eliminam riscos.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #CentralDeProtecao #seguranca #automacao",
-   "capa_s": 2.4,
+   "legenda": "Bem-vindo à central de proteção do Pilot. 🛡️\n\nEm todos os planos: paro na verificação humana, uma rodada por conta de cada vez, ritmo calmo e nunca compro nada.\n\nNo Premium, a segurança avançada: histórico de cada rodada, pausa preventiva automática depois de duas rodadas seguidas com problema, avisos no Chrome e pausa de 1 ou 3 dias quando você quiser.\n\nFerramentas de controle: não eliminam riscos.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #CentralDeProtecao #seguranca #automacao",
+   "capa_s": 2.3,
    "ficha": {
     "serie": "Central de proteção",
     "formato": "Reel tipo B",
     "tema": "proteções essenciais × segurança avançada do Premium",
     "objetivo": "educar e dar confiança; levar ao Premium sem prometer imunidade",
-    "duracao": "60 s",
-    "ideia": "luzes da central acendendo e o Pilot dando boas-vindas",
+    "duracao": "57 s",
+    "ideia": "luzes da central acendendo e o Pilot recebendo o público",
     "estrutura": "tour guiado por painéis holográficos",
     "roteiro": [
-     "Bem-vindo à minha central de proteção. Aqui eu cuido das suas rodadas com calma.",
-     "Em todos os planos, eu sigo o essencial: paro na verificação humana, faço uma rodada por conta de cada vez, num ritmo calmo, e nunca compro nada.",
-     "No Premium, a central ganha um reforço: a segurança avançada.",
-     "Eu registro como foi cada rodada, para você acompanhar tudo pelo histórico.",
-     "Se duas rodadas seguidas derem problema, eu pauso as rodadas automáticas por vinte e quatro horas e te aviso no Chrome.",
-     "E quando você quiser, pausa por um ou três dias, e retoma com um clique.",
-     "Isso é controle, não mágica: nenhuma ferramenta elimina riscos. Mas com a central, você fica no comando.",
+     "E aí! Bem-vindo à minha central de proteção. Pode entrar, fica à vontade!",
+     "Primeiro, o básico, que vale pra todo mundo: apareceu verificação humana, eu paro na hora. Uma rodada por conta de cada vez, sem pressa… e eu nunca compro nada.",
+     "Agora, no Premium, a central ganha um reforço de peso: a segurança avançada!",
+     "Cada rodada fica registrada no histórico, pra você acompanhar tudo de perto.",
+     "Duas rodadas seguidas com problema? Eu pauso as automáticas por vinte e quatro horas e te aviso no Chrome.",
+     "E se você quiser dar um tempo, pausa por um ou três dias e retoma com um clique.",
+     "Só pra deixar claro: isso é controle, não mágica. Nenhuma ferramenta elimina riscos. Mas aqui, quem manda é você.",
      "Segurança avançada é exclusiva do Premium. Compare os planos em coinpilot.com.br"
     ]
    },

@@ -72,7 +72,7 @@
      "Manual cansa. Automático descansa."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I01",
    "titulo": "5 erros de quem faz tudo no manual",
@@ -164,7 +164,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V01",
    "titulo": "O despertador inimigo",
@@ -204,7 +204,7 @@
      "Tudo do Standard. E muito mais."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I02",
    "titulo": "Premium: tudo do Standard e mais",
@@ -253,7 +253,7 @@
      "Segurança avançada é exclusiva do Premium. Compare os planos em coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V02",
    "titulo": "Central de proteção",
@@ -306,7 +306,7 @@
      "Quantas você acertou?"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I03",
    "enviado_chat": "2026-11-30T21:28:15.119Z"
@@ -364,7 +364,7 @@
      "Muito prazer, eu sou o Pilot."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I04",
    "enviado_chat": "2026-11-30T21:28:15.119Z"

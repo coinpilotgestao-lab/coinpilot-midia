@@ -1,4 +1,101 @@
 {
  "nota": "Só o proprietário aprova. Registro gravado por publicador/aprovar.mjs depois de mensagem explícita dele; preso ao hash do conteúdo.",
- "itens": {}
+ "itens": {
+  "2026-12-01_reel1_r01_despertador_inimigo": {
+   "hash": "36dd7a367c3eea0efd6b5447b973cc7be01663aa15aa2042bfa6f2cf1a97598d",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z"
+  },
+  "2026-12-01_reel2_central_01_protecao": {
+   "hash": "779d29e30ac52f769c3bb61c3e0395d4794b7999c4acf18478be6e996cf40503",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z"
+  },
+  "2026-12-01_img1_manual_erros_5": {
+   "hash": "fb564bcf828e4022c7a0e4bca256dd3f745916f81a582dd7100c4ed610e02afa",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z"
+  },
+  "2026-12-01_img2_premium_tudo_e_mais": {
+   "hash": "635da94b24d88db0ba7989510b469db04c792af582a4681a07c255c02b339a60",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z"
+  },
+  "2026-12-02_img1_mito_verdade_01": {
+   "hash": "ec12ebeadf180b5c7b81598bb30bc0561b795b70f5eb9c657ed03237c0697498",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z"
+  },
+  "2026-12-02_img2_ficha_pilot": {
+   "hash": "d9f44831aa51325ecc33fa1b3e80c836653f8f046db930170dd913633eb05e0c",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z"
+  },
+  "destaque_capa_01_conheca": {
+   "hash": "92a2b5e681638cbc7ce30e162fd676b75763b302642f16e88f702cff7f492342",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "destaque_capa_02_como_usar": {
+   "hash": "932337e66fde28550cedb89e655aa64e4fdbec108c68a0d0378827090eb5c394",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "destaque_capa_03_planos": {
+   "hash": "752cee21505d44b7c3c3c41b0f5b0be22a07f291c629856bbb4a5673fd62b512",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "destaque_capa_04_seguranca": {
+   "hash": "4e3e5393ea79dbb31269b3b6edbc815046cadb567258eeeb6c2005a553f8433d",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "destaque_capa_05_parceiros": {
+   "hash": "4bb78e4c04b28190f7c4d69b5a7da9b8305253a2f6e999d7d090a688c803e84b",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "destaque_capa_06_comunidade": {
+   "hash": "4bff71dcf169b9f5f4a8687022ed252e788e6026941d5e3bf92c57a702389634",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "correcao_legenda_conheca_coinpilot": {
+   "hash": "ade19e045677406a96ae2b98bc19f963c3b2dba5b939f4893bd484f46f659f31",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "parceiros_banner_divulgacao": {
+   "hash": "b19cda2ac09f7e169445ffab586a8ab8bb213438ee6e04bd421752ef7aab265f",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "parceiros_convite_oficial": {
+   "hash": "8e6039e8dc481b2ddc989ebe1d9e759503144dcadf8c679ad5c77cd06c3c8f5a",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "parceiros_guia_pdf": {
+   "hash": "6047ab4b0052d37402fffad663dcb76977ce8a10ffdd95aae9db17b5eaeb1e5b",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  },
+  "parceiros_video_oficial": {
+   "hash": "ca2c9f717b0f14233ed4e14fb42ebca3963d8516081afda867c59013442f43ff",
+   "por": "Donelli, chat 30/11/2026: aprovado tudo",
+   "aprovado_em": "2026-11-30T21:29:38.323Z",
+   "material": true
+  }
+ }
 }

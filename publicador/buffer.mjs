@@ -43,7 +43,7 @@ function entrada(it) {
   const video = (a) => /\.mp4$/i.test(a);
   const assets = it.arquivos.map((a) => video(a) ? { video: { url: url(a), metadata: { thumbnailOffset: Math.round((it.capa_s ?? 3.2) * 1000) } } }
     : { image: { url: url(a), metadata: { altText: it.alt || it.tema || 'CoinPilot' } } });
-  const tipo = it.tipo === 'reel' ? 'reel' : it.tipo === 'story' ? 'story' : assets.length > 1 ? 'carousel' : 'post';
+  const tipo = it.tipo === 'reel' ? 'reel' : it.tipo === 'story' ? 'story' : 'post'; // carrossel = 'post' com várias imagens (o Buffer recusa 'carousel' no Instagram)
   return { text: it.tipo === 'story' ? '' : it.legenda, channelId: BUFFER_CANAL, schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false,
     dueAt: new Date(it.data).toISOString(), assets, metadata: { instagram: { type: tipo, shouldShareToFeed: tipo !== 'story' } } };
 }

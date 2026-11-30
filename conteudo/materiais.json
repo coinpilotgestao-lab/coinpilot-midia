@@ -141,6 +141,17 @@
     "revisao/destaques/capa_07_clientes_futuro.png"
    ],
    "codigo": "C07"
+  },
+  {
+   "id": "biblioteca_r01_v2",
+   "grupo": "Biblioteca (reaproveitamento futuro, ex.: TikTok)",
+   "tipo": "material",
+   "titulo": "O despertador inimigo — versão corrigida (biblioteca; o Reel publicado continua no ar)",
+   "texto": "Correção do controle de qualidade: vozes em faixas separadas (Pilot = Fenrir, Narradora = Kore); a boca do Pilot só mexe nas falas dele; o \"CoinPilot!\" da Narradora não vaza mais na cena da cama; fecho completo com o site.",
+   "arquivos": [
+    "revisao/biblioteca/r01_despertador_inimigo_v2.mp4"
+   ],
+   "codigo": "M06"
   }
  ]
 }

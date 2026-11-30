@@ -237,6 +237,7 @@
   },
   {
    "id": "2026-12-01_reel2_central_01_protecao",
+   "titulo": "Central de proteção",
    "tipo": "reel",
    "tema": "central_01_protecao",
    "data": "2026-12-02T00:00:00.000Z",
@@ -250,7 +251,7 @@
     "formato": "Reel tipo B",
     "tema": "proteções essenciais × segurança avançada do Premium",
     "objetivo": "educar e dar confiança; levar ao Premium sem prometer imunidade",
-    "duracao": "57 s",
+    "duracao": "60 s",
     "ideia": "luzes da central acendendo e o Pilot recebendo o público",
     "estrutura": "tour guiado por painéis holográficos",
     "roteiro": [
@@ -264,12 +265,10 @@
      "Segurança avançada é exclusiva do Premium. Compare os planos em coinpilot.com.br"
     ]
    },
-   "estado": "ajustes_solicitados",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "V02",
-   "titulo": "Central de proteção",
-   "enviado_chat": "2026-11-30T21:25:46.486Z",
-   "nota_ajuste": "Pausado pelo controle de qualidade (30/11): boca do Pilot mexe com a voz da narradora; refazer com faixas de voz separadas e reaprovar"
+   "versao": 2
   },
   {
    "id": "2026-12-02_img1_premium_seguranca",

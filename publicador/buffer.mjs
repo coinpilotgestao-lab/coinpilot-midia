@@ -34,23 +34,25 @@ async function gql(query, variables = {}) {
   }
   throw new Error('Buffer: limite de requisições');
 }
-const Q_AGENDADOS = `query($org:String!,$canal:String!){posts(first:50,input:{organizationId:$org,filter:{status:[scheduled],channelIds:[$canal]}}){edges{node{id text dueAt status}}}}`;
-const Q_ENVIADOS = `query($org:String!,$canal:String!){posts(first:50,input:{organizationId:$org,sort:[{field:dueAt,direction:desc}],filter:{status:[sent],channelIds:[$canal]}}){edges{node{id dueAt status}}}}`;
-const M_CRIAR = `mutation($input:CreatePostInput!){createPost(input:$input){... on PostActionSuccess{post{id dueAt}} ... on MutationError{message}}}`;
+const Q_AGENDADOS = `query($org:OrganizationId!,$canal:ChannelId!){posts(first:50,input:{organizationId:$org,filter:{status:[scheduled,sending],channelIds:[$canal]}}){edges{node{id text dueAt status}}}}`;
+const Q_ENVIADOS = `query($org:OrganizationId!,$canal:ChannelId!){posts(first:50,input:{organizationId:$org,sort:[{field:dueAt,direction:desc}],filter:{status:[sent,error],channelIds:[$canal]}}){edges{node{id dueAt status externalLink}}}}`;
+const M_CRIAR = `mutation($input:CreatePostInput!){createPost(input:$input){__typename ... on PostActionSuccess{post{id dueAt status}} ... on MutationError{message}}}`;
 
 function entrada(it) {
   const url = (a) => `${MIDIA}/${encodeURI(a)}`;
   const video = (a) => /\.mp4$/i.test(a);
-  const assets = it.arquivos.map((a) => video(a) ? { video: { url: url(a), metadata: { thumbnailOffset: Math.round((it.capa_s ?? 3.2) * 1000) } } } : { image: { url: url(a) } });
-  const tipo = it.tipo === 'reel' ? 'reel' : it.tipo === 'story' ? 'story' : 'post';
-  return { text: it.tipo === 'story' ? '' : it.legenda, channelId: BUFFER_CANAL, schedulingType: 'automatic', mode: 'customScheduled',
+  const assets = it.arquivos.map((a) => video(a) ? { video: { url: url(a), metadata: { thumbnailOffset: Math.round((it.capa_s ?? 3.2) * 1000) } } }
+    : { image: { url: url(a), metadata: { altText: it.alt || it.tema || 'CoinPilot' } } });
+  const tipo = it.tipo === 'reel' ? 'reel' : it.tipo === 'story' ? 'story' : assets.length > 1 ? 'carousel' : 'post';
+  return { text: it.tipo === 'story' ? '' : it.legenda, channelId: BUFFER_CANAL, schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false,
     dueAt: new Date(it.data).toISOString(), assets, metadata: { instagram: { type: tipo, shouldShareToFeed: tipo !== 'story' } } };
 }
 
 const fila = JSON.parse(readFileSync(FILA, 'utf8'));
 // 1) o que já está agendado no Buffer (dedup e limite da fila)
 const agendados = TESTE ? [] : (await gql(Q_AGENDADOS, { org: BUFFER_ORG, canal: BUFFER_CANAL })).posts.edges.map((e) => e.node);
-const jaNoBuffer = new Set(agendados.map((p) => `${p.dueAt}|${(p.text || '').slice(0, 60)}`));
+const iso = (d) => new Date(d).toISOString();
+const jaNoBuffer = new Set(agendados.map((p) => `${iso(p.dueAt)}|${(p.text || '').slice(0, 60)}`));
 let naFila = agendados.length, criados = 0;
 for (const it of fila.itens.sort((a, b) => Date.parse(a.data) - Date.parse(b.data))) {
   if (it.estado !== 'aprovado' || it.buffer_id) continue;
@@ -71,11 +73,14 @@ for (const it of fila.itens.sort((a, b) => Date.parse(a.data) - Date.parse(b.dat
 }
 // 2) conferência: o que passou do horário foi publicado?
 if (!TESTE) {
-  const enviados = new Set((await gql(Q_ENVIADOS, { org: BUFFER_ORG, canal: BUFFER_CANAL })).posts.edges.map((e) => e.node.id));
+  const fim = (await gql(Q_ENVIADOS, { org: BUFFER_ORG, canal: BUFFER_CANAL })).posts.edges.map((e) => e.node);
+  const enviados = new Map(fim.filter((p) => p.status === 'sent').map((p) => [p.id, p]));
+  const comErro = new Set(fim.filter((p) => p.status === 'error').map((p) => p.id));
   const aindaAgendados = new Set(agendados.map((p) => p.id));
   for (const it of fila.itens) {
     if (it.estado !== 'agendado' || !it.buffer_id || it.buffer_id === 'ja-agendado') continue;
-    if (enviados.has(it.buffer_id)) { it.estado = 'publicado'; it.publicado_em = new Date().toISOString(); continue; }
+    if (enviados.has(it.buffer_id)) { it.estado = 'publicado'; it.publicado_em = new Date().toISOString(); it.link = enviados.get(it.buffer_id).externalLink || undefined; continue; }
+    if (comErro.has(it.buffer_id)) { it.estado = 'erro'; it.erro = 'o Buffer não conseguiu publicar'; alertas.push(it.id + ': falha na publicação (confira o Buffer)'); continue; }
     if (Date.parse(it.data) < agora - 2 * 3600000 && !aindaAgendados.has(it.buffer_id)) { it.estado = 'erro'; it.erro = 'não publicado 2 h após o horário'; alertas.push(`${it.id}: não foi publicado (confira o Buffer)`); }
   }
   writeFileSync(FILA, JSON.stringify(fila, null, 1));

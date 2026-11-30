@@ -23,4 +23,4 @@ jobs:
         if: always()
         run: |
           git config user.name "coinpilot-agendador"; git config user.email "agendador@users.noreply.github.com"
-          git add conteudo/fila.json relatorios/ultima_execucao.json && git commit -m "fila: $(date -u +%F_%H%M)" && git push || echo "nada novo"
+          git add conteudo/fila.json relatorios/ultima_execucao.json && git commit -m "fila: $(date -u +%F_%H%M)" && (git push || (git pull --rebase && git push)) || echo "nada novo"

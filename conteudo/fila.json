@@ -72,11 +72,14 @@
      "Manual cansa. Automático descansa."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I01",
    "titulo": "5 erros de quem faz tudo no manual",
-   "enviado_chat": "2026-11-30T21:25:46.486Z"
+   "enviado_chat": "2026-11-30T21:25:46.486Z",
+   "buffer_id": "6b0deae5a1eb8812cc69b318",
+   "chave": "3e99fcce1770c653",
+   "agendado_em": "2026-11-30T21:30:13.615Z"
   },
   {
    "id": "2026-12-01_reel1_bom_dia_standard",
@@ -164,11 +167,14 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V01",
    "titulo": "O despertador inimigo",
-   "enviado_chat": "2026-11-30T21:25:46.486Z"
+   "enviado_chat": "2026-11-30T21:25:46.486Z",
+   "buffer_id": "6b0deae645b218e42c42be30",
+   "chave": "9a5a41f0809ddbff",
+   "agendado_em": "2026-11-30T21:30:14.703Z"
   },
   {
    "id": "2026-12-01_img2_standard_8h",
@@ -204,11 +210,14 @@
      "Tudo do Standard. E muito mais."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I02",
    "titulo": "Premium: tudo do Standard e mais",
-   "enviado_chat": "2026-11-30T21:25:46.486Z"
+   "enviado_chat": "2026-11-30T21:25:46.486Z",
+   "buffer_id": "6b0deae6cee9b4d22cfcb089",
+   "chave": "85c0323fd0bbf7f4",
+   "agendado_em": "2026-11-30T21:30:15.015Z"
   },
   {
    "id": "2026-12-01_reel2_seguranca_premium",
@@ -253,11 +262,14 @@
      "Segurança avançada é exclusiva do Premium. Compare os planos em coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V02",
    "titulo": "Central de proteção",
-   "enviado_chat": "2026-11-30T21:25:46.486Z"
+   "enviado_chat": "2026-11-30T21:25:46.486Z",
+   "buffer_id": "6b0deae7b4503e6f648576dc",
+   "chave": "e390a90749b2261f",
+   "agendado_em": "2026-11-30T21:30:15.695Z"
   },
   {
    "id": "2026-12-02_img1_premium_seguranca",
@@ -306,10 +318,13 @@
      "Quantas você acertou?"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I03",
-   "enviado_chat": "2026-11-30T21:28:15.119Z"
+   "enviado_chat": "2026-11-30T21:28:15.119Z",
+   "buffer_id": "6b0deae8cee9b4d22cfcb3a9",
+   "chave": "1574b9a7a73705d6",
+   "agendado_em": "2026-11-30T21:30:16.326Z"
   },
   {
    "id": "2026-12-02_reel1_comparativo",
@@ -364,10 +379,13 @@
      "Muito prazer, eu sou o Pilot."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I04",
-   "enviado_chat": "2026-11-30T21:28:15.119Z"
+   "enviado_chat": "2026-11-30T21:28:15.119Z",
+   "buffer_id": "6b0deae845b218e42c42c19c",
+   "chave": "522f08a8cd76b7a4",
+   "agendado_em": "2026-11-30T21:30:16.717Z"
   },
   {
    "id": "2026-12-02_reel2_pausa_preventiva",

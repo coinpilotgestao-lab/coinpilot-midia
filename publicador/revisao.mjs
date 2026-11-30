@@ -66,7 +66,7 @@ document.getElementById('lista').innerHTML=grupos.map(g=>'<section class="dia"><
 (i.nota?'<div class="n">Ajuste pedido antes: '+esc(i.nota)+'</div>':'')+
 '<div class="leg">'+esc(i.legenda)+'</div><div class="n">'+esc(i.id)+'</div>'+
 '<div class="ac"><button class="b-ok">Aprovar</button><button class="b-aj">Pedir ajuste</button></div><textarea placeholder="O que ajustar?"></textarea></article>').join('')+'</div></section>').join('');
-const pintar=()=>{let a=0,j=0;for(const i of D){const c=document.getElementById(i.id),s=S[i.id];c.classList.toggle('sim',s&&s.v==='sim');c.classList.toggle('aj',s&&s.v==='aj');if(s&&s.v==='sim')a++;if(s&&s.v==='aj')j++;const t=c.querySelector('textarea');if(s&&s.v==='aj'&&document.activeElement!==t)t.value=s.n||''}
+const pintar=()=>{let a=0,j=0;for(const i of D){const c=document.getElementById(i.id),s=S[i.id];c.classList.toggle('sim',!!(s&&s.v==='sim'));c.classList.toggle('aj',!!(s&&s.v==='aj'));if(s&&s.v==='sim')a++;if(s&&s.v==='aj')j++;const t=c.querySelector('textarea');if(s&&s.v==='aj'&&document.activeElement!==t)t.value=s.n||''}
 document.getElementById('cont').textContent=a+' aprovado(s) · '+j+' ajuste(s) · '+D.length+' itens'};
 document.addEventListener('click',e=>{const c=e.target.closest('.c');
 if(e.target.classList.contains('b-ok')){S[c.id]=S[c.id]?.v==='sim'?undefined:{v:'sim'}}

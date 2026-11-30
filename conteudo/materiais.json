@@ -15,7 +15,9 @@
    "tipo": "material",
    "titulo": "Banner de divulgação dos parceiros",
    "texto": "Banner de divulgação para os parceiros (recursos exclusivos marcados como Premium).",
-   "arquivos": ["revisao/parceiros/banner_parceiros.png"]
+   "arquivos": [
+    "revisao/parceiros/banner_parceiros.png"
+   ]
   },
   {
    "id": "parceiros_convite_oficial",
@@ -23,7 +25,9 @@
    "tipo": "material",
    "titulo": "Convite Parceiro Oficial",
    "texto": "Convite enviado a quem vira Parceiro Oficial.",
-   "arquivos": ["revisao/parceiros/convite_parceiro.png"]
+   "arquivos": [
+    "revisao/parceiros/convite_parceiro.png"
+   ]
   },
   {
    "id": "parceiros_video_oficial",
@@ -31,7 +35,9 @@
    "tipo": "material",
    "titulo": "Vídeo oficial (versão WhatsApp; a versão Alta Qualidade é o mesmo vídeo em qualidade maior)",
    "texto": "Vídeo oficial com os planos novos (3 min 1 s).",
-   "arquivos": ["revisao/parceiros/video_oficial_whatsapp.mp4"]
+   "arquivos": [
+    "revisao/parceiros/video_oficial_whatsapp.mp4"
+   ]
   },
   {
    "id": "parceiros_guia_pdf",
@@ -39,7 +45,79 @@
    "tipo": "material",
    "titulo": "Guia do Parceiro e Afiliado (PDF)",
    "texto": "Guia do parceiro com regras, comissões e os planos novos.",
-   "arquivos": ["revisao/parceiros/guia_parceiro.pdf"]
+   "arquivos": [
+    "revisao/parceiros/guia_parceiro.pdf"
+   ]
+  },
+  {
+   "id": "destaque_capa_01_conheca",
+   "grupo": "Capas dos Destaques do Instagram",
+   "tipo": "material",
+   "titulo": "Capa do destaque CONHEÇA",
+   "texto": "Capa do destaque CONHEÇA (o nome vai no título do destaque; a capa fica sem texto).",
+   "arquivos": [
+    "revisao/destaques/capa_01_conheca.png"
+   ]
+  },
+  {
+   "id": "destaque_capa_02_como_usar",
+   "grupo": "Capas dos Destaques do Instagram",
+   "tipo": "material",
+   "titulo": "Capa do destaque COMO USAR",
+   "texto": "Capa do destaque COMO USAR (o nome vai no título do destaque; a capa fica sem texto).",
+   "arquivos": [
+    "revisao/destaques/capa_02_como_usar.png"
+   ]
+  },
+  {
+   "id": "destaque_capa_03_planos",
+   "grupo": "Capas dos Destaques do Instagram",
+   "tipo": "material",
+   "titulo": "Capa do destaque PLANOS",
+   "texto": "Capa do destaque PLANOS (o nome vai no título do destaque; a capa fica sem texto).",
+   "arquivos": [
+    "revisao/destaques/capa_03_planos.png"
+   ]
+  },
+  {
+   "id": "destaque_capa_04_seguranca",
+   "grupo": "Capas dos Destaques do Instagram",
+   "tipo": "material",
+   "titulo": "Capa do destaque SEGURANÇA",
+   "texto": "Capa do destaque SEGURANÇA (o nome vai no título do destaque; a capa fica sem texto).",
+   "arquivos": [
+    "revisao/destaques/capa_04_seguranca.png"
+   ]
+  },
+  {
+   "id": "destaque_capa_05_parceiros",
+   "grupo": "Capas dos Destaques do Instagram",
+   "tipo": "material",
+   "titulo": "Capa do destaque PARCEIROS",
+   "texto": "Capa do destaque PARCEIROS (o nome vai no título do destaque; a capa fica sem texto).",
+   "arquivos": [
+    "revisao/destaques/capa_05_parceiros.png"
+   ]
+  },
+  {
+   "id": "destaque_capa_06_comunidade",
+   "grupo": "Capas dos Destaques do Instagram",
+   "tipo": "material",
+   "titulo": "Capa do destaque COMUNIDADE",
+   "texto": "Capa do destaque COMUNIDADE (o nome vai no título do destaque; a capa fica sem texto).",
+   "arquivos": [
+    "revisao/destaques/capa_06_comunidade.png"
+   ]
+  },
+  {
+   "id": "destaque_capa_07_clientes_futuro",
+   "grupo": "Capas dos Destaques do Instagram",
+   "tipo": "material",
+   "titulo": "Capa do destaque CLIENTES (futuro: não publicar ainda)",
+   "texto": "Capa do destaque CLIENTES (futuro: não publicar ainda) (o nome vai no título do destaque; a capa fica sem texto).",
+   "arquivos": [
+    "revisao/destaques/capa_07_clientes_futuro.png"
+   ]
   }
  ]
 }

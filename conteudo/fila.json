@@ -29,12 +29,9 @@
    ],
    "legenda": "Standard ou Premium? Os dois fazem o check-in sozinhos; o Premium entrega a experiência completa. 👑\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Standard ou Premium? Os dois fazem o check-in sozinhos; o Premium entrega a experiência completa. 👑",
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "tentativas": 1,
-   "erro": "Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel.",
-   "buffer_id": "6b0d4d85150bfaa95d99e077",
-   "chave": "90cb2944a7a57c2d",
-   "agendado_em": "2026-11-30T10:18:45.691Z"
+   "erro": "Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel."
   },
   {
    "id": "2026-12-01_reel1_bom_dia_standard",
@@ -46,10 +43,7 @@
    ],
    "legenda": "Ainda dormindo? No Standard, às 8h o check-in já foi feito. ☕\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "agendado",
-   "buffer_id": "6b0d4d569e53149ffad396da",
-   "chave": "cf6382ed0230b789",
-   "agendado_em": "2026-11-30T10:17:58.701Z"
+   "estado": "aguardando_aprovacao"
   },
   {
    "id": "2026-12-01_img2_standard_8h",
@@ -61,10 +55,7 @@
    ],
    "legenda": "No Standard, o check-in e as moedas diárias acontecem sozinhos, todo dia às 8h. Você não precisa lembrar. ☕\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "No Standard, o check-in e as moedas diárias acontecem sozinhos, todo dia às 8h. Você não precisa lembrar. ☕",
-   "estado": "agendado",
-   "buffer_id": "6b0d4d560d16ebd196698951",
-   "chave": "c285b94111995da4",
-   "agendado_em": "2026-11-30T10:17:59.031Z"
+   "estado": "aguardando_aprovacao"
   },
   {
    "id": "2026-12-01_reel2_seguranca_premium",
@@ -76,10 +67,7 @@
    ],
    "legenda": "Segurança avançada no Premium: monitoramento, pausa preventiva e avisos. Ferramentas de controle, sem promessas mágicas. 🛡️\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "agendado",
-   "buffer_id": "6b0d4d570d16ebd1966989ba",
-   "chave": "4c8966f741a6e613",
-   "agendado_em": "2026-11-30T10:17:59.527Z"
+   "estado": "aguardando_aprovacao"
   },
   {
    "id": "2026-12-02_img1_premium_seguranca",
@@ -91,10 +79,7 @@
    ],
    "legenda": "Segurança avançada no Premium: monitoramento das rodadas, pausa preventiva e avisos. Mais controle e mais tranquilidade. 🛡️\n\nFerramentas de controle: não eliminam riscos.\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Segurança avançada no Premium: monitoramento das rodadas, pausa preventiva e avisos. Mais controle e mais tranquilidade.",
-   "estado": "agendado",
-   "buffer_id": "6b0d4d570d16ebd1966989ef",
-   "chave": "b260ad364c51a47a",
-   "agendado_em": "2026-11-30T10:17:59.815Z"
+   "estado": "aguardando_aprovacao"
   },
   {
    "id": "2026-12-02_reel1_comparativo",
@@ -106,10 +91,7 @@
    ],
    "legenda": "Standard × Premium em 12 segundos. 👑\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "agendado",
-   "buffer_id": "6b0d4d58150bfaa95d99c65f",
-   "chave": "c01abc19cebcf6f7",
-   "agendado_em": "2026-11-30T10:18:00.877Z"
+   "estado": "aguardando_aprovacao"
   },
   {
    "id": "2026-12-02_img2_pausa_preventiva",
@@ -123,12 +105,9 @@
    ],
    "legenda": "Como funciona a pausa preventiva do Premium, em 3 slides. 🛡️\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "alt": "Como funciona a pausa preventiva do Premium, em 3 slides. 🛡️",
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "tentativas": 1,
-   "erro": "Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel.",
-   "buffer_id": "6b0d4d85150bfaa95d99e0a9",
-   "chave": "14591c15ea6a39c9",
-   "agendado_em": "2026-11-30T10:18:46.048Z"
+   "erro": "Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel."
   },
   {
    "id": "2026-12-02_reel2_pausa_preventiva",
@@ -140,10 +119,7 @@
    ],
    "legenda": "Duas rodadas seguidas com problema? No Premium eu pauso as automáticas por 24 h e te aviso. 🔔\n\n👉 Compare os planos e veja a compatibilidade em coinpilot.com.br (link na bio).\n\n#CoinPilot #moedas #rotina #automacao #produtividade #extensaochrome",
    "capa_s": 3.2,
-   "estado": "agendado",
-   "buffer_id": "6b0d4d599e53149ffad39d6c",
-   "chave": "30934d161d1e059c",
-   "agendado_em": "2026-11-30T10:18:01.559Z"
+   "estado": "aguardando_aprovacao"
   },
   {
    "id": "2026-12-03_img1_duas_contas",

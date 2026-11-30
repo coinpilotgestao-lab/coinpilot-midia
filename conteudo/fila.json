@@ -18,7 +18,7 @@
    "link": "https://www.instagram.com/stories/coinpilotbr/4041688710786104624"
   },
   {
-   "id": "2026-12-01_planos_comparativo",
+   "id": "2026-12-01_img1_planos_comparativo",
    "tipo": "carrossel",
    "tema": "planos_comparativo",
    "data": "2026-12-01T12:00:00.000Z",
@@ -37,7 +37,7 @@
    "agendado_em": "2026-11-30T10:18:45.691Z"
   },
   {
-   "id": "2026-12-01_bom_dia_standard",
+   "id": "2026-12-01_reel1_bom_dia_standard",
    "tipo": "reel",
    "tema": "bom_dia_standard",
    "data": "2026-12-01T16:15:00.000Z",
@@ -52,7 +52,7 @@
    "agendado_em": "2026-11-30T10:17:58.701Z"
   },
   {
-   "id": "2026-12-01_standard_8h",
+   "id": "2026-12-01_img2_standard_8h",
    "tipo": "post",
    "tema": "standard_8h",
    "data": "2026-12-01T21:30:00.000Z",
@@ -67,7 +67,7 @@
    "agendado_em": "2026-11-30T10:17:59.031Z"
   },
   {
-   "id": "2026-12-01_seguranca_premium",
+   "id": "2026-12-01_reel2_seguranca_premium",
    "tipo": "reel",
    "tema": "seguranca_premium",
    "data": "2026-12-02T00:00:00.000Z",
@@ -82,7 +82,7 @@
    "agendado_em": "2026-11-30T10:17:59.527Z"
   },
   {
-   "id": "2026-12-02_premium_seguranca",
+   "id": "2026-12-02_img1_premium_seguranca",
    "tipo": "post",
    "tema": "premium_seguranca",
    "data": "2026-12-02T12:00:00.000Z",
@@ -97,7 +97,7 @@
    "agendado_em": "2026-11-30T10:17:59.815Z"
   },
   {
-   "id": "2026-12-02_comparativo",
+   "id": "2026-12-02_reel1_comparativo",
    "tipo": "reel",
    "tema": "comparativo",
    "data": "2026-12-02T16:15:00.000Z",
@@ -112,7 +112,7 @@
    "agendado_em": "2026-11-30T10:18:00.877Z"
   },
   {
-   "id": "2026-12-02_pausa_preventiva",
+   "id": "2026-12-02_img2_pausa_preventiva",
    "tipo": "carrossel",
    "tema": "pausa_preventiva",
    "data": "2026-12-02T21:30:00.000Z",
@@ -131,7 +131,7 @@
    "agendado_em": "2026-11-30T10:18:46.048Z"
   },
   {
-   "id": "2026-12-02_pausa_preventiva",
+   "id": "2026-12-02_reel2_pausa_preventiva",
    "tipo": "reel",
    "tema": "pausa_preventiva",
    "data": "2026-12-03T00:00:00.000Z",
@@ -146,7 +146,7 @@
    "agendado_em": "2026-11-30T10:18:01.559Z"
   },
   {
-   "id": "2026-12-03_duas_contas",
+   "id": "2026-12-03_img1_duas_contas",
    "tipo": "post",
    "tema": "duas_contas",
    "data": "2026-12-03T12:00:00.000Z",
@@ -158,7 +158,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-03_duas_contas",
+   "id": "2026-12-03_reel1_duas_contas",
    "tipo": "reel",
    "tema": "duas_contas",
    "data": "2026-12-03T16:15:00.000Z",
@@ -170,7 +170,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-03_moedas_coinpilot",
+   "id": "2026-12-03_img2_moedas_coinpilot",
    "tipo": "carrossel",
    "tema": "moedas_coinpilot",
    "data": "2026-12-03T21:30:00.000Z",
@@ -184,7 +184,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-03_comprar_moedas",
+   "id": "2026-12-03_reel2_comprar_moedas",
    "tipo": "reel",
    "tema": "comprar_moedas",
    "data": "2026-12-04T00:00:00.000Z",
@@ -196,7 +196,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-04_protecoes_essenciais",
+   "id": "2026-12-04_img1_protecoes_essenciais",
    "tipo": "post",
    "tema": "protecoes_essenciais",
    "data": "2026-12-04T12:00:00.000Z",
@@ -208,7 +208,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-04_protecoes",
+   "id": "2026-12-04_reel1_protecoes",
    "tipo": "reel",
    "tema": "protecoes",
    "data": "2026-12-04T16:15:00.000Z",
@@ -220,7 +220,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-04_premium_completo",
+   "id": "2026-12-04_img2_premium_completo",
    "tipo": "carrossel",
    "tema": "premium_completo",
    "data": "2026-12-04T21:30:00.000Z",
@@ -234,7 +234,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-04_um_dia",
+   "id": "2026-12-04_reel2_um_dia",
    "tipo": "reel",
    "tema": "um_dia",
    "data": "2026-12-05T00:00:00.000Z",
@@ -246,7 +246,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-05_dica_rodar_agora",
+   "id": "2026-12-05_img1_dica_rodar_agora",
    "tipo": "post",
    "tema": "dica_rodar_agora",
    "data": "2026-12-05T12:00:00.000Z",
@@ -258,7 +258,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-05_rodar_agora",
+   "id": "2026-12-05_reel1_rodar_agora",
    "tipo": "reel",
    "tema": "rodar_agora",
    "data": "2026-12-05T16:15:00.000Z",
@@ -270,7 +270,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-05_agenda_seu_jeito",
+   "id": "2026-12-05_img2_agenda_seu_jeito",
    "tipo": "post",
    "tema": "agenda_seu_jeito",
    "data": "2026-12-05T21:30:00.000Z",
@@ -282,7 +282,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-05_agenda_premium",
+   "id": "2026-12-05_reel2_agenda_premium",
    "tipo": "reel",
    "tema": "agenda_premium",
    "data": "2026-12-06T00:00:00.000Z",
@@ -294,7 +294,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-06_primeiros_passos",
+   "id": "2026-12-06_img1_primeiros_passos",
    "tipo": "carrossel",
    "tema": "primeiros_passos",
    "data": "2026-12-06T12:00:00.000Z",
@@ -308,7 +308,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-06_tarefas_quiz",
+   "id": "2026-12-06_reel1_tarefas_quiz",
    "tipo": "reel",
    "tema": "tarefas_quiz",
    "data": "2026-12-06T16:15:00.000Z",
@@ -320,7 +320,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-06_pergunta_horario",
+   "id": "2026-12-06_img2_pergunta_horario",
    "tipo": "post",
    "tema": "pergunta_horario",
    "data": "2026-12-06T21:30:00.000Z",
@@ -332,7 +332,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-06_instalar",
+   "id": "2026-12-06_reel2_instalar",
    "tipo": "reel",
    "tema": "instalar",
    "data": "2026-12-07T00:00:00.000Z",
@@ -344,7 +344,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-07_moedas_complementares",
+   "id": "2026-12-07_img1_moedas_complementares",
    "tipo": "post",
    "tema": "moedas_complementares",
    "data": "2026-12-07T12:00:00.000Z",
@@ -356,7 +356,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-07_fim_de_semana",
+   "id": "2026-12-07_reel1_fim_de_semana",
    "tipo": "reel",
    "tema": "fim_de_semana",
    "data": "2026-12-07T16:15:00.000Z",
@@ -368,7 +368,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-07_semana_resumo",
+   "id": "2026-12-07_img2_semana_resumo",
    "tipo": "post",
    "tema": "semana_resumo",
    "data": "2026-12-07T21:30:00.000Z",
@@ -380,7 +380,7 @@
    "estado": "aprovado"
   },
   {
-   "id": "2026-12-07_resumo_planos",
+   "id": "2026-12-07_reel2_resumo_planos",
    "tipo": "reel",
    "tema": "resumo_planos",
    "data": "2026-12-08T00:00:00.000Z",

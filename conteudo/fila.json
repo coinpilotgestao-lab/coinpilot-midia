@@ -73,7 +73,9 @@
     ]
    },
    "estado": "aguardando_aprovacao",
-   "linha": "direcao_criativa_v2"
+   "linha": "direcao_criativa_v2",
+   "codigo": "I01",
+   "titulo": "5 erros de quem faz tudo no manual"
   },
   {
    "id": "2026-12-01_reel1_bom_dia_standard",
@@ -162,7 +164,9 @@
     ]
    },
    "estado": "aguardando_aprovacao",
-   "linha": "direcao_criativa_v2"
+   "linha": "direcao_criativa_v2",
+   "codigo": "V01",
+   "titulo": "O despertador inimigo"
   },
   {
    "id": "2026-12-01_img2_standard_8h",
@@ -199,7 +203,9 @@
     ]
    },
    "estado": "aguardando_aprovacao",
-   "linha": "direcao_criativa_v2"
+   "linha": "direcao_criativa_v2",
+   "codigo": "I02",
+   "titulo": "Premium: tudo do Standard e mais"
   },
   {
    "id": "2026-12-01_reel2_seguranca_premium",
@@ -245,7 +251,9 @@
     ]
    },
    "estado": "aguardando_aprovacao",
-   "linha": "direcao_criativa_v2"
+   "linha": "direcao_criativa_v2",
+   "codigo": "V02",
+   "titulo": "Central de proteção"
   },
   {
    "id": "2026-12-02_img1_premium_seguranca",

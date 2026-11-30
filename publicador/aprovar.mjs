@@ -4,6 +4,7 @@
 //   node publicador/aprovar.mjs aprovar  --por "Donelli, chat 30/11 15:02" <id> [<id> ...]
 //   node publicador/aprovar.mjs ajustes  --nota "trocar a capa" <id> [<id> ...]
 //   node publicador/aprovar.mjs revogar  <id> [<id> ...]
+// Em vez do id aceita o código do chat (V01, I01, S01, C01, M01), ver chat.mjs.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,11 +29,14 @@ for (const m of materiais) porId.set(m.id, { id: m.id, tipo: m.tipo, legenda: m.
 const agora = new Date().toISOString();
 
 if (cmd === 'status') {
-  for (const m of materiais) console.log(`${(aprov.itens[m.id] ? 'aprovado' : 'aguardando_aprovacao').padEnd(21)} ${aprov.itens[m.id]?.hash === hashItem(porId.get(m.id), RAIZ) ? 'OK ' : '-- '} ${m.id}`);
-  for (const it of fila.itens) console.log(`${it.estado.padEnd(21)} ${aprovacaoValida(it, aprov, MIDIA) ? 'OK ' : '-- '} ${it.id}`);
+  for (const m of materiais) console.log(`${(m.codigo || '   ').padEnd(4)} ${(aprov.itens[m.id] ? 'aprovado' : 'aguardando_aprovacao').padEnd(21)} ${aprov.itens[m.id]?.hash === hashItem(porId.get(m.id), RAIZ) ? 'OK ' : '-- '} ${m.id}`);
+  for (const it of fila.itens) if (it.estado !== 'substituido') console.log(`${(it.codigo || '   ').padEnd(4)} ${it.estado.padEnd(21)} ${aprovacaoValida(it, aprov, MIDIA) ? 'OK ' : '-- '} ${it.id}`);
 } else if (['aprovar', 'ajustes', 'revogar'].includes(cmd)) {
   if (cmd === 'aprovar' && !por) throw new Error('informe --por (quem aprovou e onde)');
-  if (!resto.length) throw new Error('informe os ids');
+  if (!resto.length) throw new Error('informe os ids ou códigos (V01, I01...)');
+  // códigos simples do chat (V01, I02, C03...) viram o id do item
+  const cod = new Map([...fila.itens, ...materiais].filter((i) => i.codigo).map((i) => [i.codigo.toUpperCase(), i.id]));
+  for (let k = 0; k < resto.length; k++) if (/^[VISCM]\d+$/i.test(resto[k])) { const id = cod.get(resto[k].toUpperCase()); if (!id) throw new Error(`código não existe: ${resto[k]}`); resto[k] = id; }
   for (const id of resto) {
     const it = porId.get(id);
     if (!it) throw new Error(`id não existe na fila: ${id}`);

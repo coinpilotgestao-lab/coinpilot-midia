@@ -1,0 +1,261 @@
+[
+ {
+  "codigo": "I01",
+  "id": "2026-12-01_img1_manual_erros_5",
+  "titulo": "5 erros de quem faz tudo no manual",
+  "formato": "Carrossel (7 slides)",
+  "serie": "Manual × automático",
+  "duracao_s": null,
+  "publicacao": "01/12/2026 às 09h00",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Qual desses você já cometeu? 👀\n\n1. Deixar para depois\n2. Confiar só na memória\n3. Perder a sequência\n4. Gastar tempo com o repetitivo\n5. Fazer tudo na correria\n\nO Pilot cuida do check-in diário no horário programado, com ritmo calmo. Você só confere o histórico.\n\nConheça em coinpilot.com.br\n\n#CoinPilot #ManualXAutomatico #produtividade #rotina #automacao",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_1.jpg",
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_2.jpg",
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_3.jpg",
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_4.jpg",
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_5.jpg",
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_6.jpg",
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img1_manual_erros_5_7.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "V01",
+  "id": "2026-12-01_reel1_r01_despertador_inimigo",
+  "titulo": "O despertador inimigo",
+  "formato": "Reel tipo B",
+  "serie": "As aventuras do Pilot",
+  "duracao_s": 47,
+  "publicacao": "01/12/2026 às 13h15",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "O despertador inimigo. ⏰😅\n\nCom a CoinPilot, a coleta diária roda sozinha no horário programado (com o computador ligado e o Chrome aberto). Se o Chrome estiver fechado nessa hora, ela acontece assim que você abrir, no mesmo dia.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #rotina #automacao",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_reel1_r01_despertador_inimigo.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-01_reel1_r01_despertador_inimigo_capa.jpg",
+  "enviado_chat": null
+ },
+ {
+  "codigo": "I02",
+  "id": "2026-12-01_img2_premium_tudo_e_mais",
+  "titulo": "Premium: tudo do Standard e mais",
+  "formato": "Imagem",
+  "serie": "Universo Premium",
+  "duracao_s": null,
+  "publicacao": "01/12/2026 às 18h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Premium: tudo do Standard. E muito mais. 👑\n\n✓ 2 contas incluídas\n✓ Segurança avançada (monitoramento, pausa preventiva e avisos)\n✓ Moedas complementares, inclusive de compras\n✓ Tarefas de visita e quiz\n✓ Agenda Recomendada ou Personalizada\n✓ Comunidade exclusiva de networking\n✓ Suporte prioritário\n\nSegurança avançada = ferramentas de controle; não eliminam riscos.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #UniversoPremium #automacao",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_img2_premium_tudo_e_mais.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "V02",
+  "id": "2026-12-01_reel2_central_01_protecao",
+  "titulo": "Central de proteção",
+  "formato": "Reel tipo B",
+  "serie": "Central de proteção",
+  "duracao_s": 57,
+  "publicacao": "01/12/2026 às 21h00",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Bem-vindo à central de proteção do Pilot. 🛡️\n\nEm todos os planos: paro na verificação humana, uma rodada por conta de cada vez, ritmo calmo e nunca compro nada.\n\nNo Premium, a segurança avançada: histórico de cada rodada, pausa preventiva automática depois de duas rodadas seguidas com problema, avisos no Chrome e pausa de 1 ou 3 dias quando você quiser.\n\nFerramentas de controle: não eliminam riscos.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #CentralDeProtecao #seguranca #automacao",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-01_reel2_central_01_protecao.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-01_reel2_central_01_protecao_capa.jpg",
+  "enviado_chat": null
+ },
+ {
+  "codigo": "M01",
+  "id": "correcao_legenda_conheca_coinpilot",
+  "titulo": "Carrossel 'Conheça a CoinPilot' (publicado em 30/11): texto a acrescentar ao fim da legenda",
+  "formato": "texto (correção de legenda)",
+  "serie": "Correção de publicação já no ar",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Atualização: no Standard, o check-in e as moedas diárias rodam sozinhos todo dia às 8h (1 conta incluída). Resgate de moedas complementares, tarefas, quiz, agenda do seu jeito e segurança avançada são do Premium (2 contas). Compare em coinpilot.com.br.",
+  "arquivos": [],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "M02",
+  "id": "parceiros_banner_divulgacao",
+  "titulo": "Banner de divulgação dos parceiros",
+  "formato": "material",
+  "serie": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Banner de divulgação para os parceiros (recursos exclusivos marcados como Premium).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\banner_parceiros.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "M03",
+  "id": "parceiros_convite_oficial",
+  "titulo": "Convite Parceiro Oficial",
+  "formato": "material",
+  "serie": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Convite enviado a quem vira Parceiro Oficial.",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\convite_parceiro.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "M05",
+  "id": "parceiros_video_oficial",
+  "titulo": "Vídeo oficial (versão WhatsApp; a versão Alta Qualidade é o mesmo vídeo em qualidade maior)",
+  "formato": "material",
+  "serie": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Vídeo oficial com os planos novos (3 min 1 s).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\video_oficial_whatsapp.mp4"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "M04",
+  "id": "parceiros_guia_pdf",
+  "titulo": "Guia do Parceiro e Afiliado (PDF)",
+  "formato": "material",
+  "serie": "Materiais de parceiros (pasta oficial Coinpilot PARCEIROS)",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Guia do parceiro com regras, comissões e os planos novos.",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\parceiros\\guia_parceiro.pdf"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "C01",
+  "id": "destaque_capa_01_conheca",
+  "titulo": "Capa do destaque CONHEÇA",
+  "formato": "material",
+  "serie": "Capas dos Destaques do Instagram",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Capa do destaque CONHEÇA (o nome vai no título do destaque; a capa fica sem texto).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_01_conheca.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "C02",
+  "id": "destaque_capa_02_como_usar",
+  "titulo": "Capa do destaque COMO USAR",
+  "formato": "material",
+  "serie": "Capas dos Destaques do Instagram",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Capa do destaque COMO USAR (o nome vai no título do destaque; a capa fica sem texto).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_02_como_usar.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "C03",
+  "id": "destaque_capa_03_planos",
+  "titulo": "Capa do destaque PLANOS",
+  "formato": "material",
+  "serie": "Capas dos Destaques do Instagram",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Capa do destaque PLANOS (o nome vai no título do destaque; a capa fica sem texto).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_03_planos.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "C04",
+  "id": "destaque_capa_04_seguranca",
+  "titulo": "Capa do destaque SEGURANÇA",
+  "formato": "material",
+  "serie": "Capas dos Destaques do Instagram",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Capa do destaque SEGURANÇA (o nome vai no título do destaque; a capa fica sem texto).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_04_seguranca.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "C05",
+  "id": "destaque_capa_05_parceiros",
+  "titulo": "Capa do destaque PARCEIROS",
+  "formato": "material",
+  "serie": "Capas dos Destaques do Instagram",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Capa do destaque PARCEIROS (o nome vai no título do destaque; a capa fica sem texto).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_05_parceiros.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ },
+ {
+  "codigo": "C06",
+  "id": "destaque_capa_06_comunidade",
+  "titulo": "Capa do destaque COMUNIDADE",
+  "formato": "material",
+  "serie": "Capas dos Destaques do Instagram",
+  "duracao_s": null,
+  "publicacao": null,
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Capa do destaque COMUNIDADE (o nome vai no título do destaque; a capa fica sem texto).",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\revisao\\destaques\\capa_06_comunidade.png"
+  ],
+  "capa": null,
+  "enviado_chat": null
+ }
+]

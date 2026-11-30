@@ -7,7 +7,8 @@
    "tipo": "legenda",
    "titulo": "Carrossel 'Conheça a CoinPilot' (publicado em 30/11): texto a acrescentar ao fim da legenda",
    "texto": "Atualização: no Standard, o check-in e as moedas diárias rodam sozinhos todo dia às 8h (1 conta incluída). Resgate de moedas complementares, tarefas, quiz, agenda do seu jeito e segurança avançada são do Premium (2 contas). Compare em coinpilot.com.br.",
-   "arquivos": []
+   "arquivos": [],
+   "codigo": "M01"
   },
   {
    "id": "parceiros_banner_divulgacao",
@@ -17,7 +18,8 @@
    "texto": "Banner de divulgação para os parceiros (recursos exclusivos marcados como Premium).",
    "arquivos": [
     "revisao/parceiros/banner_parceiros.png"
-   ]
+   ],
+   "codigo": "M02"
   },
   {
    "id": "parceiros_convite_oficial",
@@ -27,7 +29,8 @@
    "texto": "Convite enviado a quem vira Parceiro Oficial.",
    "arquivos": [
     "revisao/parceiros/convite_parceiro.png"
-   ]
+   ],
+   "codigo": "M03"
   },
   {
    "id": "parceiros_video_oficial",
@@ -37,7 +40,8 @@
    "texto": "Vídeo oficial com os planos novos (3 min 1 s).",
    "arquivos": [
     "revisao/parceiros/video_oficial_whatsapp.mp4"
-   ]
+   ],
+   "codigo": "M05"
   },
   {
    "id": "parceiros_guia_pdf",
@@ -47,7 +51,8 @@
    "texto": "Guia do parceiro com regras, comissões e os planos novos.",
    "arquivos": [
     "revisao/parceiros/guia_parceiro.pdf"
-   ]
+   ],
+   "codigo": "M04"
   },
   {
    "id": "destaque_capa_01_conheca",
@@ -57,7 +62,8 @@
    "texto": "Capa do destaque CONHEÇA (o nome vai no título do destaque; a capa fica sem texto).",
    "arquivos": [
     "revisao/destaques/capa_01_conheca.png"
-   ]
+   ],
+   "codigo": "C01"
   },
   {
    "id": "destaque_capa_02_como_usar",
@@ -67,7 +73,8 @@
    "texto": "Capa do destaque COMO USAR (o nome vai no título do destaque; a capa fica sem texto).",
    "arquivos": [
     "revisao/destaques/capa_02_como_usar.png"
-   ]
+   ],
+   "codigo": "C02"
   },
   {
    "id": "destaque_capa_03_planos",
@@ -77,7 +84,8 @@
    "texto": "Capa do destaque PLANOS (o nome vai no título do destaque; a capa fica sem texto).",
    "arquivos": [
     "revisao/destaques/capa_03_planos.png"
-   ]
+   ],
+   "codigo": "C03"
   },
   {
    "id": "destaque_capa_04_seguranca",
@@ -87,7 +95,8 @@
    "texto": "Capa do destaque SEGURANÇA (o nome vai no título do destaque; a capa fica sem texto).",
    "arquivos": [
     "revisao/destaques/capa_04_seguranca.png"
-   ]
+   ],
+   "codigo": "C04"
   },
   {
    "id": "destaque_capa_05_parceiros",
@@ -97,7 +106,8 @@
    "texto": "Capa do destaque PARCEIROS (o nome vai no título do destaque; a capa fica sem texto).",
    "arquivos": [
     "revisao/destaques/capa_05_parceiros.png"
-   ]
+   ],
+   "codigo": "C05"
   },
   {
    "id": "destaque_capa_06_comunidade",
@@ -107,7 +117,8 @@
    "texto": "Capa do destaque COMUNIDADE (o nome vai no título do destaque; a capa fica sem texto).",
    "arquivos": [
     "revisao/destaques/capa_06_comunidade.png"
-   ]
+   ],
+   "codigo": "C06"
   },
   {
    "id": "destaque_capa_07_clientes_futuro",
@@ -117,7 +128,8 @@
    "texto": "Capa do destaque CLIENTES (futuro: não publicar ainda) (o nome vai no título do destaque; a capa fica sem texto).",
    "arquivos": [
     "revisao/destaques/capa_07_clientes_futuro.png"
-   ]
+   ],
+   "codigo": "C07"
   }
  ]
 }

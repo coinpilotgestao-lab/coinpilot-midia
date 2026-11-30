@@ -45,11 +45,14 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V01",
    "titulo": "O despertador inimigo",
-   "enviado_chat": "2026-11-30T21:25:46.486Z"
+   "enviado_chat": "2026-11-30T21:25:46.486Z",
+   "buffer_id": "6b0dec68e0b2b86c89e5c942",
+   "chave": "ab9c5996b41285fa",
+   "agendado_em": "2026-11-30T21:36:40.307Z"
   },
   {
    "id": "2026-12-01_img1_planos_comparativo",

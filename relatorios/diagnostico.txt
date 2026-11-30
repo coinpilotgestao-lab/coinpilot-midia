@@ -1,118 +1,76 @@
-== Query (OBJECT)
-    dailyPostingLimits ( input:NON_NULL<DailyPostingLimitsInput> )
-    channel ( input:NON_NULL<ChannelInput> )
-    channels ( input:NON_NULL<ChannelsInput> )
-    aggregatedPostMetrics ( input:NON_NULL<AggregatedPostMetricsInput> )
-    post ( input:NON_NULL<PostInput> )
-    posts ( after:String, first:Int, input:NON_NULL<PostsInput> )
-    postTemplate ( input:NON_NULL<PostTemplateInput> )
-    postTemplates ( after:String, first:Int, input:NON_NULL<PostTemplatesInput> )
-== Mutation (OBJECT)
-    createPost ( input:NON_NULL<CreatePostInput> )
-    deletePost ( input:NON_NULL<DeletePostInput> )
-    editPost ( input:NON_NULL<EditPostInput> )
-    movePostInQueue ( input:NON_NULL<MovePostInQueueInput> )
-    publishPostNow ( input:NON_NULL<PublishPostNowInput> )
-    addPostToContentItem ( input:NON_NULL<AddPostToContentItemInput> )
-    promoteContentItemDraftToPosts ( input:NON_NULL<PromoteContentItemDraftToPostsInput> )
-    removePostFromContentItem ( input:NON_NULL<RemovePostFromContentItemInput> )
-    createPostTemplate ( input:NON_NULL<CreatePostTemplateInput> )
-    deletePostTemplate ( input:NON_NULL<DeletePostTemplateInput> )
-    updatePostTemplate ( input:NON_NULL<UpdatePostTemplateInput> )
-== PostsInput (INPUT_OBJECT)
-    filter PostsFiltersInput
-    organizationId NON_NULL<OrganizationId>
-    sort LIST<NON_NULL<PostSortInput>>
-== PostsFiltersInput (INPUT_OBJECT)
-    channelIds LIST<NON_NULL<ChannelId>>
-    dueAt DateTimeComparator
-    dueAtPresence DateTimePresence
-    postTypes LIST<NON_NULL<PostType>>
-    status LIST<NON_NULL<PostStatus>>
-    tags TagComparator
-    createdAt DateTimeComparator
-== PostStatus (ENUM)
-    enum draft
-    enum error
-    enum needs_approval
-    enum scheduled
-    enum sending
-    enum sent
-== CreatePostInput (INPUT_OBJECT)
-    aiAssisted Boolean
-    assets NON_NULL<LIST<NON_NULL<AssetInput>>>
+== AssetInput (INPUT_OBJECT)
+    document DocumentAssetInput
+    image ImageAssetInput
+    video VideoAssetInput
+== ImageMetadataInput (INPUT_OBJECT)
+    altText NON_NULL<String>
+    animatedThumbnail String
+    userTags LIST<NON_NULL<UserTagInput>>
+== VideoMetadataInput (INPUT_OBJECT)
+    thumbnailOffset Int
+    title String
+== PostSortableKey (ENUM)
+    enum dueAt
+    enum createdAt
+== SortDirection (ENUM)
+    enum asc
+    enum desc
+CreatePostPayload -> {"data":{"__type":null}}
+== Post (OBJECT)
+    id NON_NULL<PostId>
+    allowedActions NON_NULL<LIST<>>
+    assets NON_NULL<LIST<>>
+    author Author
+    channel NON_NULL<Channel>
     channelId NON_NULL<ChannelId>
-    draftId DraftId
+    channelService NON_NULL<Service>
+    contentItemId ContentItemId
     dueAt DateTime
+    error PostPublishingError
+    externalLink String
     ideaId IdeaId
-    metadata PostInputMetaData
-    mode NON_NULL<ShareMode>
-    needsApproval NON_NULL<Boolean>
-    saveToDraft Boolean
-    schedulingType NON_NULL<SchedulingType>
-    source String
-    tagIds LIST<NON_NULL<TagId>>
-    text String
-== AssetsInput (INPUT_OBJECT)
-    ids NON_NULL<LIST<NON_NULL<AssetId>>>
-    organizationId NON_NULL<OrganizationId>
-== ImageAssetInput (INPUT_OBJECT)
-    metadata ImageMetadataInput
-    thumbnailUrl String
-    url NON_NULL<String>
-== VideoAssetInput (INPUT_OBJECT)
-    metadata VideoMetadataInput
-    thumbnailUrl String
-    url NON_NULL<String>
-== PostInputMetaData (INPUT_OBJECT)
-    bluesky BlueskyPostMetadataInput
-    facebook FacebookPostMetadataInput
-    google GoogleBusinessPostMetadataInput
-    instagram InstagramPostMetadataInput
-    linkedin LinkedInPostMetadataInput
-    mastodon MastodonPostMetadataInput
-    pinterest PinterestPostMetadataInput
-    substack SubstackPostMetadataInput
-    threads ThreadsPostMetadataInput
-    tiktok TikTokPostMetadataInput
-    twitter TwitterPostMetadataInput
-    youtube YoutubePostMetadataInput
-== InstagramPostMetadataInput (INPUT_OBJECT)
-    collaborators LIST<NON_NULL<String>>
-    firstComment String
-    geolocation InstagramGeolocationInput
-    isAiGenerated Boolean
-    link String
-    shouldShareToFeed NON_NULL<Boolean>
-    stickerFields InstagramStickerFieldsInput
-    trialReelGraduationStrategy InstagramTrialReelGraduationStrategy
-    type NON_NULL<PostType>
-== PostType (ENUM)
-    enum carousel
-    enum event
-    enum ghost_post
-    enum offer
-    enum post
-    enum reel
-    enum regularVideo
-    enum short
-    enum story
-    enum thread
-    enum whats_new
-== SchedulingType (ENUM)
-    enum automatic
-    enum notification
-== ShareMode (ENUM)
-    enum addToQueue
-    enum customScheduled
-    enum shareNext
-    enum shareNow
-== PostSortInput (INPUT_OBJECT)
-    direction NON_NULL<SortDirection>
-    field NON_NULL<PostSortableKey>
-== DateTimeComparator (INPUT_OBJECT)
-    end DateTime
-    start DateTime
-== ChannelInput (INPUT_OBJECT)
-    id NON_NULL<ChannelId>
+    isCustomScheduled NON_NULL<Boolean>
+    metadata PostMetadata
+    metrics LIST<NON_NULL<>>
+    metricsUpdatedAt DateTime
+    notificationStatus NotificationStatus
+    schedulingType SchedulingType
+    sentAt DateTime
+    sharedNow NON_NULL<Boolean>
+    shareMode NON_NULL<ShareMode>
+    status NON_NULL<PostStatus>
+    tags NON_NULL<LIST<>>
+    text NON_NULL<String>
+    via NON_NULL<PostVia>
+    createdAt NON_NULL<DateTime>
+    updatedAt NON_NULL<DateTime>
+== PostActionSuccess (OBJECT)
+    post NON_NULL<Post>
+== MutationError (INTERFACE)
+    union VoidMutationError
+    union InvalidInputError
+    union NotFoundError
+    union UnauthorizedError
+    union UnexpectedError
+    union LimitReachedError
+    union DuplicateError
+    union ChannelRefreshRequired
+    union RestProxyError
+    union CollaborationNoteThreadClosedError
+    union CreateContentItemVariantInvalidInputError
+    union CreateContentItemVariantLimitReachedError
+    union CreateContentItemVariantNotFoundError
+    union CreateContentItemFailure
+    union CreateContentItemDraftFailure
+    union UpdateContentItemFailure
+    union ContentItemStateError
+    union UpdateContentItemDraftFailure
+    union PostChannelNotFoundError
+    union PostInvalidInputError
+    union PostLimitReachedError
+    union PromoteContentItemDraftToPostsFailure
+    union PostNotDeletableError
+    union DeleteContentItemFailure
+== DeletePostInput (INPUT_OBJECT)
+    id NON_NULL<PostId>
 CANAIS {"channels":[{"id":"6b0d2a1c8541f09ecbf27df3","name":"coinpilotbr","service":"instagram","isQueuePaused":false}]} esperado 6b0d2a1c8541f09ecbf27df3

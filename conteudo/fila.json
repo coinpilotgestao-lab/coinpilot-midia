@@ -214,14 +214,16 @@
      "Tudo do Standard. E muito mais."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I02",
    "titulo": "Premium: tudo do Standard e mais",
    "enviado_chat": "2026-11-30T21:25:46.486Z",
    "buffer_id": "6b0deae6cee9b4d22cfcb089",
    "chave": "85c0323fd0bbf7f4",
-   "agendado_em": "2026-11-30T21:30:15.015Z"
+   "agendado_em": "2026-11-30T21:30:15.015Z",
+   "publicado_em": "2026-12-01T23:00:31.802Z",
+   "link": "https://www.instagram.com/p/Dga80zwm8pD/"
   },
   {
    "id": "2026-12-01_reel2_seguranca_premium",

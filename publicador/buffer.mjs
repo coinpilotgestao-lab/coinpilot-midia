@@ -6,7 +6,7 @@
 // avisa por e-mail quando a execução falha). Sem BUFFER_TOKEN = modo teste (não chama o Buffer).
 // Variáveis: BUFFER_TOKEN (segredo), BUFFER_ORG, BUFFER_CANAL, MIDIA_BASE (URL pública das mídias).
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validarItem } from './validar.mjs';
@@ -36,7 +36,7 @@ async function gql(query, variables = {}) {
   throw new Error('Buffer: limite de requisições');
 }
 const Q_AGENDADOS = `query($org:OrganizationId!,$canal:ChannelId!){posts(first:50,input:{organizationId:$org,filter:{status:[scheduled,sending],channelIds:[$canal]}}){edges{node{id text dueAt status}}}}`;
-const Q_ENVIADOS = `query($org:OrganizationId!,$canal:ChannelId!){posts(first:50,input:{organizationId:$org,sort:[{field:dueAt,direction:desc}],filter:{status:[sent,error],channelIds:[$canal]}}){edges{node{id dueAt status externalLink}}}}`;
+const Q_ENVIADOS = `query($org:OrganizationId!,$canal:ChannelId!){posts(first:50,input:{organizationId:$org,sort:[{field:dueAt,direction:desc}],filter:{status:[sent,error],channelIds:[$canal]}}){edges{node{id text dueAt status externalLink}}}}`;
 const M_APAGAR = `mutation($input:DeletePostInput!){deletePost(input:$input){__typename}}`;
 const M_CRIAR = `mutation($input:CreatePostInput!){createPost(input:$input){__typename ... on PostActionSuccess{post{id dueAt status}} ... on MutationError{message}}}`;
 
@@ -51,6 +51,7 @@ function entrada(it) {
 }
 
 const fila = JSON.parse(readFileSync(FILA, 'utf8'));
+const GRADE = JSON.parse(readFileSync(resolve(RAIZ, 'conteudo/grade.json'), 'utf8'));
 // 1) o que já está agendado no Buffer (dedup e limite da fila)
 let idsNoBufferInicial;
 const agendados = TESTE ? [] : (await gql(Q_AGENDADOS, { org: BUFFER_ORG, canal: BUFFER_CANAL })).posts.edges.map((e) => e.node);
@@ -102,12 +103,91 @@ if (!TESTE) {
   const enviados = new Map(fim.filter((p) => p.status === 'sent').map((p) => [p.id, p]));
   const comErro = new Set(fim.filter((p) => p.status === 'error').map((p) => p.id));
   const aindaAgendados = idsNoBuffer;
+  const textosEnviados = new Set(fim.filter((p) => p.status === 'sent' && p.text).map((p) => p.text.slice(0, 60)));
   for (const it of fila.itens) {
     if (it.estado !== 'agendado' || !it.buffer_id || it.buffer_id === 'ja-agendado') continue;
-    if (enviados.has(it.buffer_id)) { it.estado = 'publicado'; it.publicado_em = new Date().toISOString(); it.link = enviados.get(it.buffer_id).externalLink || undefined; continue; }
-    if (comErro.has(it.buffer_id)) { it.estado = 'erro'; it.erro = 'o Buffer não conseguiu publicar'; alertas.push(it.id + ': falha na publicação (confira o Buffer)'); continue; }
-    if (Date.parse(it.data) < agora - 2 * 3600000 && !aindaAgendados.has(it.buffer_id)) { it.estado = 'erro'; it.erro = 'não publicado 2 h após o horário'; alertas.push(`${it.id}: não foi publicado (confira o Buffer)`); }
+    // Publicado = o Buffer devolveu o link do post no Instagram. "Enviado" sem link não conta (01/12/2026).
+    const env = enviados.get(it.buffer_id);
+    if (env) {
+      if (env.externalLink) { it.estado = 'publicado'; it.publicado_em = new Date().toISOString(); it.link = env.externalLink; delete it.sem_link_desde; continue; }
+      it.sem_link_desde ??= new Date().toISOString();
+      if (agora - Date.parse(it.sem_link_desde) > 3 * 3600000) alertas.push(`${it.id}: o Buffer diz enviado, mas sem link do Instagram há mais de 3 h (conferir o perfil)`);
+      else avisos.push(`${it.id}: enviado pelo Buffer, aguardando o link do Instagram`);
+      continue;
+    }
+    const doBuffer = comErro.has(it.buffer_id);
+    if (!doBuffer && !(Date.parse(it.data) < agora - 2 * 3600000 && !aindaAgendados.has(it.buffer_id))) continue;
+    const motivo = doBuffer ? 'o Buffer não conseguiu publicar' : 'não publicado 2 h após o horário';
+    (it.falhas ??= []).push({ quando: new Date().toISOString(), horario: it.data, motivo });
+    // Reagendamento seguro: UMA vez, mesmo conteúdo aprovado (hash preso ao horário aprovado), próximo horário livre do
+    // mesmo tipo na grade, e só se nenhum post com a mesma legenda já saiu (evita duplicar).
+    const jaSaiu = it.tipo !== 'story' && it.legenda && textosEnviados.has(it.legenda.slice(0, 60));
+    const nova = !it.reagendado && !jaSaiu && aprovacaoValida(it, aprovacoes, MIDIA_DIR) ? proximoHorarioLivre(it) : null;
+    delete it.buffer_id; delete it.chave; delete it.agendado_em;
+    if (nova) {
+      it.data_aprovada ??= it.data; it.reagendado = { de: it.data, para: nova, motivo, em: new Date().toISOString() };
+      it.data = nova; it.estado = 'aprovado';
+      alertas.push(`${it.id}: ${motivo}; reagendado 1 vez para ${brt(nova)} (Brasília)`);
+    } else {
+      it.estado = 'erro'; it.erro = motivo + (jaSaiu ? ' (post igual já saiu: não reagendado)' : it.reagendado ? ' (já reagendado 1 vez)' : '');
+      alertas.push(`${it.id}: ${it.erro}`);
+    }
   }
+}
+// 3) Monitor da grade (01/12/2026): próximas 48 h contra conteudo/grade.json, registro de publicadas/perdidas e aviso
+// (uma vez por dia, por e-mail do GitHub) quando falta conteúdo aprovado para a meta do dia.
+const ativo = (i) => ['aprovado', 'agendado', 'publicado'].includes(i.estado);
+const familia = (i) => (i.tipo === 'reel' ? 'reel' : i.tipo === 'story' ? 'story' : 'imagem');
+function brt(d) { return new Date(Date.parse(d) + GRADE.utc_offset_h * 3600000).toISOString().slice(0, 16).replace('T', ' '); }
+function slotsDoDia(diaBrt, fam) { return GRADE[fam].map((h) => new Date(`${diaBrt}T${h}:00.000Z`).getTime() - GRADE.utc_offset_h * 3600000); }
+function proximoHorarioLivre(it) {
+  const fam = familia(it); if (fam === 'story') return new Date(agora + 30 * 60000).toISOString();
+  const ocupados = fila.itens.filter((i) => i !== it && ativo(i)).map((i) => Date.parse(i.data));
+  for (let d = 0; d < 3; d++) {
+    const dia = brt(new Date(agora + d * 86400000).toISOString()).slice(0, 10);
+    for (const t of slotsDoDia(dia, fam)) if (t > agora + 40 * 60000 && !ocupados.some((o) => Math.abs(o - t) < 60 * 60000)) return new Date(t).toISOString();
+  }
+  return null;
+}
+{
+  const tol = (GRADE.tolerancia_minutos || 45) * 60000;
+  const hoje = brt(new Date(agora).toISOString()).slice(0, 10);
+  const dias = [0, 1, 2].map((d) => brt(new Date(agora + d * 86400000).toISOString()).slice(0, 10));
+  const slots = [];
+  for (const dia of dias) for (const fam of ['imagem', 'reel']) for (const t of slotsDoDia(dia, fam)) {
+    if (t < agora - 3600000 || t > agora + 48 * 3600000) continue;
+    const it = fila.itens.find((i) => ativo(i) && familia(i) === fam && Math.abs(Date.parse(i.data) - t) < tol);
+    slots.push({ horario: brt(new Date(t).toISOString()), tipo: fam, item: it?.id || null, estado: it?.estado || 'VAZIO' });
+  }
+  slots.sort((a, b) => a.horario.localeCompare(b.horario));
+  const porDia = {};
+  for (const dia of dias) {
+    const doDia = fila.itens.filter((i) => ativo(i) && brt(i.data).startsWith(dia));
+    porDia[dia] = { reel: doDia.filter((i) => familia(i) === 'reel').length, imagem: doDia.filter((i) => familia(i) === 'imagem').length, meta: GRADE.meta_dia };
+  }
+  const pendentes = fila.itens.filter((i) => ['aguardando_aprovacao', 'ajustes_solicitados'].includes(i.estado)).map((i) => i.id);
+  writeFileSync(resolve(RAIZ, 'relatorios', 'grade_48h.json'), JSON.stringify({ quando: new Date().toISOString(), fuso: 'Brasília (UTC-3)', por_dia: porDia, aguardando_aprovacao: pendentes, slots }, null, 1));
+  const reg = { quando: new Date().toISOString(), publicados: [], perdidos: [], reagendados: [] };
+  for (const i of fila.itens) {
+    if (i.estado === 'publicado') reg.publicados.push({ id: i.id, tipo: i.tipo, horario: brt(i.data), link: i.link || null });
+    if (i.estado === 'erro' || i.estado === 'bloqueado') reg.perdidos.push({ id: i.id, tipo: i.tipo, horario: brt(i.data), motivo: i.erro || i.estado });
+    if (i.reagendado) reg.reagendados.push({ id: i.id, de: brt(i.reagendado.de), para: brt(i.reagendado.para), motivo: i.reagendado.motivo });
+  }
+  writeFileSync(resolve(RAIZ, 'relatorios', 'registro_publicacoes.json'), JSON.stringify(reg, null, 1));
+  // falta de conteúdo: avisa (falha da execução = e-mail) uma vez por dia, para hoje e amanhã
+  const ESTADO = resolve(RAIZ, 'relatorios', 'monitor_estado.json');
+  const est = existsSync(ESTADO) ? JSON.parse(readFileSync(ESTADO, 'utf8')) : { avisados: {} };
+  for (const dia of dias.slice(0, 2)) {
+    const p = porDia[dia]; const falta = [];
+    if (p.reel < GRADE.meta_dia.reel) falta.push(`${GRADE.meta_dia.reel - p.reel} Reel(s)`);
+    if (p.imagem < GRADE.meta_dia.imagem) falta.push(`${GRADE.meta_dia.imagem - p.imagem} imagem(ns)`);
+    if (!falta.length) continue;
+    const msg = `${dia}: faltam ${falta.join(' e ')} aprovados para a meta (${p.reel} Reel, ${p.imagem} imagem)`;
+    avisos.push(msg);
+    if (est.avisados[dia] !== msg && (dia !== hoje || p.reel === 0)) { alertas.push('falta de conteúdo: ' + msg); est.avisados[dia] = msg; }
+  }
+  for (const k of Object.keys(est.avisados)) if (k < hoje) delete est.avisados[k];
+  writeFileSync(ESTADO, JSON.stringify(est, null, 1));
 }
 if (!TESTE || process.argv.includes('--gravar')) writeFileSync(FILA, JSON.stringify(fila, null, 1));
 mkdirSync(resolve(RAIZ, 'relatorios'), { recursive: true });

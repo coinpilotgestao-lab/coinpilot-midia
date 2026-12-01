@@ -12,7 +12,10 @@ export const STATUS = ['aguardando_aprovacao', 'ajustes_solicitados', 'aprovado'
 
 export function hashItem(it, raizMidia) {
   const h = createHash('sha256');
-  h.update(JSON.stringify([it.id, it.tipo, it.data ? new Date(it.data).toISOString() : null, it.legenda || '', it.alt || '', it.capa_s ?? null, it.rede || 'instagram']));
+  // data_aprovada: horário que o proprietário aprovou. Só o reagendamento seguro do buffer.mjs (falha de publicação,
+  // 1 vez) muda it.data e guarda o original aqui; o conteúdo continua preso ao hash.
+  const d = it.data_aprovada ?? it.data;
+  h.update(JSON.stringify([it.id, it.tipo, d ? new Date(d).toISOString() : null, it.legenda || '', it.alt || '', it.capa_s ?? null, it.rede || 'instagram']));
   for (const a of it.arquivos || []) {
     const f = resolve(raizMidia, a);
     h.update(`|${a}|`);

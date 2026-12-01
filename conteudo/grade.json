@@ -1,0 +1,8 @@
+{
+ "nota": "Grade oficial (Donelli 01/12/2026): 3 a 4 Reels e 2 imagens/carrosséis por dia, horário de Brasília (UTC-3, sem horário de verão). O monitor (publicador/buffer.mjs) confere as próximas 48 h contra esta grade e avisa quando falta conteúdo aprovado.",
+ "utc_offset_h": -3,
+ "reel": ["11:00", "13:15", "16:30", "21:00"],
+ "imagem": ["09:00", "18:30"],
+ "meta_dia": { "reel": 3, "imagem": 2 },
+ "tolerancia_minutos": 45
+}

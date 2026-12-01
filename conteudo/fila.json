@@ -111,14 +111,16 @@
      "Manual cansa. Automático descansa."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I01",
    "titulo": "5 erros de quem faz tudo no manual",
    "enviado_chat": "2026-11-30T21:25:46.486Z",
    "buffer_id": "6b0deae5a1eb8812cc69b318",
    "chave": "3e99fcce1770c653",
-   "agendado_em": "2026-11-30T21:30:13.615Z"
+   "agendado_em": "2026-11-30T21:30:13.615Z",
+   "publicado_em": "2026-12-01T13:23:38.683Z",
+   "link": "https://www.instagram.com/p/DgZ76fckWPG/"
   },
   {
    "id": "2026-12-01_reel1_bom_dia_standard",

@@ -265,11 +265,14 @@
      "Segurança avançada é exclusiva do Premium. Compare os planos em coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V02",
    "versao": 2,
-   "enviado_chat": "2026-11-30T22:45:29.085Z"
+   "enviado_chat": "2026-11-30T22:45:29.085Z",
+   "buffer_id": "6b0e1bd50349b74ed56c135d",
+   "chave": "e390a90749b2261f",
+   "agendado_em": "2026-12-01T00:59:01.574Z"
   },
   {
    "id": "2026-12-02_img1_premium_seguranca",

@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-01T00:06:12.333Z",
+ "quando": "2026-12-01T00:59:01.744Z",
  "teste": false,
- "criados": 0,
+ "criados": 1,
  "removidos_sem_aprovacao": 0,
- "naFila": 4,
+ "naFila": 5,
  "alertas": [],
  "avisos": []
 }

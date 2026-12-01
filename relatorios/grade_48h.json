@@ -1,0 +1,105 @@
+{
+ "quando": "2026-12-01T23:52:00.841Z",
+ "fuso": "Brasília (UTC-3)",
+ "por_dia": {
+  "2026-12-01": {
+   "reel": 1,
+   "imagem": 2,
+   "meta": {
+    "reel": 3,
+    "imagem": 2
+   }
+  },
+  "2026-12-02": {
+   "reel": 0,
+   "imagem": 2,
+   "meta": {
+    "reel": 3,
+    "imagem": 2
+   }
+  },
+  "2026-12-03": {
+   "reel": 0,
+   "imagem": 0,
+   "meta": {
+    "reel": 3,
+    "imagem": 2
+   }
+  }
+ },
+ "aguardando_aprovacao": [],
+ "slots": [
+  {
+   "horario": "2026-12-01 21:00",
+   "tipo": "reel",
+   "item": "2026-12-01_reel2_central_01_protecao",
+   "estado": "agendado"
+  },
+  {
+   "horario": "2026-12-02 09:00",
+   "tipo": "imagem",
+   "item": "2026-12-02_img1_mito_verdade_01",
+   "estado": "agendado"
+  },
+  {
+   "horario": "2026-12-02 11:00",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-02 13:15",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-02 16:30",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-02 18:30",
+   "tipo": "imagem",
+   "item": "2026-12-02_img2_ficha_pilot",
+   "estado": "agendado"
+  },
+  {
+   "horario": "2026-12-02 21:00",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-03 09:00",
+   "tipo": "imagem",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-03 11:00",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-03 13:15",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-03 16:30",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-03 18:30",
+   "tipo": "imagem",
+   "item": null,
+   "estado": "VAZIO"
+  }
+ ]
+}

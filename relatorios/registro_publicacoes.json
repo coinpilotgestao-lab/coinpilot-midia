@@ -1,0 +1,31 @@
+{
+ "quando": "2026-12-01T23:52:00.841Z",
+ "publicados": [
+  {
+   "id": "teste-story-dica-checkin",
+   "tipo": "story",
+   "horario": "2026-11-30 05:21",
+   "link": "https://www.instagram.com/stories/coinpilotbr/4041688710786104624"
+  },
+  {
+   "id": "2026-12-01_reel1_r01_despertador_inimigo",
+   "tipo": "reel",
+   "horario": "2026-11-30 19:00",
+   "link": "https://www.instagram.com/reel/DgYbZLQpD2G/"
+  },
+  {
+   "id": "2026-12-01_img1_manual_erros_5",
+   "tipo": "carrossel",
+   "horario": "2026-12-01 09:00",
+   "link": "https://www.instagram.com/p/DgZ76fckWPG/"
+  },
+  {
+   "id": "2026-12-01_img2_premium_tudo_e_mais",
+   "tipo": "post",
+   "horario": "2026-12-01 18:30",
+   "link": "https://www.instagram.com/p/Dga80zwm8pD/"
+  }
+ ],
+ "perdidos": [],
+ "reagendados": []
+}

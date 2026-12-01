@@ -1,9 +1,14 @@
 {
- "quando": "2026-12-01T23:00:31.803Z",
+ "quando": "2026-12-01T23:52:00.842Z",
  "teste": false,
  "criados": 0,
  "removidos_sem_aprovacao": 0,
  "naFila": 3,
- "alertas": [],
- "avisos": []
+ "alertas": [
+  "falta de conteúdo: 2026-12-02: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
+ ],
+ "avisos": [
+  "2026-12-01: faltam 2 Reel(s) aprovados para a meta (1 Reel, 2 imagem)",
+  "2026-12-02: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
+ ]
 }

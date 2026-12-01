@@ -60,6 +60,13 @@ if (cmd === 'status') {
   }
   writeFileSync(APROV, JSON.stringify(aprov, null, 1));
   writeFileSync(FILA, JSON.stringify(fila, null, 1));
+} else if (cmd === 'pausar' || cmd === 'retomar') {
+  // Pausa administrativa (01/12/2026): o agendador tira do Buffer o que está agendado e não agenda nada até "retomar".
+  const CFG = resolve(RAIZ, 'conteudo/config.json');
+  const cfg = JSON.parse(readFileSync(CFG, 'utf8'));
+  cfg.pausado = cmd === 'pausar'; cfg.pausa_motivo = cmd === 'pausar' ? (nota || 'pausa administrativa') : null; cfg.pausa_em = cmd === 'pausar' ? agora : null;
+  writeFileSync(CFG, JSON.stringify(cfg, null, 1) + '\n');
+  console.log(cmd === 'pausar' ? `PAUSADO (${cfg.pausa_motivo}). Faça commit e push: o agendador aplica na hora.` : 'Publicações retomadas. Faça commit e push.');
 } else {
-  console.log('comandos: status | aprovar --por "..." <ids> | ajustes --nota "..." <ids> | revogar <ids>');
+  console.log('comandos: status | aprovar --por "..." <ids> | ajustes --nota "..." <ids> | revogar <ids> | pausar [--nota "motivo"] | retomar');
 }

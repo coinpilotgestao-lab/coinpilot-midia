@@ -10,7 +10,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validarItem } from './validar.mjs';
-import { aprovacaoValida, lerAprovacoes } from './aprovacao.mjs';
+import { aprovacaoValida, hashItem, lerAprovacoes } from './aprovacao.mjs';
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FILA = resolve(RAIZ, process.env.FILA || 'conteudo/fila.json');
@@ -52,6 +52,7 @@ function entrada(it) {
 
 const fila = JSON.parse(readFileSync(FILA, 'utf8'));
 const GRADE = JSON.parse(readFileSync(resolve(RAIZ, 'conteudo/grade.json'), 'utf8'));
+const CONFIG = existsSync(resolve(RAIZ, 'conteudo/config.json')) ? JSON.parse(readFileSync(resolve(RAIZ, 'conteudo/config.json'), 'utf8')) : { aprovacao: 'manual', pausado: false };
 // 1) o que já está agendado no Buffer (dedup e limite da fila)
 let idsNoBufferInicial;
 const agendados = TESTE ? [] : (await gql(Q_AGENDADOS, { org: BUFFER_ORG, canal: BUFFER_CANAL })).posts.edges.map((e) => e.node);
@@ -78,8 +79,35 @@ for (const it of fila.itens) {
 }
 const nossos = new Set(fila.itens.map((i) => i.buffer_id).filter(Boolean));
 for (const p of agendados) if (idsNoBuffer.has(p.id) && !nossos.has(p.id)) avisos.push(`post ${p.id} (${p.dueAt}) está no Buffer fora da fila (agendado à mão?)`);
+// 1c) PAUSA ADMINISTRATIVA (conteudo/config.json "pausado": true): tira do Buffer o que está agendado e não agenda nada.
+if (CONFIG.pausado) {
+  for (const it of fila.itens) {
+    if (it.estado !== 'agendado' || !it.buffer_id || !idsNoBuffer.has(it.buffer_id) || TESTE) continue;
+    try {
+      const r = (await gql(M_APAGAR, { input: { id: it.buffer_id } })).deletePost;
+      if (!r || /Failure|Error/.test(r.__typename)) throw new Error(r?.__typename || 'sem resposta');
+      idsNoBuffer.delete(it.buffer_id); delete it.buffer_id; delete it.chave; delete it.agendado_em; it.estado = 'aprovado';
+    } catch (e) { alertas.push(`${it.id}: pausa pedida, mas não saiu do Buffer (${String(e.message).slice(0, 120)})`); }
+  }
+  avisos.push(`PUBLICAÇÕES PAUSADAS${CONFIG.pausa_motivo ? ': ' + CONFIG.pausa_motivo : ''}`);
+}
+// 1d) APROVAÇÃO AUTOMÁTICA (autorização permanente do Donelli, 01/12/2026; conteudo/config.json "aprovacao": "automatica").
+// Chega aqui só o que já passou no QC técnico da produção e na revisão interna do diretor (rotina_producao liberar);
+// o validar.mjs confere as regras comerciais e da plataforma. "ajustes_solicitados" (pedido do dono) não é aprovado sozinho.
+let autoAprovados = 0;
+if (CONFIG.aprovacao === 'automatica' && !CONFIG.pausado) {
+  for (const it of fila.itens) {
+    if (it.estado !== 'aguardando_aprovacao' || !it.data || Date.parse(it.data) < agora) continue;
+    const erros = validarItem(it, MIDIA_DIR);
+    if (erros.length) { it.estado = 'bloqueado'; it.erro = erros.join('; '); alertas.push(`${it.id}: bloqueado na aprovação automática (${it.erro})`); continue; }
+    aprovacoes.itens[it.id] = { hash: hashItem(it, MIDIA_DIR), por: `aprovação interna automática (QC + revisão do diretor); ${CONFIG.autorizacao}`, aprovado_em: new Date().toISOString(), automatica: true };
+    it.estado = 'aprovado'; autoAprovados++;
+  }
+  if (autoAprovados && !TESTE) writeFileSync(resolve(RAIZ, 'conteudo/aprovacoes.json'), JSON.stringify(aprovacoes, null, 1));
+}
 let naFila = idsNoBuffer.size, criados = 0;
 for (const it of fila.itens.sort((a, b) => Date.parse(a.data) - Date.parse(b.data))) {
+  if (CONFIG.pausado) break;
   if (it.estado !== 'aprovado' || it.buffer_id) continue;
   if (!aprovacaoValida(it, aprovacoes, MIDIA_DIR)) { it.estado = 'aguardando_aprovacao'; continue; } // "aprovado" sem registro válido não passa
   const quando = Date.parse(it.data);
@@ -191,7 +219,7 @@ function proximoHorarioLivre(it) {
 }
 if (!TESTE || process.argv.includes('--gravar')) writeFileSync(FILA, JSON.stringify(fila, null, 1));
 mkdirSync(resolve(RAIZ, 'relatorios'), { recursive: true });
-writeFileSync(resolve(RAIZ, 'relatorios', 'ultima_execucao.json'), JSON.stringify({ quando: new Date().toISOString(), teste: TESTE, criados, removidos_sem_aprovacao: removidos, naFila, alertas, avisos }, null, 1));
+writeFileSync(resolve(RAIZ, 'relatorios', 'ultima_execucao.json'), JSON.stringify({ quando: new Date().toISOString(), teste: TESTE, modo: CONFIG.pausado ? 'pausado' : CONFIG.aprovacao, auto_aprovados: autoAprovados, criados, removidos_sem_aprovacao: removidos, naFila, alertas, avisos }, null, 1));
 console.log(`${TESTE ? 'MODO TESTE: ' : ''}${removidos} removido(s) sem aprovação; ${criados} agendado(s); ${naFila} na fila do Buffer; ${alertas.length} alerta(s).`);
 for (const a of alertas) console.error('ALERTA', a);
 for (const a of avisos) console.log('AVISO', a);

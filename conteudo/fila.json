@@ -552,6 +552,37 @@
    "erro": "Invalid post: Image could not be read from its URL."
   },
   {
+   "id": "2026-12-03_reel3_r09_janela_so_minha",
+   "titulo": "Uma janela só minha",
+   "tipo": "reel",
+   "tema": "r09_janela_so_minha",
+   "data": "2026-12-03T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-03_reel3_r09_janela_so_minha.mp4"
+   ],
+   "legenda": "O Pilot pediu um cantinho só dele. 🪟😄\n\nQuando a rodada começa, ele abre uma janela própria e você continua usando o Chrome normalmente: cada um na sua.\n\ncoinpilot.com.br\n\n#CoinPilot #produtividade #automacao #rotina #humor",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "rodada em janela própria: você continua usando o Chrome normalmente",
+    "objetivo": "tirar o medo de \"vai atrapalhar meu navegador\" com humor de escritório",
+    "duracao": "28 s",
+    "ideia": "Pilot de mãos na cintura: \"todo profissional merece um cantinho só dele\"",
+    "estrutura": "pedido do Pilot → tela real (balão da janela própria) → piada de colega de mesa → fecho",
+    "roteiro": [
+     "Todo profissional merece um cantinho só dele. Eu? Eu peço uma janela.",
+     "Quando a rodada começa, eu abro uma janela separada e trabalho nela.",
+     "E você continua usando o Chrome normalmente. Cada um na sua janela.",
+     "É tipo dividir o escritório… só que eu não pego o seu grampeador.",
+     "CoinPilot: eu na minha janela, você na sua. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V07"
+  },
+  {
    "id": "2026-12-03_reel1_duas_contas",
    "tipo": "reel",
    "tema": "duas_contas",

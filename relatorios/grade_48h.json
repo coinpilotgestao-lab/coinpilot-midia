@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-02T02:44:16.390Z",
+ "quando": "2026-12-02T02:46:00.550Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-01": {
@@ -19,7 +19,7 @@
    }
   },
   "2026-12-03": {
-   "reel": 3,
+   "reel": 4,
    "imagem": 2,
    "meta": {
     "reel": 3,
@@ -98,8 +98,8 @@
   {
    "horario": "2026-12-03 21:00",
    "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-03_reel2_r12_estatua",
+   "estado": "aprovado"
   }
  ]
 }

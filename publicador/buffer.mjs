@@ -2,8 +2,8 @@
 // Lê conteudo/fila.json e, para itens com APROVAÇÃO VÁLIDA do proprietário (aprovacao.mjs: hash do conteúdo) das próximas JANELA_H horas, cria o post agendado no Buffer
 // (API GraphQL oficial, chave pessoal). Depois confere o que já passou do horário: publicado ou falhou.
 // Proteções: validação de conteúdo (validar.mjs), sem duplicar (id gravado + conferência na fila do Buffer),
-// fila do Buffer limitada (MAX_NA_FILA), registro de falhas em relatorios/alertas.json e saída com erro (o GitHub
-// avisa por e-mail quando a execução falha). Sem BUFFER_TOKEN = modo teste (não chama o Buffer).
+// fila do Buffer limitada (MAX_NA_FILA), registro de falhas em relatorios/alertas.json; quem decide a falha da execução (e-mail do GitHub)
+// é o rodar.mjs (02/12/2026), que separa falha técnica de falta de conteúdo e não repete o mesmo aviso. Sem BUFFER_TOKEN = modo teste (não chama o Buffer).
 // Variáveis: BUFFER_TOKEN (segredo), BUFFER_ORG, BUFFER_CANAL, MIDIA_BASE (URL pública das mídias).
 // TikTok (preparado em 01/12/2026, DESLIGADO por padrão): só liga com a variável BUFFER_CANAL_TIKTOK (id do canal do
 // TikTok no Buffer). Sem ela nada muda. Ligado: os mesmos Reels APROVADOS (mesmo vídeo e mesma aprovação/hash) vão também
@@ -289,4 +289,5 @@ writeFileSync(resolve(RAIZ, 'relatorios', 'ultima_execucao.json'), JSON.stringif
 console.log(`${TESTE ? 'MODO TESTE: ' : ''}${removidos} removido(s) sem aprovação; ${criados} agendado(s); ${naFila} na fila do Buffer; ${CANAL_TT ? `TikTok: ${criadosTT} agendado(s), ${naFilaTT} na fila; ` : ''}${alertas.length} alerta(s).`);
 for (const a of alertas) console.error('ALERTA', a);
 for (const a of avisos) console.log('AVISO', a);
-if (alertas.length) process.exitCode = 1; // a execução aparece como falha e o GitHub avisa por e-mail
+// 02/12/2026: quem decide se a execução falha (e-mail do GitHub) é o rodar.mjs, que classifica e junta os problemas.
+export const resultado = { alertas, avisos };

@@ -1,0 +1,15 @@
+﻿import { classificar, decidir } from '../publicador/rodar.mjs';
+const ok = (c, m) => { if (!c) { console.error('FALHOU:', m); process.exitCode = 1; } else console.log('ok', m); };
+ok(classificar('falta de conteúdo: 2026-12-02: faltam 3 Reel(s)') === 'sem_conteudo', 'falta de conteúdo');
+ok(classificar('Buffer: 401') === 'autenticacao', '401');
+ok(classificar('Buffer: limite de requisições') === 'limite_plataforma', '429');
+ok(classificar('x: o Buffer não conseguiu publicar') === 'falha_publicacao', 'publicação');
+ok(classificar('fetch failed') === 'tecnica', 'técnica');
+let e = { ativos: {}, historico: [] }, r;
+r = decidir(e, [{ tipo: 'sem_conteudo', msg: 'falta de conteúdo: a' }], '2026-12-02T10:00:00Z', '2026-12-02'); ok(!r.avisar.length, 'sem conteúdo não falha');
+r = decidir(e, [{ tipo: 'tecnica', msg: 'fetch failed' }], '2026-12-02T10:00:00Z', '2026-12-02'); ok(!r.avisar.length, 'técnica 1ª vez: tenta de novo');
+r = decidir(r.estado, [{ tipo: 'tecnica', msg: 'fetch failed' }], '2026-12-02T11:00:00Z', '2026-12-02'); ok(r.avisar.length === 1, 'técnica 2ª seguida: e-mail');
+r = decidir(r.estado, [{ tipo: 'tecnica', msg: 'fetch failed' }], '2026-12-02T12:00:00Z', '2026-12-02'); ok(!r.avisar.length, 'mesmo dia: sem repetir');
+r = decidir(r.estado, [{ tipo: 'tecnica', msg: 'fetch failed' }], '2026-12-03T12:00:00Z', '2026-12-03'); ok(r.avisar.length === 1, 'dia seguinte: 1 lembrete');
+r = decidir(r.estado, [], '2026-12-03T13:00:00Z', '2026-12-03'); ok(!Object.keys(r.estado.ativos).length && r.estado.historico.at(-1).resolvido_em, 'resolvido vai ao histórico');
+r = decidir({ ativos: {}, historico: [] }, [{ tipo: 'autenticacao', msg: 'Buffer: 401' }], '2026-12-02T10:00:00Z', '2026-12-02'); ok(r.avisar.length === 1, 'autenticação: e-mail na 1ª');

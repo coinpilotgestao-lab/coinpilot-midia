@@ -102,6 +102,42 @@
    "por": "Donelli, chat 30/11/2026: aprovo sim os videos q vc fez",
    "aprovado_em": "2026-12-01T00:58:21.565Z",
    "material": true
+  },
+  "2026-12-02_reel3_r07_cafe_das_oito": {
+   "hash": "246178c483f18d1c3c93359ba773863c70a876277bd4b27df20ce73a1c3b3891",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-02T02:29:03.754Z",
+   "automatica": true
+  },
+  "2026-12-02_reel1_r08_rodar_agora": {
+   "hash": "f27c3677bd22f6f9b58f8bc0cd209ff48e5f1be6c6a1d323ec9562f11ec06a08",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-02T02:29:03.766Z",
+   "automatica": true
+  },
+  "2026-12-02_reel4_r06_tarefas_extras": {
+   "hash": "d74b32fae6e5daf9ee394b10a66c84e41075c02dd7e00c5df1ffd67be7d40ef0",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-02T02:29:03.780Z",
+   "automatica": true
+  },
+  "2026-12-03_img1_bom_dia_cafe": {
+   "hash": "1a49f3e727dad687540a93c526b8a2bc9ec49ca95024b67509800f67c4a7c877",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-02T02:29:03.781Z",
+   "automatica": true
+  },
+  "2026-12-03_reel1_r10_tudo_anotado": {
+   "hash": "5105467aeed9488de0411ff7545254ee1cb55a5dc324e73aec8dae0e875599d1",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-02T02:29:03.795Z",
+   "automatica": true
+  },
+  "2026-12-03_img2_tarefas_extras_regras": {
+   "hash": "00f1dc3bb46073bb075e9c8db1b794f958730eb14cfe033b06c67cf5e54bef6a",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-02T02:29:03.796Z",
+   "automatica": true
   }
  }
 }

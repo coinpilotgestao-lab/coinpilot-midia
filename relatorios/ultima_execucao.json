@@ -1,14 +1,20 @@
 {
- "quando": "2026-12-02T00:56:25.788Z",
+ "quando": "2026-12-02T02:29:05.186Z",
  "teste": false,
  "modo": "automatica",
- "auto_aprovados": 0,
+ "auto_aprovados": 6,
  "criados": 0,
  "removidos_sem_aprovacao": 0,
  "naFila": 2,
- "alertas": [],
+ "alertas": [
+  "2026-12-02_reel3_r07_cafe_das_oito: falha ao agendar (Invalid post: Video could not be read from its URL.)",
+  "2026-12-02_reel1_r08_rodar_agora: falha ao agendar (Invalid post: Video could not be read from its URL.)",
+  "2026-12-02_reel4_r06_tarefas_extras: falha ao agendar (Invalid post: Video could not be read from its URL.)",
+  "2026-12-03_img1_bom_dia_cafe: falha ao agendar (Invalid post: Image could not be read from its URL.)",
+  "2026-12-03_reel1_r10_tudo_anotado: falha ao agendar (Invalid post: Video could not be read from its URL.)",
+  "2026-12-03_img2_tarefas_extras_regras: falha ao agendar (Invalid post: Image could not be read from its URL.)"
+ ],
  "avisos": [
-  "2026-12-01: faltam 2 Reel(s) aprovados para a meta (1 Reel, 2 imagem)",
-  "2026-12-02: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
+  "2026-12-01: faltam 2 Reel(s) aprovados para a meta (1 Reel, 2 imagem)"
  ]
 }

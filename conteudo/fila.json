@@ -362,9 +362,11 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V03"
+   "codigo": "V03",
+   "tentativas": 1,
+   "erro": "Invalid post: Video could not be read from its URL."
   },
   {
    "id": "2026-12-02_reel1_comparativo",
@@ -407,9 +409,11 @@
      "Rodar agora: em todos os planos da CoinPilot. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V04"
+   "codigo": "V04",
+   "tentativas": 1,
+   "erro": "Invalid post: Video could not be read from its URL."
   },
   {
    "id": "2026-12-02_reel4_r06_tarefas_extras",
@@ -439,9 +443,11 @@
      "Tarefas extras de moedas: novidade do Premium. Compare os planos em coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V05"
+   "codigo": "V05",
+   "tentativas": 1,
+   "erro": "Invalid post: Video could not be read from its URL."
   },
   {
    "id": "2026-12-02_img2_pausa_preventiva",
@@ -539,9 +545,11 @@
      "Bom dia. O check-in já foi."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "I05"
+   "codigo": "I05",
+   "tentativas": 1,
+   "erro": "Invalid post: Image could not be read from its URL."
   },
   {
    "id": "2026-12-03_reel1_duas_contas",
@@ -584,9 +592,11 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V06"
+   "codigo": "V06",
+   "tentativas": 1,
+   "erro": "Invalid post: Video could not be read from its URL."
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",
@@ -625,9 +635,11 @@
      "Tarefas extras: o combinado."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "I06"
+   "codigo": "I06",
+   "tentativas": 1,
+   "erro": "Invalid post: Image could not be read from its URL."
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",

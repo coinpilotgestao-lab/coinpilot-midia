@@ -778,7 +778,7 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V09"
   },
@@ -853,7 +853,7 @@
      "Ninguém cresce sozinho. Conta comigo: coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V10"
   },

@@ -416,14 +416,16 @@
      "Rodar agora: em todos os planos da CoinPilot. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V04",
    "tentativas": 1,
    "erro": "Invalid post: Video could not be read from its URL.",
    "buffer_id": "6b0f83194d8d8b8a7357837a",
    "chave": "2d080f0c960172dc",
-   "agendado_em": "2026-12-02T02:31:53.478Z"
+   "agendado_em": "2026-12-02T02:31:53.478Z",
+   "publicado_em": "2026-12-02T18:08:39.745Z",
+   "link": "https://www.instagram.com/reel/Dgc9gNChm2d/"
   },
   {
    "id": "2026-12-02_reel4_r06_tarefas_extras",
@@ -774,9 +776,12 @@
      "CoinPilot: você no controle. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V13"
+   "codigo": "V13",
+   "buffer_id": "6b105ea7d500e15f13644835",
+   "chave": "8232f2bda134897d",
+   "agendado_em": "2026-12-02T18:08:39.631Z"
   },
   {
    "id": "2026-12-04_img1_protecoes_essenciais",

@@ -738,6 +738,37 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-03_reel2_r12_estatua",
+   "titulo": "Estátua!",
+   "tipo": "reel",
+   "tema": "r12_estatua",
+   "data": "2026-12-04T00:00:00.000Z",
+   "arquivos": [
+    "2026-12-03_reel2_r12_estatua.mp4"
+   ],
+   "legenda": "Apertou Parar? Estátua! 🗿\n\nNa CoinPilot quem manda é você: Parar quando quiser e Rodar agora quando quiser de novo (em todos os planos, sem limite por dia).\n\ncoinpilot.com.br\n\n#CoinPilot #humor #automacao #produtividade #rotina",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "botão Parar: você manda, o Pilot para (e Rodar agora quando quiser)",
+    "objetivo": "mostrar controle do usuário com humor físico (brincadeira de estátua)",
+    "duracao": "28 s",
+    "ideia": "Pilot correndo no meio da rodada e congelando: \"Estátua!\"",
+    "estrutura": "correria → clique em Parar → congela (pausa cômica) → explica → fecho",
+    "roteiro": [
+     "Rodada começou! Check-in, tarefa, próxima tarefa…",
+     "Apertou Parar? Estátua!",
+     "Posso respirar? Brincadeira. Você mandou parar, eu paro.",
+     "E quando quiser de novo, é só apertar Rodar agora. Em todos os planos.",
+     "CoinPilot: você no controle. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V13"
+  },
+  {
    "id": "2026-12-04_img1_protecoes_essenciais",
    "tipo": "post",
    "tema": "protecoes_essenciais",

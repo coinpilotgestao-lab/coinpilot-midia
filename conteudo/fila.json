@@ -647,6 +647,37 @@
    "agendado_em": "2026-12-02T02:31:55.146Z"
   },
   {
+   "id": "2026-12-03_reel4_r11_agenda_recomendada",
+   "titulo": "Nem robô gosta de rotina engessada",
+   "tipo": "reel",
+   "tema": "r11_agenda_recomendada",
+   "data": "2026-12-03T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-03_reel4_r11_agenda_recomendada.mp4"
+   ],
+   "legenda": "Acordar todo dia no mesmo minuto? Nem robô aguenta. 🥱\n\nNo Premium, a agenda Recomendada roda todo dia num horário dentro da janela que você escolhe, mudando um pouquinho a cada dia. E tem a Personalizada, do seu jeito.\nNo Standard, a rodada é todo dia às 8h.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #agenda #automacao #rotina #produtividade",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "agenda Recomendada e Personalizada do Premium (Standard roda às 8h)",
+    "objetivo": "mostrar a agenda do Premium como conforto e controle, com humor de manhã preguiçosa",
+    "duracao": "35 s",
+    "ideia": "Pilot bocejando: \"acordar todo dia no mesmo minuto? nem robô aguenta\"",
+    "estrutura": "bocejo cômico → tela real de Ajustes (2 destaques) → comparação honesta dos planos → fecho",
+    "roteiro": [
+     "Acordar todo dia no mesmo minuto? Nem robô aguenta.",
+     "No Premium tem a agenda Recomendada: todo dia, num horário dentro da janela que você escolhe.",
+     "E o horário muda um pouquinho a cada dia. Prefere do seu jeito? Tem a Personalizada.",
+     "E no Standard? Todo dia às oito, pontualzinho. Eu sou robô, mas sou flexível.",
+     "Agenda do seu jeito, no Premium da CoinPilot. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V08"
+  },
+  {
    "id": "2026-12-03_img2_moedas_coinpilot",
    "tipo": "carrossel",
    "tema": "moedas_coinpilot",

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-02T12:28:17.833Z",
+ "quando": "2026-12-02T15:32:28.776Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -36,6 +36,12 @@
    "tipo": "carrossel",
    "horario": "2026-12-02 09:00",
    "link": "https://www.instagram.com/p/DgchA80EZxN/"
+  },
+  {
+   "id": "2026-12-02_reel3_r07_cafe_das_oito",
+   "tipo": "reel",
+   "horario": "2026-12-02 11:00",
+   "link": "https://www.instagram.com/reel/DgcuM4MKQmB/"
   }
  ],
  "perdidos": [],

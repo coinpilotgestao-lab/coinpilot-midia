@@ -364,14 +364,16 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V03",
    "tentativas": 1,
    "erro": "Invalid post: Video could not be read from its URL.",
    "buffer_id": "6b0f83185cc14d2c86b9f721",
    "chave": "a8fe933b484135ed",
-   "agendado_em": "2026-12-02T02:31:52.925Z"
+   "agendado_em": "2026-12-02T02:31:52.925Z",
+   "publicado_em": "2026-12-02T15:32:28.486Z",
+   "link": "https://www.instagram.com/reel/DgcuM4MKQmB/"
   },
   {
    "id": "2026-12-02_reel1_comparativo",
@@ -678,9 +680,12 @@
      "Agenda do seu jeito, no Premium da CoinPilot. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V08"
+   "codigo": "V08",
+   "buffer_id": "6b103a0cd6a04e456adbe5a5",
+   "chave": "90c93e31956201ff",
+   "agendado_em": "2026-12-02T15:32:28.375Z"
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",

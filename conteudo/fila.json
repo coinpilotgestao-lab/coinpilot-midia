@@ -752,6 +752,37 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-04_reel3_r13_trinta_horas",
+   "titulo": "Faz a conta",
+   "tipo": "reel",
+   "tema": "r13_trinta_horas",
+   "data": "2026-12-04T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-04_reel3_r13_trinta_horas.mp4"
+   ],
+   "legenda": "Cinco minutinhos por dia parece pouco… ⏱️\n\n5 min × 365 dias = mais de 30 horas por ano só nessa rotina.\nDeixa a rotina de moedas com o Pilot e usa esse tempo no que importa pra você.\n\ncoinpilot.com.br\n\n#CoinPilot #produtividade #tempo #rotina #automacao",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "tempo gasto todo dia com a rotina de moedas: 5 min por dia viram mais de 30 horas por ano",
+    "objetivo": "produtividade com humor: o valor do tempo que a automação devolve",
+    "duracao": "32 s",
+    "ideia": "Pilot pensativo: \"cinco minutinhos por dia… parece pouco, né?\"",
+    "estrutura": "pergunta → conta na tela → espanto cômico → o que fazer com o tempo → fecho da Narradora",
+    "roteiro": [
+     "Cinco minutinhos por dia pra lembrar do check-in e das moedas. Parece pouco, né?",
+     "Faz a conta comigo: cinco minutos, vezes trezentos e sessenta e cinco dias…",
+     "Mais de trinta horas num ano! Dá pra maratonar uma série inteira. Ou dormir. Dormir é ótimo.",
+     "Deixa a rotina das moedas comigo e usa esse tempo no que importa pra você.",
+     "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V09"
+  },
+  {
    "id": "2026-12-04_reel1_protecoes",
    "tipo": "reel",
    "tema": "protecoes",
@@ -794,6 +825,37 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-04_reel2_r05_ninguem_cresce_sozinho",
+   "titulo": "Ninguém cresce sozinho",
+   "tipo": "reel",
+   "tema": "r05_ninguem_cresce_sozinho",
+   "data": "2026-12-05T00:00:00.000Z",
+   "arquivos": [
+    "2026-12-04_reel2_r05_ninguem_cresce_sozinho.mp4"
+   ],
+   "legenda": "Ninguém cresce sozinho. Nem o Pilot. 🤝\n\nTrabalho, estudo, casa, treino… e ainda lembrar das moedas todo dia?\nDeixa a parte repetitiva com o Pilot e fica com o que só você pode fazer.\n\ncoinpilot.com.br\n\n#CoinPilot #produtividade #rotina #automacao #foco",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "dividir a carga: o repetitivo (rotina de moedas) com o Pilot, o importante com você",
+    "objetivo": "produtividade com empatia: delegar a parte repetitiva para ter tempo para crescer",
+    "duracao": "31 s",
+    "ideia": "Pilot sobrecarregado lendo uma lista sem fim: \"trabalho, estudo, casa… e ainda lembrar das moedas?\"",
+    "estrutura": "sobrecarga cômica → reconhecimento (\"nem eu dou conta sozinho\") → divisão de tarefas → fecho com a frase-título",
+    "roteiro": [
+     "Trabalho, estudo, casa, treino… e ainda lembrar das moedas todo santo dia?",
+     "Ninguém dá conta de tudo sozinho. Nem eu!",
+     "Então a gente divide: a parte repetitiva, a rotina das moedas, fica comigo.",
+     "E você fica com o que só você faz: decidir, criar, crescer.",
+     "Ninguém cresce sozinho. Conta comigo: coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V10"
   },
   {
    "id": "2026-12-05_img1_dica_rodar_agora",

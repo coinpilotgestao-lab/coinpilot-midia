@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-02T02:29:05.185Z",
+ "quando": "2026-12-02T02:31:55.858Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-01": {
@@ -19,7 +19,7 @@
    }
   },
   "2026-12-03": {
-   "reel": 1,
+   "reel": 2,
    "imagem": 2,
    "meta": {
     "reel": 3,
@@ -39,19 +39,19 @@
    "horario": "2026-12-02 11:00",
    "tipo": "reel",
    "item": "2026-12-02_reel3_r07_cafe_das_oito",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-02 13:15",
    "tipo": "reel",
    "item": "2026-12-02_reel1_r08_rodar_agora",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-02 16:30",
    "tipo": "reel",
    "item": "2026-12-02_reel4_r06_tarefas_extras",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-02 18:30",
@@ -69,19 +69,19 @@
    "horario": "2026-12-03 09:00",
    "tipo": "imagem",
    "item": "2026-12-03_img1_bom_dia_cafe",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-03 11:00",
    "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-03_reel3_r09_janela_so_minha",
+   "estado": "aprovado"
   },
   {
    "horario": "2026-12-03 13:15",
    "tipo": "reel",
    "item": "2026-12-03_reel1_r10_tudo_anotado",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-03 16:30",
@@ -93,7 +93,7 @@
    "horario": "2026-12-03 18:30",
    "tipo": "imagem",
    "item": "2026-12-03_img2_tarefas_extras_regras",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-03 21:00",

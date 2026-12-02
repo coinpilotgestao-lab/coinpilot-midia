@@ -362,11 +362,14 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V03",
    "tentativas": 1,
-   "erro": "Invalid post: Video could not be read from its URL."
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "buffer_id": "6b0f83185cc14d2c86b9f721",
+   "chave": "a8fe933b484135ed",
+   "agendado_em": "2026-12-02T02:31:52.925Z"
   },
   {
    "id": "2026-12-02_reel1_comparativo",
@@ -409,11 +412,14 @@
      "Rodar agora: em todos os planos da CoinPilot. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V04",
    "tentativas": 1,
-   "erro": "Invalid post: Video could not be read from its URL."
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "buffer_id": "6b0f83194d8d8b8a7357837a",
+   "chave": "2d080f0c960172dc",
+   "agendado_em": "2026-12-02T02:31:53.478Z"
   },
   {
    "id": "2026-12-02_reel4_r06_tarefas_extras",
@@ -443,11 +449,14 @@
      "Tarefas extras de moedas: novidade do Premium. Compare os planos em coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V05",
    "tentativas": 1,
-   "erro": "Invalid post: Video could not be read from its URL."
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "buffer_id": "6b0f8319f77e1a4f4aa2ea66",
+   "chave": "fa59753f3e2fafcb",
+   "agendado_em": "2026-12-02T02:31:53.950Z"
   },
   {
    "id": "2026-12-02_img2_pausa_preventiva",
@@ -545,11 +554,14 @@
      "Bom dia. O check-in já foi."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I05",
    "tentativas": 1,
-   "erro": "Invalid post: Image could not be read from its URL."
+   "erro": "Invalid post: Image could not be read from its URL.",
+   "buffer_id": "6b0f831a4d8d8b8a735783b5",
+   "chave": "f55790b161511b4b",
+   "agendado_em": "2026-12-02T02:31:54.306Z"
   },
   {
    "id": "2026-12-03_reel3_r09_janela_so_minha",
@@ -578,9 +590,11 @@
      "CoinPilot: eu na minha janela, você na sua. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V07"
+   "codigo": "V07",
+   "tentativas": 1,
+   "erro": "Invalid post: Video could not be read from its URL."
   },
   {
    "id": "2026-12-03_reel1_duas_contas",
@@ -623,11 +637,14 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V06",
    "tentativas": 1,
-   "erro": "Invalid post: Video could not be read from its URL."
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "buffer_id": "6b0f831a667b9591ec0202c4",
+   "chave": "6e98400e87c061a9",
+   "agendado_em": "2026-12-02T02:31:55.146Z"
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",
@@ -666,11 +683,14 @@
      "Tarefas extras: o combinado."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I06",
    "tentativas": 1,
-   "erro": "Invalid post: Image could not be read from its URL."
+   "erro": "Invalid post: Image could not be read from its URL.",
+   "buffer_id": "6b0f831b667b9591ec020328",
+   "chave": "a1751ad0019ce142",
+   "agendado_em": "2026-12-02T02:31:55.501Z"
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",

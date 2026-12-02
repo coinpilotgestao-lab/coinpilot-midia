@@ -825,7 +825,7 @@
      "Podcast do Pilot. Manda a sua pergunta nos comentários! coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V11"
   },
@@ -856,7 +856,7 @@
      "Monte o seu cardápio de moedas na CoinPilot. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V12"
   },

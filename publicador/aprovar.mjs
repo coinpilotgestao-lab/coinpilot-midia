@@ -4,6 +4,8 @@
 //   node publicador/aprovar.mjs aprovar  --por "Donelli, chat 30/11 15:02" <id> [<id> ...]
 //   node publicador/aprovar.mjs ajustes  --nota "trocar a capa" <id> [<id> ...]
 //   node publicador/aprovar.mjs revogar  <id> [<id> ...]
+//   node publicador/aprovar.mjs pausar   [--nota "motivo"]   |   retomar      (pausa administrativa, 01/12/2026)
+// Desde 01/12/2026 a aprovação é automática (conteudo/config.json); "aprovar" manual continua valendo como registro extra.
 // Em vez do id aceita o código do chat (V01, I01, S01, C01, M01), ver chat.mjs.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';

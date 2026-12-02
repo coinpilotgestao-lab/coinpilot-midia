@@ -1,15 +1,7 @@
 {
- "quando": "2026-12-02T02:46:00.550Z",
+ "quando": "2026-12-02T03:34:33.452Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
-  "2026-12-01": {
-   "reel": 1,
-   "imagem": 2,
-   "meta": {
-    "reel": 3,
-    "imagem": 2
-   }
-  },
   "2026-12-02": {
    "reel": 3,
    "imagem": 2,
@@ -21,6 +13,14 @@
   "2026-12-03": {
    "reel": 4,
    "imagem": 2,
+   "meta": {
+    "reel": 3,
+    "imagem": 2
+   }
+  },
+  "2026-12-04": {
+   "reel": 4,
+   "imagem": 0,
    "meta": {
     "reel": 3,
     "imagem": 2

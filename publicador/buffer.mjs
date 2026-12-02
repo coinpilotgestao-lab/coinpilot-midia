@@ -5,6 +5,11 @@
 // fila do Buffer limitada (MAX_NA_FILA), registro de falhas em relatorios/alertas.json e saída com erro (o GitHub
 // avisa por e-mail quando a execução falha). Sem BUFFER_TOKEN = modo teste (não chama o Buffer).
 // Variáveis: BUFFER_TOKEN (segredo), BUFFER_ORG, BUFFER_CANAL, MIDIA_BASE (URL pública das mídias).
+// TikTok (preparado em 01/12/2026, DESLIGADO por padrão): só liga com a variável BUFFER_CANAL_TIKTOK (id do canal do
+// TikTok no Buffer). Sem ela nada muda. Ligado: os mesmos Reels APROVADOS (mesmo vídeo e mesma aprovação/hash) vão também
+// para o TikTok, TIKTOK_ATRASO_MIN minutos depois do horário do Instagram (padrão 45) e com a legenda adaptada
+// (it.legenda_tiktok, se houver; senão a do Instagram sem linhas que citem o Instagram e com no máx. 5 hashtags).
+// Estado separado em it.tiktok {estado, data, buffer_id, link}; nunca mexe no estado do Instagram.
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -18,6 +23,8 @@ const MIDIA_DIR = resolve(RAIZ, process.env.MIDIA_DIR || 'midia');
 const MIDIA = (process.env.MIDIA_BASE || 'https://exemplo.invalid/midia').replace(/\/$/, '');
 const { BUFFER_TOKEN, BUFFER_ORG, BUFFER_CANAL } = process.env;
 const TESTE = !BUFFER_TOKEN || process.argv.includes('--teste');
+const CANAL_TT = process.env.BUFFER_CANAL_TIKTOK || '';           // vazio = TikTok desligado (padrão)
+const ATRASO_TT = Number(process.env.TIKTOK_ATRASO_MIN ?? 45) * 60000;
 const JANELA_H = Number(process.env.JANELA_H || 72);       // agenda só o que vence nas próximas 72 h
 const MAX_NA_FILA = Number(process.env.MAX_NA_FILA || 8);   // folga abaixo do limite da fila grátis
 const agora = Date.now();
@@ -48,6 +55,21 @@ function entrada(it) {
   const tipo = it.tipo === 'reel' ? 'reel' : it.tipo === 'story' ? 'story' : 'post'; // carrossel = 'post' com várias imagens (o Buffer recusa 'carousel' no Instagram)
   return { text: it.tipo === 'story' ? '' : it.legenda, channelId: BUFFER_CANAL, schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false,
     dueAt: new Date(it.data).toISOString(), assets, metadata: { instagram: { type: tipo, shouldShareToFeed: tipo !== 'story' } } };
+}
+
+// TikTok: legenda adaptada e entrada do post (sem metadados do Instagram; vídeo vertical já é o formato do TikTok)
+function legendaTikTok(it) {
+  if (it.legenda_tiktok) return it.legenda_tiktok;
+  let n = 0;
+  const linhas = String(it.legenda || '').split('\n').filter((l) => !/instagram|link na bio|\bstories?\b/i.test(l))
+    .map((l) => l.replace(/#\w+/g, (h) => (++n <= 5 ? h : '')).replace(/\s{2,}/g, ' ').trimEnd());
+  return linhas.join('\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, 2200);
+}
+const itemTikTok = (it) => ({ ...it, legenda: legendaTikTok(it), data: it.tiktok?.data || new Date(Date.parse(it.data_aprovada ?? it.data) + ATRASO_TT).toISOString() });
+function entradaTikTok(itT) {
+  const url = (a) => `${MIDIA}/${encodeURI(a)}`;
+  return { text: itT.legenda, channelId: CANAL_TT, schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false, dueAt: new Date(itT.data).toISOString(),
+    assets: itT.arquivos.filter((a) => /\.mp4$/i.test(a)).map((a) => ({ video: { url: url(a), metadata: { thumbnailOffset: Math.round((itT.capa_s ?? 3.2) * 1000) } } })) };
 }
 
 const fila = JSON.parse(readFileSync(FILA, 'utf8'));
@@ -162,6 +184,50 @@ if (!TESTE) {
     }
   }
 }
+// 2b) TikTok (só com BUFFER_CANAL_TIKTOK): mesmos Reels aprovados, horário +ATRASO_TT, legenda adaptada, estado próprio.
+let criadosTT = 0, naFilaTT = 0;
+if (CANAL_TT) {
+  const agTT = TESTE ? [] : (await gql(Q_AGENDADOS, { org: BUFFER_ORG, canal: CANAL_TT })).posts.edges.map((e) => e.node);
+  const idsTT = new Set(agTT.map((p) => p.id)); naFilaTT = idsTT.size;
+  const jaTT = new Set(agTT.map((p) => `${iso(p.dueAt)}|${(p.text || '').slice(0, 60)}`));
+  // trava: sem aprovação válida (ou pausa administrativa) = sai do TikTok também
+  for (const it of fila.itens) {
+    const t = it.tiktok; if (!t?.buffer_id || t.estado !== 'agendado') continue;
+    if (!CONFIG.pausado && aprovacaoValida(it, aprovacoes, MIDIA_DIR)) continue;
+    if (TESTE) { console.log('[teste] TikTok: tiraria do Buffer', it.id); continue; }
+    try { if (idsTT.has(t.buffer_id)) { const r = (await gql(M_APAGAR, { input: { id: t.buffer_id } })).deletePost; if (!r || /Failure|Error/.test(r.__typename)) throw new Error(r?.__typename || 'sem resposta'); idsTT.delete(t.buffer_id); naFilaTT--; }
+      it.tiktok = { estado: 'pendente' };
+    } catch (e) { alertas.push(`${it.id}: TikTok sem aprovação/pausado e não saiu do Buffer (${String(e.message).slice(0, 120)})`); }
+  }
+  for (const it of [...fila.itens].sort((a, b) => Date.parse(a.data) - Date.parse(b.data))) {
+    if (CONFIG.pausado) break;
+    if (it.tipo !== 'reel' || !['aprovado', 'agendado', 'publicado'].includes(it.estado) || ['agendado', 'publicado', 'erro'].includes(it.tiktok?.estado)) continue;
+    if (!aprovacaoValida(it, aprovacoes, MIDIA_DIR)) continue;
+    const itT = itemTikTok(it); const quando = Date.parse(itT.data);
+    if (quando < agora + 10 * 60000 || quando > agora + JANELA_H * 3600000) continue;
+    if (naFilaTT >= MAX_NA_FILA) break;
+    const erros = validarItem(itT, MIDIA_DIR);
+    if (erros.length) { it.tiktok = { estado: 'erro', erro: erros.join('; ') }; alertas.push(`${it.id}: TikTok bloqueado (${it.tiktok.erro})`); continue; }
+    const inp = entradaTikTok(itT);
+    if (jaTT.has(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`)) { it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: 'ja-agendado' }; continue; }
+    if (TESTE) { console.log(`[teste] TikTok: agendaria ${it.id} para ${inp.dueAt} (${brt(inp.dueAt)} Brasília) com ${inp.assets.length} vídeo(s); legenda: ${JSON.stringify(inp.text.slice(0, 90))}…`); criadosTT++; continue; }
+    try {
+      const r = (await gql(M_CRIAR, { input: inp })).createPost;
+      if (r.message) throw new Error(r.message);
+      it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: r.post.id, agendado_em: new Date().toISOString() }; naFilaTT++; criadosTT++;
+    } catch (e) { const n = (it.tiktok?.tentativas || 0) + 1; it.tiktok = { estado: n >= 3 ? 'erro' : 'pendente', tentativas: n, erro: String(e.message).slice(0, 200) }; alertas.push(`${it.id}: TikTok falha ao agendar (${it.tiktok.erro})`); }
+  }
+  if (!TESTE) { // conferência: publicado (com link) ou erro; sem reagendamento automático no TikTok
+    const fimTT = (await gql(Q_ENVIADOS, { org: BUFFER_ORG, canal: CANAL_TT })).posts.edges.map((e) => e.node);
+    const porId = new Map(fimTT.map((p) => [p.id, p]));
+    for (const it of fila.itens) {
+      const t = it.tiktok; if (t?.estado !== 'agendado' || !t.buffer_id || t.buffer_id === 'ja-agendado') continue;
+      const p = porId.get(t.buffer_id);
+      if (p?.status === 'sent' && p.externalLink) Object.assign(t, { estado: 'publicado', publicado_em: new Date().toISOString(), link: p.externalLink });
+      else if (p?.status === 'error' || (Date.parse(t.data) < agora - 2 * 3600000 && !p && !idsTT.has(t.buffer_id))) { Object.assign(t, { estado: 'erro', erro: p ? 'o Buffer não conseguiu publicar no TikTok' : 'não publicado 2 h após o horário' }); alertas.push(`${it.id}: TikTok ${t.erro}`); }
+    }
+  }
+}
 // 3) Monitor da grade (01/12/2026): próximas 48 h contra conteudo/grade.json, registro de publicadas/perdidas e aviso
 // (uma vez por dia, por e-mail do GitHub) quando falta conteúdo aprovado para a meta do dia.
 const ativo = (i) => ['aprovado', 'agendado', 'publicado'].includes(i.estado);
@@ -219,8 +285,8 @@ function proximoHorarioLivre(it) {
 }
 if (!TESTE || process.argv.includes('--gravar')) writeFileSync(FILA, JSON.stringify(fila, null, 1));
 mkdirSync(resolve(RAIZ, 'relatorios'), { recursive: true });
-writeFileSync(resolve(RAIZ, 'relatorios', 'ultima_execucao.json'), JSON.stringify({ quando: new Date().toISOString(), teste: TESTE, modo: CONFIG.pausado ? 'pausado' : CONFIG.aprovacao, auto_aprovados: autoAprovados, criados, removidos_sem_aprovacao: removidos, naFila, alertas, avisos }, null, 1));
-console.log(`${TESTE ? 'MODO TESTE: ' : ''}${removidos} removido(s) sem aprovação; ${criados} agendado(s); ${naFila} na fila do Buffer; ${alertas.length} alerta(s).`);
+writeFileSync(resolve(RAIZ, 'relatorios', 'ultima_execucao.json'), JSON.stringify({ quando: new Date().toISOString(), teste: TESTE, modo: CONFIG.pausado ? 'pausado' : CONFIG.aprovacao, auto_aprovados: autoAprovados, criados, removidos_sem_aprovacao: removidos, naFila, ...(CANAL_TT ? { tiktok: { criados: criadosTT, na_fila: naFilaTT, atraso_min: ATRASO_TT / 60000 } } : {}), alertas, avisos }, null, 1));
+console.log(`${TESTE ? 'MODO TESTE: ' : ''}${removidos} removido(s) sem aprovação; ${criados} agendado(s); ${naFila} na fila do Buffer; ${CANAL_TT ? `TikTok: ${criadosTT} agendado(s), ${naFilaTT} na fila; ` : ''}${alertas.length} alerta(s).`);
 for (const a of alertas) console.error('ALERTA', a);
 for (const a of avisos) console.log('AVISO', a);
 if (alertas.length) process.exitCode = 1; // a execução aparece como falha e o GitHub avisa por e-mail

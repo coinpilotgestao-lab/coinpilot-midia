@@ -18,6 +18,7 @@ jobs:
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
           BUFFER_ORG: ${{ vars.BUFFER_ORG }}
           BUFFER_CANAL: ${{ vars.BUFFER_CANAL }}
+          BUFFER_CANAL_TIKTOK: ${{ vars.BUFFER_CANAL_TIKTOK }}   # vazio = TikTok desligado (padrão)
           MIDIA_BASE: https://coinpilotgestao-lab.github.io/coinpilot-midia/midia
         run: node publicador/buffer.mjs
       - name: Registrar estado da fila

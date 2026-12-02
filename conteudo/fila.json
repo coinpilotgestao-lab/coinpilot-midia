@@ -455,14 +455,16 @@
      "Tarefas extras de moedas: novidade do Premium. Compare os planos em coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V05",
    "tentativas": 1,
    "erro": "Invalid post: Video could not be read from its URL.",
    "buffer_id": "6b0f8319f77e1a4f4aa2ea66",
    "chave": "fa59753f3e2fafcb",
-   "agendado_em": "2026-12-02T02:31:53.950Z"
+   "agendado_em": "2026-12-02T02:31:53.950Z",
+   "publicado_em": "2026-12-02T20:17:08.855Z",
+   "link": "https://www.instagram.com/reel/DgdT7o-hpV6/"
   },
   {
    "id": "2026-12-02_img2_pausa_preventiva",
@@ -824,9 +826,12 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V09"
+   "codigo": "V09",
+   "buffer_id": "6b107cc447f2388f264152aa",
+   "chave": "d3cacc086dfc62c5",
+   "agendado_em": "2026-12-02T20:17:08.721Z"
   },
   {
    "id": "2026-12-04_reel1_protecoes",

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-02T18:08:39.761Z",
+ "quando": "2026-12-02T20:17:08.872Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-02": {
@@ -33,7 +33,7 @@
    "horario": "2026-12-02 16:30",
    "tipo": "reel",
    "item": "2026-12-02_reel4_r06_tarefas_extras",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-02 18:30",
@@ -93,12 +93,18 @@
    "horario": "2026-12-04 11:00",
    "tipo": "reel",
    "item": "2026-12-04_reel3_r13_trinta_horas",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-04 13:15",
    "tipo": "reel",
    "item": "2026-12-04_reel1_r03_podcast_ep01",
+   "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-04 16:30",
+   "tipo": "reel",
+   "item": "2026-12-04_reel4_r14_cardapio_moedas",
    "estado": "aprovado"
   }
  ]

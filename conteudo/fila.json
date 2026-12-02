@@ -336,6 +336,37 @@
    "agendado_em": "2026-11-30T21:30:16.326Z"
   },
   {
+   "id": "2026-12-02_reel3_r07_cafe_das_oito",
+   "titulo": "Café das 8h",
+   "tipo": "reel",
+   "tema": "r07_cafe_das_oito",
+   "data": "2026-12-02T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-02_reel3_r07_cafe_das_oito.mp4"
+   ],
+   "legenda": "Oito da manhã: café na mão e check-in feito. ☕\n\nNo Standard, a rodada roda sozinha todo dia às 8h, sem você clicar em nada (com o computador ligado e o Chrome aberto).\n\nE você, é do time que aperta soneca? 😴👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #bomdia #produtividade #automacao",
+   "capa_s": 2.2,
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "rodada automática diária do Standard às 8h",
+    "objetivo": "mostrar a praticidade com humor de manhã; Standard sem precisar clicar",
+    "duracao": "31 s",
+    "ideia": "Pilot de caneca na mão, satisfeito: \"oito horas, check-in feito\"",
+    "estrutura": "manhã tranquila → notificação → piada do soneca → informação honesta",
+    "roteiro": [
+     "Oito horas. Café na mão… e o check-in de hoje já tá feito.",
+     "Você ainda tá dormindo? Tudo bem. A coleta eu já resolvi.",
+     "O meu segredo? Eu nunca aperto soneca. Nunca.",
+     "No Standard, a rodada roda sozinha todo dia às oito. É só deixar o computador ligado e o Chrome aberto.",
+     "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V03"
+  },
+  {
    "id": "2026-12-02_reel1_comparativo",
    "tipo": "reel",
    "tema": "comparativo",
@@ -348,6 +379,69 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-02_reel1_r08_rodar_agora",
+   "titulo": "Apertou, eu vou",
+   "tipo": "reel",
+   "tema": "r08_rodar_agora",
+   "data": "2026-12-02T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-02_reel1_r08_rodar_agora.mp4"
+   ],
+   "legenda": "Apertou \"Rodar agora\", o Pilot vai. Na hora. (Quase na hora.) 🏃‍♂️💨\n\nEm todos os planos, sem limite por dia. Só não rodo duas vezes ao mesmo tempo.\n\ncoinpilot.com.br\n\n#CoinPilot #RodarAgora #automacao #humor #produtividade",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "botão Rodar agora (todos os planos, sem limite por dia)",
+    "objetivo": "mostrar o botão na interface nova com humor físico",
+    "duracao": "28 s",
+    "ideia": "Pilot aponta para o botão vermelho da extensão",
+    "estrutura": "tela real → corrida → tropeço → regra honesta",
+    "roteiro": [
+     "Tá vendo esse botão vermelho aqui embaixo? Rodar agora.",
+     "Apertou… eu vou. Na hora!",
+     "Quase na hora.",
+     "Pode apertar quando quiser: o Rodar agora não tem limite por dia, em nenhum plano. Só não rodo duas vezes ao mesmo tempo.",
+     "Rodar agora: em todos os planos da CoinPilot. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V04"
+  },
+  {
+   "id": "2026-12-02_reel4_r06_tarefas_extras",
+   "titulo": "O Pilot e as tarefas extras",
+   "tipo": "reel",
+   "tema": "r06_tarefas_extras",
+   "data": "2026-12-02T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-02_reel4_r06_tarefas_extras.mp4"
+   ],
+   "legenda": "Apareceu tarefa nova? O Pilot confere uma por uma. 🕵️\n\nNavegar por itens em destaque: eu faço, com calma.\nCarrinho, compra e joguinhos: ficam com você. Sempre.\n\nTarefas extras de moedas é a novidade do Premium.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #TarefasExtras #automacao #rotina #produtividade",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "Tarefas extras de moedas (Premium): o que eu faço e o que fica com você",
+    "objetivo": "mostrar a novidade com humor e deixar claras as regras (compra, carrinho e jogos nunca)",
+    "duracao": "35 s",
+    "ideia": "Pilot entra apressado: \"apareceu tarefa nova!\"",
+    "estrutura": "lista de tarefas novas, uma por vez: faz / recusa com piada",
+    "roteiro": [
+     "Opa, opa! Apareceu tarefa nova na página de moedas. Bora ver o que dá pra fazer!",
+     "Navegar por itens em destaque? Essa eu faço: abro, olho com calma e volto.",
+     "Adicionar cinco itens ao carrinho? Opa… isso mexe na sua conta. Essa fica com você!",
+     "Regar uma plantinha pra ganhar moeda? Eu sou robô, não jardineiro!",
+     "E fazer pedido? Compra, nunca. Essa regra não muda.",
+     "Tarefas extras de moedas: novidade do Premium. Compare os planos em coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V05"
   },
   {
    "id": "2026-12-02_img2_pausa_preventiva",
@@ -425,6 +519,31 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-03_img1_bom_dia_cafe",
+   "titulo": "Bom dia. O check-in já foi.",
+   "tipo": "post",
+   "tema": "bom_dia_cafe",
+   "data": "2026-12-03T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-03_img1_bom_dia_cafe.jpg"
+   ],
+   "legenda": "Bom dia! ☕ O check-in de hoje já foi.\n\nCafé na mão, rotina no automático (com o computador ligado e o Chrome aberto).\n\nComo começa a sua manhã? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #bomdia #produtividade",
+   "alt": "manhã tranquila: a coleta diária já foi feita",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "manhã tranquila: a coleta diária já foi feita",
+    "objetivo": "humor leve de manhã e praticidade, sem texto demais",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Bom dia. O check-in já foi."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I05"
+  },
+  {
    "id": "2026-12-03_reel1_duas_contas",
    "tipo": "reel",
    "tema": "duas_contas",
@@ -437,6 +556,37 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-03_reel1_r10_tudo_anotado",
+   "titulo": "Tudo anotado",
+   "tipo": "reel",
+   "tema": "r10_tudo_anotado",
+   "data": "2026-12-03T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-03_reel1_r10_tudo_anotado.mp4"
+   ],
+   "legenda": "Sabe aquele amigo que anota tudo? 📝\n\nNo Histórico da CoinPilot fica cada passo da rodada: check-in conferido, tarefa feita e até a tarefa que pede anúncio ou compra, que fica para você tocar.\n\ncoinpilot.com.br\n\n#CoinPilot #transparencia #automacao #rotina #produtividade",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "Histórico: cada passo da rodada registrado, inclusive o que ficou para você",
+    "objetivo": "mostrar transparência com humor (o amigo que anota tudo)",
+    "duracao": "30 s",
+    "ideia": "Pilot se apresenta: \"sabe aquele amigo que anota tudo? prazer, sou eu\"",
+    "estrutura": "apresentação cômica → tela real do Histórico (2 destaques) → postura firme → fecho da Narradora",
+    "roteiro": [
+     "Sabe aquele amigo que anota tudo? Prazer, sou eu.",
+     "Cada passo da rodada fica no Histórico: check-in conferido, tarefa feita, tudo com horário.",
+     "E quando a tarefa pede anúncio ou compra, eu não faço: anoto que ficou pra você.",
+     "Sem mistério: até o que eu não fiz tem explicação.",
+     "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V06"
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",
@@ -453,6 +603,31 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-03_img2_tarefas_extras_regras",
+   "titulo": "Tarefas extras: o combinado",
+   "tipo": "post",
+   "tema": "tarefas_extras_regras",
+   "data": "2026-12-03T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-03_img2_tarefas_extras_regras.jpg"
+   ],
+   "legenda": "Novidade do Premium: Tarefas extras de moedas. 🕵️\n\nNavegar por itens em destaque: eu faço, com calma.\nCarrinho e joguinhos: ficam com você.\nCompra: nunca automática.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #TarefasExtras #PilotExplica #automacao",
+   "alt": "Tarefas extras de moedas (Premium): o que o Pilot faz e o que fica com você",
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Imagem",
+    "tema": "Tarefas extras de moedas (Premium): o que o Pilot faz e o que fica com você",
+    "objetivo": "apresentar a novidade do Premium com as regras claras (compra, carrinho e jogos nunca automáticos)",
+    "estrutura": "pôster com 4 ícones",
+    "roteiro": [
+     "Tarefas extras: o combinado."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I06"
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",

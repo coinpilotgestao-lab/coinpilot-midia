@@ -1,11 +1,13 @@
 {
- "quando": "2026-12-02T22:15:24.050Z",
+ "quando": "2026-12-02T22:54:47.342Z",
  "teste": false,
- "modo": "automatica",
+ "modo": "pausado",
  "auto_aprovados": 0,
- "criados": 1,
+ "criados": 0,
  "removidos_sem_aprovacao": 0,
- "naFila": 8,
+ "naFila": 0,
  "alertas": [],
- "avisos": []
+ "avisos": [
+  "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01"
+ ]
 }

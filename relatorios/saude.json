@@ -1,8 +1,10 @@
 {
- "quando": "2026-12-02T22:15:22.748Z",
- "status": "ok",
+ "quando": "2026-12-02T22:54:45.726Z",
+ "status": "aviso",
  "erro_execucao": null,
  "problemas": [],
- "avisos": [],
+ "avisos": [
+  "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01"
+ ],
  "emails_nesta_execucao": []
 }

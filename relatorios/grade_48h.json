@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-01T23:54:27.579Z",
+ "quando": "2026-12-02T00:48:37.001Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-01": {
@@ -33,7 +33,7 @@
    "horario": "2026-12-01 21:00",
    "tipo": "reel",
    "item": "2026-12-01_reel2_central_01_protecao",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-02 09:00",
@@ -98,6 +98,12 @@
   {
    "horario": "2026-12-03 18:30",
    "tipo": "imagem",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-03 21:00",
+   "tipo": "reel",
    "item": null,
    "estado": "VAZIO"
   }

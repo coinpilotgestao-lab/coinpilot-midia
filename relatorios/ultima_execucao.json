@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-01T23:54:27.580Z",
+ "quando": "2026-12-02T00:48:37.002Z",
  "teste": false,
  "modo": "automatica",
  "auto_aprovados": 0,
  "criados": 0,
  "removidos_sem_aprovacao": 0,
- "naFila": 3,
+ "naFila": 2,
  "alertas": [],
  "avisos": [
   "2026-12-01: faltam 2 Reel(s) aprovados para a meta (1 Reel, 2 imagem)",

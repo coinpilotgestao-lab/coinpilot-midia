@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-02T02:31:55.858Z",
+ "quando": "2026-12-02T02:38:14.030Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-01": {
@@ -19,7 +19,7 @@
    }
   },
   "2026-12-03": {
-   "reel": 2,
+   "reel": 3,
    "imagem": 2,
    "meta": {
     "reel": 3,
@@ -86,8 +86,8 @@
   {
    "horario": "2026-12-03 16:30",
    "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-03_reel4_r11_agenda_recomendada",
+   "estado": "aprovado"
   },
   {
    "horario": "2026-12-03 18:30",

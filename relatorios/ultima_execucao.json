@@ -1,14 +1,12 @@
 {
- "quando": "2026-12-02T02:31:55.859Z",
+ "quando": "2026-12-02T02:38:14.030Z",
  "teste": false,
  "modo": "automatica",
  "auto_aprovados": 1,
- "criados": 6,
+ "criados": 0,
  "removidos_sem_aprovacao": 0,
  "naFila": 8,
- "alertas": [
-  "2026-12-03_reel3_r09_janela_so_minha: falha ao agendar (Invalid post: Video could not be read from its URL.)"
- ],
+ "alertas": [],
  "avisos": [
   "2026-12-01: faltam 2 Reel(s) aprovados para a meta (1 Reel, 2 imagem)"
  ]

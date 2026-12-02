@@ -797,6 +797,70 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-04_reel1_r03_podcast_ep01",
+   "titulo": "Podcast do Pilot #01: robô dorme?",
+   "tipo": "reel",
+   "tema": "r03_podcast_ep01",
+   "data": "2026-12-04T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-04_reel1_r03_podcast_ep01.mp4"
+   ],
+   "legenda": "Podcast do Pilot #01: robô dorme? 🎙️🤖\n\nDorme! Mas no Standard ele acorda às 8h todo dia pra fazer a rodada (com o computador ligado e o Chrome aberto; se o Chrome abrir mais tarde, ele roda assim que abrir).\n\nManda a sua pergunta pro próximo episódio nos comentários 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PodcastDoPilot #humor #automacao #rotina",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Podcast do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "perguntas rápidas ao Pilot: robô dorme, e se o computador estiver desligado, com o que sonha",
+    "objetivo": "formato fixo de entrevista curta com humor; reforça a rodada das 8h do Standard e as condições reais",
+    "duracao": "35 s",
+    "ideia": "Narradora: \"Podcast do Pilot, episódio um. Pergunta rápida: robô dorme?\"",
+    "estrutura": "perguntas rápidas da apresentadora em off → respostas curtas do Pilot com piada no fim",
+    "roteiro": [
+     "Podcast do Pilot, episódio um. Pergunta rápida: robô dorme?",
+     "Durmo! Mas no Standard eu acordo às oito, todo dia, pra fazer a rodada.",
+     "E se o computador estiver desligado?",
+     "Aí não tem mágica: preciso do computador ligado e do Chrome aberto. Se o Chrome abrir mais tarde, eu rodo assim que ele abrir.",
+     "Última: você sonha com o quê?",
+     "Com check-in conferido. E com um cafezinho que não esfria nunca.",
+     "Podcast do Pilot. Manda a sua pergunta nos comentários! coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V11"
+  },
+  {
+   "id": "2026-12-04_reel4_r14_cardapio_moedas",
+   "titulo": "Cardápio de moedas",
+   "tipo": "reel",
+   "tema": "r14_cardapio_moedas",
+   "data": "2026-12-04T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-04_reel4_r14_cardapio_moedas.mp4"
+   ],
+   "legenda": "Bem-vindo ao restaurante do Pilot! 🍽️🪙\n\nNa seção Coleta você liga ou desliga cada tipo de moeda.\nCheck-in diário: todos os planos.\nMoedas complementares, tarefas de visita e quiz: Premium.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #automacao #rotina #produtividade #humor",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "seção Coleta: você liga ou desliga cada tipo de moeda",
+    "objetivo": "mostrar o controle da Coleta com humor de restaurante e deixar claro o que é de cada plano",
+    "duracao": "30 s",
+    "ideia": "Pilot garçom: \"bem-vindo ao restaurante do Pilot, hoje o cardápio é de moedas\"",
+    "estrutura": "garçom apresenta → tela real da Coleta → o que é de cada plano → piada do pedido → fecho",
+    "roteiro": [
+     "Bem-vindo ao restaurante do Pilot! Hoje, o cardápio é de moedas.",
+     "Check-in diário, moedas complementares, tarefas de visita e quiz. Você liga o que quiser e desliga o resto.",
+     "O check-in vem em todos os planos. Complementares, tarefas de visita e quiz são do Premium.",
+     "Pedido anotado! E pode trocar quando quiser, sem cara feia do garçom.",
+     "Monte o seu cardápio de moedas na CoinPilot. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V12"
+  },
+  {
    "id": "2026-12-04_img2_premium_completo",
    "tipo": "carrossel",
    "tema": "premium_completo",

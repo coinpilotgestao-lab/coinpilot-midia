@@ -1,37 +1,37 @@
 [
  {
-  "codigo": "V09",
-  "id": "2026-12-04_reel3_r13_trinta_horas",
-  "titulo": "Faz a conta",
+  "codigo": "V11",
+  "id": "2026-12-04_reel1_r03_podcast_ep01",
+  "titulo": "Podcast do Pilot #01: robô dorme?",
   "formato": "Reel tipo A",
-  "serie": "Rotina do Pilot",
-  "duracao_s": 32,
-  "publicacao": "04/12/2026 às 11h00",
+  "serie": "Podcast do Pilot",
+  "duracao_s": 35,
+  "publicacao": "04/12/2026 às 13h15",
   "estado": "aguardando_aprovacao",
   "nota_ajuste": null,
-  "legenda": "Cinco minutinhos por dia parece pouco… ⏱️\n\n5 min × 365 dias = mais de 30 horas por ano só nessa rotina.\nDeixa a rotina de moedas com o Pilot e usa esse tempo no que importa pra você.\n\ncoinpilot.com.br\n\n#CoinPilot #produtividade #tempo #rotina #automacao",
+  "legenda": "Podcast do Pilot #01: robô dorme? 🎙️🤖\n\nDorme! Mas no Standard ele acorda às 8h todo dia pra fazer a rodada (com o computador ligado e o Chrome aberto; se o Chrome abrir mais tarde, ele roda assim que abrir).\n\nManda a sua pergunta pro próximo episódio nos comentários 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PodcastDoPilot #humor #automacao #rotina",
   "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_reel3_r13_trinta_horas.mp4"
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_reel1_r03_podcast_ep01.mp4"
   ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-04_reel3_r13_trinta_horas_capa.jpg",
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-04_reel1_r03_podcast_ep01_capa.jpg",
   "enviado_chat": null,
   "grandes": []
  },
  {
-  "codigo": "V10",
-  "id": "2026-12-04_reel2_r05_ninguem_cresce_sozinho",
-  "titulo": "Ninguém cresce sozinho",
+  "codigo": "V12",
+  "id": "2026-12-04_reel4_r14_cardapio_moedas",
+  "titulo": "Cardápio de moedas",
   "formato": "Reel tipo A",
-  "serie": "Rotina do Pilot",
-  "duracao_s": 31,
-  "publicacao": "04/12/2026 às 21h00",
+  "serie": "Pilot explica",
+  "duracao_s": 30,
+  "publicacao": "04/12/2026 às 16h30",
   "estado": "aguardando_aprovacao",
   "nota_ajuste": null,
-  "legenda": "Ninguém cresce sozinho. Nem o Pilot. 🤝\n\nTrabalho, estudo, casa, treino… e ainda lembrar das moedas todo dia?\nDeixa a parte repetitiva com o Pilot e fica com o que só você pode fazer.\n\ncoinpilot.com.br\n\n#CoinPilot #produtividade #rotina #automacao #foco",
+  "legenda": "Bem-vindo ao restaurante do Pilot! 🍽️🪙\n\nNa seção Coleta você liga ou desliga cada tipo de moeda.\nCheck-in diário: todos os planos.\nMoedas complementares, tarefas de visita e quiz: Premium.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #automacao #rotina #produtividade #humor",
   "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_reel2_r05_ninguem_cresce_sozinho.mp4"
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_reel4_r14_cardapio_moedas.mp4"
   ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-04_reel2_r05_ninguem_cresce_sozinho_capa.jpg",
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-04_reel4_r14_cardapio_moedas_capa.jpg",
   "enviado_chat": null,
   "grandes": []
  }

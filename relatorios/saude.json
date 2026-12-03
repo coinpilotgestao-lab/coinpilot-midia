@@ -1,17 +1,8 @@
 {
- "quando": "2026-12-03T05:11:18.419Z",
+ "quando": "2026-12-03T05:35:16.797Z",
  "status": "aviso",
  "erro_execucao": null,
- "problemas": [
-  {
-   "tipo": "sem_conteudo",
-   "msg": "falta de conteúdo: 2026-12-03: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
-  },
-  {
-   "tipo": "sem_conteudo",
-   "msg": "falta de conteúdo: 2026-12-04: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
-  }
- ],
+ "problemas": [],
  "avisos": [
   "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01",
   "2026-12-03: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",

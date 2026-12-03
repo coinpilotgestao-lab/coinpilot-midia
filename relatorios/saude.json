@@ -1,12 +1,13 @@
 {
- "quando": "2026-12-03T05:47:30.655Z",
- "status": "aviso",
- "erro_execucao": null,
- "problemas": [],
- "avisos": [
-  "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01",
-  "2026-12-03: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
-  "2026-12-04: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+ "quando": "2026-12-03T05:49:33.941Z",
+ "status": "instavel",
+ "erro_execucao": "TT_DESDE is not defined",
+ "problemas": [
+  {
+   "tipo": "tecnica",
+   "msg": "TT_DESDE is not defined"
+  }
  ],
+ "avisos": [],
  "emails_nesta_execucao": []
 }

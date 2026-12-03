@@ -1,5 +1,14 @@
 {
- "ativos": {},
+ "ativos": {
+  "tecnica|TT_DESDE is not defined": {
+   "tipo": "tecnica",
+   "msg": "TT_DESDE is not defined",
+   "primeira": "2026-12-03T05:49:33.941Z",
+   "ultima": "2026-12-03T05:49:33.941Z",
+   "seguidas": 1,
+   "avisado_em": null
+  }
+ },
  "historico": [
   {
    "tipo": "sem_conteudo",

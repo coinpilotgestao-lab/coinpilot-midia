@@ -1269,6 +1269,36 @@
    "agendado_em": "2026-12-03T05:59:07.358Z"
   },
   {
+   "id": "2026-12-05_reel3_r28_pontual",
+   "tipo": "reel",
+   "tema": "r28_pontual",
+   "data": "2026-12-05T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-05_reel3_r28_pontual.mp4"
+   ],
+   "legenda": "Pontualidade nível Pilot. ⏰\n\nStandard: check-in e coleta das moedas diárias todo dia às 8h (computador ligado e Chrome aberto).\nPremium: a rotina completa no horário que você escolher.\n\nVocê é do time pontual ou do \"só mais cinco minutinhos\"? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #rotina #pontualidade",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "pontualidade: a rodada das 8h no Standard e a agenda no seu horário no Premium",
+    "objetivo": "humor leve de pontualidade + horários reais dos planos",
+    "duracao": "26 s",
+    "ideia": "o Pilot olhando o relógio: \"sete e cinquenta e nove...\"",
+    "estrutura": "contagem com virada e fecho",
+    "roteiro": [
+     "Sete e cinquenta e nove... falta um minutinho...",
+     "Oito horas! Lá vai a minha rodada!",
+     "No Standard, o check-in e a coleta das moedas diárias rodam todo dia às oito horas, com o computador ligado e o Chrome aberto.",
+     "E no Premium, a rotina completa roda no horário que você escolher.",
+     "Pontualidade é comigo mesmo. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V17"
+  },
+  {
    "id": "2026-12-05_reel1_rodar_agora",
    "tipo": "reel",
    "tema": "rodar_agora",

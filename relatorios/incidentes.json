@@ -4,39 +4,47 @@
    "tipo": "tecnica",
    "msg": "2026-12-03_reel4_r21_receita_manha_tranquila: versão antiga 6b1107db29c7a3183cd5e267 não saiu do Buffer (VoidMutationError); tirar à mão",
    "primeira": "2026-12-03T06:38:05.623Z",
-   "ultima": "2026-12-03T06:38:05.623Z",
-   "seguidas": 1,
-   "avisado_em": null
+   "ultima": "2026-12-03T06:39:11.835Z",
+   "seguidas": 2,
+   "avisado_em": "2026-12-03T06:39:11.835Z"
   },
   "tecnica|2026-12-03_reel4_r21_receita_manha_tranquila: versão antiga 6b1107dcf0f85dd52c5f2265 não saiu do Buffer (VoidMutationError); tirar à mão": {
    "tipo": "tecnica",
    "msg": "2026-12-03_reel4_r21_receita_manha_tranquila: versão antiga 6b1107dcf0f85dd52c5f2265 não saiu do Buffer (VoidMutationError); tirar à mão",
    "primeira": "2026-12-03T06:38:05.623Z",
-   "ultima": "2026-12-03T06:38:05.623Z",
-   "seguidas": 1,
-   "avisado_em": null
+   "ultima": "2026-12-03T06:39:11.835Z",
+   "seguidas": 2,
+   "avisado_em": "2026-12-03T06:39:11.835Z"
   },
   "tecnica|2026-12-03_reel2_r22_primeiro_dia_academia: versão antiga 6b11038d29c7a3183cd3a890 não saiu do Buffer (VoidMutationError); tirar à mão": {
    "tipo": "tecnica",
    "msg": "2026-12-03_reel2_r22_primeiro_dia_academia: versão antiga 6b11038d29c7a3183cd3a890 não saiu do Buffer (VoidMutationError); tirar à mão",
    "primeira": "2026-12-03T06:38:05.623Z",
-   "ultima": "2026-12-03T06:38:05.623Z",
-   "seguidas": 1,
-   "avisado_em": null
+   "ultima": "2026-12-03T06:39:11.835Z",
+   "seguidas": 2,
+   "avisado_em": "2026-12-03T06:39:11.835Z"
   },
   "tecnica|2026-12-03_reel2_r22_primeiro_dia_academia: versão antiga 6b11046dd3dcc50e951c42d2 não saiu do Buffer (VoidMutationError); tirar à mão": {
    "tipo": "tecnica",
    "msg": "2026-12-03_reel2_r22_primeiro_dia_academia: versão antiga 6b11046dd3dcc50e951c42d2 não saiu do Buffer (VoidMutationError); tirar à mão",
    "primeira": "2026-12-03T06:38:05.623Z",
-   "ultima": "2026-12-03T06:38:05.623Z",
+   "ultima": "2026-12-03T06:39:11.835Z",
+   "seguidas": 2,
+   "avisado_em": "2026-12-03T06:39:11.835Z"
+  },
+  "tecnica|2026-12-05_reel3_r28_pontual: versão antiga 6b110e07f0f85dd52c61ccc9 não saiu do Buffer (VoidMutationError); tirar à mão": {
+   "tipo": "tecnica",
+   "msg": "2026-12-05_reel3_r28_pontual: versão antiga 6b110e07f0f85dd52c61ccc9 não saiu do Buffer (VoidMutationError); tirar à mão",
+   "primeira": "2026-12-03T06:39:11.835Z",
+   "ultima": "2026-12-03T06:39:11.835Z",
    "seguidas": 1,
    "avisado_em": null
   },
-  "sem_conteudo|falta de conteúdo: 2026-12-04: faltam 1 Reel(s) aprovados para a meta (2 Reel, 2 imagem)": {
-   "tipo": "sem_conteudo",
-   "msg": "falta de conteúdo: 2026-12-04: faltam 1 Reel(s) aprovados para a meta (2 Reel, 2 imagem)",
-   "primeira": "2026-12-03T06:38:05.623Z",
-   "ultima": "2026-12-03T06:38:05.623Z",
+  "tecnica|2026-12-05_reel3_r28_pontual: versão antiga 6b110e0829c7a3183cd88a8a não saiu do Buffer (VoidMutationError); tirar à mão": {
+   "tipo": "tecnica",
+   "msg": "2026-12-05_reel3_r28_pontual: versão antiga 6b110e0829c7a3183cd88a8a não saiu do Buffer (VoidMutationError); tirar à mão",
+   "primeira": "2026-12-03T06:39:11.835Z",
+   "ultima": "2026-12-03T06:39:11.835Z",
    "seguidas": 1,
    "avisado_em": null
   }
@@ -122,6 +130,15 @@
    "seguidas": 1,
    "avisado_em": "2026-12-03T06:10:34.521Z",
    "resolvido_em": "2026-12-03T06:13:44.834Z"
+  },
+  {
+   "tipo": "sem_conteudo",
+   "msg": "falta de conteúdo: 2026-12-04: faltam 1 Reel(s) aprovados para a meta (2 Reel, 2 imagem)",
+   "primeira": "2026-12-03T06:38:05.623Z",
+   "ultima": "2026-12-03T06:38:05.623Z",
+   "seguidas": 1,
+   "avisado_em": null,
+   "resolvido_em": "2026-12-03T06:39:11.835Z"
   }
  ]
 }

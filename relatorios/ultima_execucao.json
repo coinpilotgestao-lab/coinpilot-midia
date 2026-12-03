@@ -1,14 +1,14 @@
 {
- "quando": "2026-12-03T06:38:07.356Z",
+ "quando": "2026-12-03T06:39:13.555Z",
  "teste": false,
  "modo": "automatica",
- "auto_aprovados": 4,
+ "auto_aprovados": 3,
  "criados": 0,
  "removidos_sem_aprovacao": 0,
- "naFila": 7,
+ "naFila": 6,
  "tiktok": {
   "criados": 0,
-  "na_fila": 7,
+  "na_fila": 6,
   "atraso_min": 45
  },
  "alertas": [
@@ -16,20 +16,22 @@
   "2026-12-03_reel4_r21_receita_manha_tranquila: versão antiga 6b1107dcf0f85dd52c5f2265 não saiu do Buffer (VoidMutationError); tirar à mão",
   "2026-12-03_reel2_r22_primeiro_dia_academia: versão antiga 6b11038d29c7a3183cd3a890 não saiu do Buffer (VoidMutationError); tirar à mão",
   "2026-12-03_reel2_r22_primeiro_dia_academia: versão antiga 6b11046dd3dcc50e951c42d2 não saiu do Buffer (VoidMutationError); tirar à mão",
-  "falta de conteúdo: 2026-12-04: faltam 1 Reel(s) aprovados para a meta (2 Reel, 2 imagem)"
+  "2026-12-05_reel3_r28_pontual: versão antiga 6b110e07f0f85dd52c61ccc9 não saiu do Buffer (VoidMutationError); tirar à mão",
+  "2026-12-05_reel3_r28_pontual: versão antiga 6b110e0829c7a3183cd88a8a não saiu do Buffer (VoidMutationError); tirar à mão"
  ],
  "avisos": [
-  "post 6b110e29f0f85dd52c61d6ad (2026-12-05T21:30:00.000Z) está no Buffer fora da fila (agendado à mão?)",
   "2026-12-03_reel1_r29_home_office: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
   "2026-12-03_reel4_r21_receita_manha_tranquila: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
   "2026-12-03_reel2_r22_primeiro_dia_academia: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
   "2026-12-04_reel3_r24_grupo_da_familia: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
   "2026-12-04_reel2_r31_devagar_e_sempre: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
+  "2026-12-05_reel3_r28_pontual: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
   "2026-12-03_reel1_r29_home_office: TikTok espera a mídia sair no GitHub Pages",
   "2026-12-03_reel4_r21_receita_manha_tranquila: TikTok espera a mídia sair no GitHub Pages",
   "2026-12-03_reel2_r22_primeiro_dia_academia: TikTok espera a mídia sair no GitHub Pages",
   "2026-12-04_reel3_r24_grupo_da_familia: TikTok espera a mídia sair no GitHub Pages",
   "2026-12-04_reel2_r31_devagar_e_sempre: TikTok espera a mídia sair no GitHub Pages",
+  "2026-12-05_reel3_r28_pontual: TikTok espera a mídia sair no GitHub Pages",
   "2026-12-04: faltam 1 Reel(s) aprovados para a meta (2 Reel, 2 imagem)"
  ]
 }

@@ -248,9 +248,9 @@
    "automatica": true
   },
   "2026-12-05_reel3_r28_pontual": {
-   "hash": "0aa0ed23b0b1727817c150f95cbd97508b13905fe4e764c49d21aaad27fbec43",
+   "hash": "771a2c4ed1b3c3c75614bb0c3dd0697242569a6ce904d4bf87c4359546e13cb9",
    "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
-   "aprovado_em": "2026-12-03T06:13:45.344Z",
+   "aprovado_em": "2026-12-03T06:39:12.386Z",
    "automatica": true
   },
   "2026-12-04_reel3_r24_grupo_da_familia": {
@@ -263,6 +263,18 @@
    "hash": "943d811ac1c36ae498b760b2ec992419b716e776cd0d1fe8bd2d6e414fbaa261",
    "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
    "aprovado_em": "2026-12-03T06:38:06.094Z",
+   "automatica": true
+  },
+  "2026-12-06_reel3_r20_domingo_de_praia": {
+   "hash": "22f14d75ecf8141cf89d1df703a653073c94763c410a15adebc7b5cc52248809",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-03T06:39:12.410Z",
+   "automatica": true
+  },
+  "2026-12-06_reel4_r30_domingo_no_sofa": {
+   "hash": "e310adbcdab2897ac5b3f801df566d512543b0a3be1882b43f7c0b420f8bba8a",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-03T06:39:12.426Z",
    "automatica": true
   }
  }

@@ -106,6 +106,22 @@ const avisos = [];
 // 1b) TRAVA DE APROVAÇÃO: post nosso no Buffer sem aprovação válida do proprietário (ou alterado depois dela) sai do Buffer.
 let removidos = 0;
 const idsNoBuffer = new Set(agendados.map((p) => p.id));
+// 1a) VERSÃO ANTIGA (03/12/2026): conteúdo refeito (enviar_revisao) traz os ids da versão anterior no Buffer, no Instagram
+// e no TikTok. Apaga antes de tudo, para a versão velha nunca sair e o post novo não ser confundido com o antigo.
+for (const it of fila.itens) {
+  if (!it.buffer_antigos?.length) continue;
+  if (TESTE) { console.log('[teste] apagaria a versão antiga de', it.id, it.buffer_antigos.join(',')); continue; }
+  const resta = [];
+  for (const id of it.buffer_antigos) {
+    try {
+      const r = (await gql(M_APAGAR, { input: { id } })).deletePost;
+      if (!r || (/Failure|Error/.test(r.__typename) && !/NotFound/i.test(r.__typename))) throw new Error(r?.__typename || 'sem resposta');
+    } catch (e) { if (!/not ?found/i.test(String(e.message))) { resta.push(id); alertas.push(`${it.id}: versão antiga ${id} não saiu do Buffer (${String(e.message).slice(0, 120)}); tirar à mão`); continue; } }
+    idsNoBuffer.delete(id);
+    for (const [k, v] of jaNoBuffer) if (v === id) jaNoBuffer.delete(k);
+  }
+  if (resta.length) it.buffer_antigos = resta; else delete it.buffer_antigos;
+}
 for (const it of fila.itens) {
   if (!it.buffer_id || it.estado === 'publicado' || aprovacaoValida(it, aprovacoes, MIDIA_DIR)) continue;
   if (TESTE) { console.log('[teste] tiraria do Buffer', it.id); continue; }

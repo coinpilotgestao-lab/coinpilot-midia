@@ -82,6 +82,8 @@ function legendaTikTok(it) {
     .map((l) => l.replace(/#\w+/g, (h) => (++n <= 5 ? h : '')).replace(/\s{2,}/g, ' ').trimEnd());
   return linhas.join('\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, 2200);
 }
+// reagendamento do TikTok: a marca (e o horário novo) sobrevive aos re-agendamentos, para nunca passar de 1 vez
+const reTT = (it) => (it.tiktok?.reagendado ? { reagendado: it.tiktok.reagendado } : {});
 const itemTikTok = (it) => ({ ...it, legenda: legendaTikTok(it), data: it.tiktok?.data || new Date(Date.parse(it.data_aprovada ?? it.data) + ATRASO_TT).toISOString() });
 function entradaTikTok(itT) {
   const url = (a) => `${MIDIA}/${encodeURI(a)}`;
@@ -266,30 +268,44 @@ if (CANAL_TT) {
     if (erros.length) { it.tiktok = { estado: 'erro', erro: erros.join('; ') }; alertas.push(`${it.id}: TikTok bloqueado (${it.tiktok.erro})`); continue; }
     const inp = entradaTikTok(itT);
     const idTT = jaTT.get(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`);
-  if (idTT) { it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: idTT, agendado_em: new Date().toISOString() }; continue; }
+  if (idTT) { it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: idTT, agendado_em: new Date().toISOString(), ...reTT(it) }; continue; }
     if (TESTE) { console.log(`[teste] TikTok: agendaria ${it.id} para ${inp.dueAt} (${brt(inp.dueAt)} Brasília) com ${inp.assets.length} vídeo(s); legenda: ${JSON.stringify(inp.text.slice(0, 90))}…`); criadosTT++; continue; }
     if (!(await midiaNoAr(itT.arquivos))) { avisos.push(`${it.id}: TikTok espera a mídia sair no GitHub Pages`); continue; }
     try {
       const r = (await gql(M_CRIAR, { input: inp })).createPost;
       if (r.message) throw new Error(r.message);
-      it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: r.post.id, agendado_em: new Date().toISOString() }; naFilaTT++; criadosTT++;
-    } catch (e) { const n = (it.tiktok?.tentativas || 0) + 1; it.tiktok = { estado: n >= 3 ? 'erro' : 'pendente', tentativas: n, erro: String(e.message).slice(0, 200) }; alertas.push(`${it.id}: TikTok falha ao agendar (${it.tiktok.erro})`); }
+      it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: r.post.id, agendado_em: new Date().toISOString(), ...reTT(it) }; naFilaTT++; criadosTT++;
+    } catch (e) { const n = (it.tiktok?.tentativas || 0) + 1; it.tiktok = { estado: n >= 3 ? 'erro' : 'pendente', tentativas: n, erro: String(e.message).slice(0, 200), ...reTT(it) }; alertas.push(`${it.id}: TikTok falha ao agendar (${it.tiktok.erro})`); }
   }
-  if (!TESTE) { // conferência: publicado (com link) ou erro; sem reagendamento automático no TikTok
+  if (!TESTE) { // conferência: publicado (com link) ou erro
     const fimTT = (await gql(Q_ENVIADOS, { org: BUFFER_ORG, canal: CANAL_TT })).posts.edges.map((e) => e.node);
     const porId = new Map(fimTT.map((p) => [p.id, p]));
     for (const it of fila.itens) {
       const t = it.tiktok; if (t?.estado !== 'agendado' || !t.buffer_id || t.buffer_id === 'ja-agendado') continue;
       const p = porId.get(t.buffer_id);
-      if (p?.status === 'sent' && p.externalLink) Object.assign(t, { estado: 'publicado', publicado_em: new Date().toISOString(), link: p.externalLink });
-      else if (p?.status === 'error' || (Date.parse(t.data) < agora - 2 * 3600000 && !p && !idsTT.has(t.buffer_id))) { Object.assign(t, { estado: 'erro', erro: p ? 'o Buffer não conseguiu publicar no TikTok' : 'não publicado 2 h após o horário' }); alertas.push(`${it.id}: TikTok ${t.erro}`); }
+      if (p?.status === 'sent' && p.externalLink) { Object.assign(t, { estado: 'publicado', publicado_em: new Date().toISOString(), link: p.externalLink }); continue; }
+      const falhou = p?.status === 'error';
+      if (!falhou && !(Date.parse(t.data) < agora - 2 * 3600000 && !p && !idsTT.has(t.buffer_id))) continue;
+      const motivo = falhou ? 'o Buffer não conseguiu publicar no TikTok' : 'não publicado 2 h após o horário';
+      // 03/12/2026 (Donelli: recuperar agendamentos perdidos de forma controlada): reagenda UMA vez, só quando o Buffer
+      // devolveu erro explícito (post que sumiu sem status pode ter saído: nunca reenviado), aprovação ainda válida,
+      // no próximo horário da grade +ATRASO_TT sem outro post do TikTok a menos de 1 h.
+      const nova = falhou && !t.reagendado && aprovacaoValida(it, aprovacoes, MIDIA_DIR) ? proximoHorarioTikTok(it) : null;
+      if (nova) {
+        it.tiktok = { estado: 'pendente', data: nova, reagendado: { de: t.data, para: nova, motivo, em: new Date().toISOString(), buffer_id_antigo: t.buffer_id } };
+        alertas.push(`${it.id}: TikTok ${motivo}; reagendado 1 vez para ${brt(nova)} (Brasília)`);
+      } else {
+        Object.assign(t, { estado: 'erro', erro: motivo + (t.reagendado ? ' (já reagendado 1 vez)' : '') });
+        alertas.push(`${it.id}: TikTok ${t.erro}`);
+      }
     }
   }
 }
 // 3) Monitor da grade (01/12/2026): próximas 48 h contra conteudo/grade.json, registro de publicadas/perdidas e aviso
 // (uma vez por dia, por e-mail do GitHub) quando falta conteúdo aprovado para a meta do dia.
-const ativo = (i) => ['aprovado', 'agendado', 'publicado'].includes(i.estado);
-const familia = (i) => (i.tipo === 'reel' ? 'reel' : i.tipo === 'story' ? 'story' : 'imagem');
+// function (e não const): o reagendamento das seções 2 e 2b chama proximoHorarioLivre antes desta linha (TDZ)
+function ativo(i) { return ['aprovado', 'agendado', 'publicado'].includes(i.estado); }
+function familia(i) { return i.tipo === 'reel' ? 'reel' : i.tipo === 'story' ? 'story' : 'imagem'; }
 function brt(d) { return new Date(Date.parse(d) + GRADE.utc_offset_h * 3600000).toISOString().slice(0, 16).replace('T', ' '); }
 function slotsDoDia(diaBrt, fam) { return GRADE[fam].map((h) => new Date(`${diaBrt}T${h}:00.000Z`).getTime() - GRADE.utc_offset_h * 3600000); }
 function proximoHorarioLivre(it) {
@@ -298,6 +314,15 @@ function proximoHorarioLivre(it) {
   for (let d = 0; d < 3; d++) {
     const dia = brt(new Date(agora + d * 86400000).toISOString()).slice(0, 10);
     for (const t of slotsDoDia(dia, fam)) if (t > agora + 40 * 60000 && !ocupados.some((o) => Math.abs(o - t) < 60 * 60000)) return new Date(t).toISOString();
+  }
+  return null;
+}
+function proximoHorarioTikTok(it) {
+  const fam = familia(it); if (fam === 'story') return null;
+  const ocupados = fila.itens.filter((i) => i !== it && ['agendado', 'publicado', 'pendente'].includes(i.tiktok?.estado) && i.tiktok.data).map((i) => Date.parse(i.tiktok.data));
+  for (let d = 0; d < 3; d++) {
+    const dia = brt(new Date(agora + d * 86400000).toISOString()).slice(0, 10);
+    for (const s of slotsDoDia(dia, fam)) { const t = s + ATRASO_TT; if (t > agora + 40 * 60000 && !ocupados.some((o) => Math.abs(o - t) < 60 * 60000)) return new Date(t).toISOString(); }
   }
   return null;
 }

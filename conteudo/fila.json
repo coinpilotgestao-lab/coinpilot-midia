@@ -945,18 +945,14 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "V14",
-   "buffer_id": "6b11038d29c7a3183cd3a890",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-04T00:45:00.000Z",
-    "buffer_id": "6b11046dd3dcc50e951c42d2",
-    "agendado_em": "2026-12-03T05:55:57.585Z"
-   },
-   "chave": "21d3c3db063048f2",
-   "agendado_em": "2026-12-03T05:59:07.357Z"
+   "versao": 2,
+   "buffer_antigos": [
+    "6b11038d29c7a3183cd3a890",
+    "6b11046dd3dcc50e951c42d2"
+   ]
   },
   {
    "id": "2026-12-04_img1_protecoes_essenciais",

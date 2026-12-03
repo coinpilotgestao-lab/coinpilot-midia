@@ -1344,18 +1344,14 @@
      "Pontualidade é comigo mesmo. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "V17",
-   "buffer_id": "6b110e07f0f85dd52c61ccc9",
-   "chave": "654b23795a55e78e",
-   "agendado_em": "2026-12-03T06:36:55.850Z",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-05T14:45:00.000Z",
-    "buffer_id": "6b110e0829c7a3183cd88a8a",
-    "agendado_em": "2026-12-03T06:36:56.727Z"
-   }
+   "versao": 2,
+   "buffer_antigos": [
+    "6b110e07f0f85dd52c61ccc9",
+    "6b110e0829c7a3183cd88a8a"
+   ]
   },
   {
    "id": "2026-12-05_reel1_rodar_agora",

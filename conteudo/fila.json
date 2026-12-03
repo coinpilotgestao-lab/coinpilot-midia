@@ -592,18 +592,14 @@
      "Café pronto. Rotina no automático."
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "I07",
-   "buffer_id": "6b1102ee29c7a3183cd36a6f",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-03T12:45:00.000Z",
-    "buffer_id": "6b11046c29c7a3183cd3f245",
-    "agendado_em": "2026-12-03T05:55:56.516Z"
-   },
-   "chave": "e88d2379caad60fc",
-   "agendado_em": "2026-12-03T05:59:07.357Z"
+   "versao": 2,
+   "buffer_antigos": [
+    "6b1102ee29c7a3183cd36a6f",
+    "6b11046c29c7a3183cd3f245"
+   ]
   },
   {
    "id": "2026-12-03_reel3_r09_janela_so_minha",
@@ -865,18 +861,14 @@
      "Quantas contas você usa?"
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "I08",
-   "buffer_id": "6b1102ee6393f7b525e3f19c",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-03T22:15:00.000Z",
-    "buffer_id": "6b11046c5b599d9ceab161e8",
-    "agendado_em": "2026-12-03T05:55:56.882Z"
-   },
-   "chave": "88f20303ef1259fc",
-   "agendado_em": "2026-12-03T05:59:07.357Z"
+   "versao": 2,
+   "buffer_antigos": [
+    "6b1102ee6393f7b525e3f19c",
+    "6b11046c5b599d9ceab161e8"
+   ]
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",
@@ -999,18 +991,14 @@
      "Dormiu demais? O check-in não."
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "I09",
-   "buffer_id": "6b1102ef29c7a3183cd36aa4",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-04T12:45:00.000Z",
-    "buffer_id": "6b11046df2ff418fa8b39278",
-    "agendado_em": "2026-12-03T05:55:57.976Z"
-   },
-   "chave": "be5bbcf92aa9c062",
-   "agendado_em": "2026-12-03T05:59:07.357Z"
+   "versao": 2,
+   "buffer_antigos": [
+    "6b1102ef29c7a3183cd36aa4",
+    "6b11046df2ff418fa8b39278"
+   ]
   },
   {
    "id": "2026-12-04_reel3_r13_trinta_horas",
@@ -1161,18 +1149,14 @@
      "Dia de perna. De clicar, não."
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "I10",
-   "buffer_id": "6b1102eff0f85dd52c5c8064",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-04T22:15:00.000Z",
-    "buffer_id": "6b11046ef2ff418fa8b392f2",
-    "agendado_em": "2026-12-03T05:55:58.411Z"
-   },
-   "chave": "790ecdfa2a6306dc",
-   "agendado_em": "2026-12-03T05:59:07.358Z"
+   "versao": 2,
+   "buffer_antigos": [
+    "6b1102eff0f85dd52c5c8064",
+    "6b11046ef2ff418fa8b392f2"
+   ]
   },
   {
    "id": "2026-12-04_reel2_um_dia",
@@ -1255,18 +1239,14 @@
      "Sábado é de churrasco."
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "I11",
-   "buffer_id": "6b1102efd3dcc50e951bc0d5",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-05T12:45:00.000Z",
-    "buffer_id": "6b11046e29c7a3183cd3f388",
-    "agendado_em": "2026-12-03T05:55:58.768Z"
-   },
-   "chave": "04676bb631157184",
-   "agendado_em": "2026-12-03T05:59:07.358Z"
+   "versao": 2,
+   "buffer_antigos": [
+    "6b1102efd3dcc50e951bc0d5",
+    "6b11046e29c7a3183cd3f388"
+   ]
   },
   {
    "id": "2026-12-05_reel3_r28_pontual",
@@ -1353,18 +1333,14 @@
      "Cada Moeda = 1 conta sua."
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "I13",
-   "buffer_id": "6b11046b6393f7b525e47698",
-   "chave": "e8d10616dd9fa95f",
-   "agendado_em": "2026-12-03T05:55:55.754Z",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-05T22:15:00.000Z",
-    "buffer_id": "6b11046f5b599d9ceab162d5",
-    "agendado_em": "2026-12-03T05:55:59.193Z"
-   }
+   "versao": 2,
+   "buffer_antigos": [
+    "6b11046b6393f7b525e47698",
+    "6b11046f5b599d9ceab162d5"
+   ]
   },
   {
    "id": "2026-12-05_reel2_agenda_premium",
@@ -1417,9 +1393,10 @@
      "Domingo é pra praia."
     ]
    },
-   "estado": "aprovado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
-   "codigo": "I12"
+   "codigo": "I12",
+   "versao": 2
   },
   {
    "id": "2026-12-06_reel1_tarefas_quiz",
@@ -1470,9 +1447,10 @@
      "Chegou do treino? Rodar agora."
     ]
    },
-   "estado": "aprovado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
-   "codigo": "I14"
+   "codigo": "I14",
+   "versao": 2
   },
   {
    "id": "2026-12-06_reel2_instalar",

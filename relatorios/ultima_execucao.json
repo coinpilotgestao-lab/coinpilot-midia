@@ -1,18 +1,20 @@
 {
- "quando": "2026-12-03T06:36:05.661Z",
+ "quando": "2026-12-03T06:36:56.876Z",
  "teste": false,
  "modo": "automatica",
- "auto_aprovados": 0,
- "criados": 0,
+ "auto_aprovados": 1,
+ "criados": 1,
  "removidos_sem_aprovacao": 0,
  "naFila": 8,
  "tiktok": {
-  "criados": 0,
+  "criados": 1,
   "na_fila": 8,
   "atraso_min": 45
  },
  "alertas": [],
  "avisos": [
+  "2026-12-03_reel1_r29_home_office: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
+  "2026-12-03_reel1_r29_home_office: TikTok espera a mídia sair no GitHub Pages",
   "2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
  ]
 }

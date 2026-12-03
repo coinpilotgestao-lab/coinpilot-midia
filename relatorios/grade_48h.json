@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T06:36:05.660Z",
+ "quando": "2026-12-03T06:36:56.875Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
@@ -45,7 +45,7 @@
    "horario": "2026-12-03 13:15",
    "tipo": "reel",
    "item": "2026-12-03_reel1_r29_home_office",
-   "estado": "agendado"
+   "estado": "aprovado"
   },
   {
    "horario": "2026-12-03 16:30",

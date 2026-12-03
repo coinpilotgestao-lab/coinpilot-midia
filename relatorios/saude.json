@@ -1,9 +1,11 @@
 {
- "quando": "2026-12-03T06:36:04.690Z",
+ "quando": "2026-12-03T06:36:53.667Z",
  "status": "aviso",
  "erro_execucao": null,
  "problemas": [],
  "avisos": [
+  "2026-12-03_reel1_r29_home_office: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada",
+  "2026-12-03_reel1_r29_home_office: TikTok espera a mídia sair no GitHub Pages",
   "2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
  ],
  "emails_nesta_execucao": []

@@ -714,14 +714,10 @@
      "Você trabalha. A rotina das moedas, deixa comigo. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V16",
-   "versao": 2,
-   "buffer_antigos": [
-    "6b1109f2d3dcc50e951f3439",
-    "6b1109f45b599d9ceab49972"
-   ]
+   "versao": 2
   },
   {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",
@@ -1287,9 +1283,18 @@
      "Pontualidade é comigo mesmo. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V17"
+   "codigo": "V17",
+   "buffer_id": "6b110e07f0f85dd52c61ccc9",
+   "chave": "654b23795a55e78e",
+   "agendado_em": "2026-12-03T06:36:55.850Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-05T14:45:00.000Z",
+    "buffer_id": "6b110e0829c7a3183cd88a8a",
+    "agendado_em": "2026-12-03T06:36:56.727Z"
+   }
   },
   {
    "id": "2026-12-05_reel1_rodar_agora",

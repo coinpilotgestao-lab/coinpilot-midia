@@ -718,7 +718,7 @@
      "Você trabalha. A rotina das moedas, deixa comigo. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V16",
    "versao": 2,
@@ -726,11 +726,15 @@
    "chave": "e01a4d6f860d6bf9",
    "agendado_em": "2026-12-03T06:41:33.230Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-03T17:00:00.000Z",
     "buffer_id": "6b110f1e6393f7b525e99fb9",
-    "agendado_em": "2026-12-03T06:41:34.438Z"
-   }
+    "agendado_em": "2026-12-03T06:41:34.438Z",
+    "publicado_em": "2026-12-03T17:22:24.645Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715124394682535189"
+   },
+   "publicado_em": "2026-12-03T17:22:23.654Z",
+   "link": "https://www.instagram.com/reel/DgfiTZZOSmS/"
   },
   {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",
@@ -1081,9 +1085,18 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V18"
+   "codigo": "V18",
+   "buffer_id": "6b11a54fd7c7b7aee4eddf9b",
+   "chave": "7216f8dbfff0b558",
+   "agendado_em": "2026-12-03T17:22:23.419Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-04T14:45:00.000Z",
+    "buffer_id": "6b11a5501ce1754c00d90859",
+    "agendado_em": "2026-12-03T17:22:24.480Z"
+   }
   },
   {
    "id": "2026-12-04_reel1_protecoes",

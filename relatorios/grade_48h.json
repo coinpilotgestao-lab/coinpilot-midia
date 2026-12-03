@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T14:39:44.011Z",
+ "quando": "2026-12-03T17:22:24.737Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
@@ -30,18 +30,6 @@
  "aguardando_aprovacao": [],
  "slots": [
   {
-   "horario": "2026-12-03 11:00",
-   "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
-  },
-  {
-   "horario": "2026-12-03 13:15",
-   "tipo": "reel",
-   "item": "2026-12-03_reel1_r29_home_office",
-   "estado": "agendado"
-  },
-  {
    "horario": "2026-12-03 16:30",
    "tipo": "reel",
    "item": "2026-12-03_reel4_r21_receita_manha_tranquila",
@@ -69,7 +57,7 @@
    "horario": "2026-12-04 11:00",
    "tipo": "reel",
    "item": "2026-12-04_reel3_r24_grupo_da_familia",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-04 13:15",
@@ -105,6 +93,12 @@
    "horario": "2026-12-05 11:00",
    "tipo": "reel",
    "item": "2026-12-05_reel3_r28_pontual",
+   "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-05 13:15",
+   "tipo": "reel",
+   "item": "2026-12-05_reel1_r23_churrasco_de_sabado",
    "estado": "aprovado"
   }
  ]

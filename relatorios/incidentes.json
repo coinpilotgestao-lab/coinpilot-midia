@@ -1,22 +1,5 @@
 {
- "ativos": {
-  "tecnica|2026-12-03_reel1_r29_home_office: falha ao agendar (Invalid post: Video could not be read from its URL.)": {
-   "tipo": "tecnica",
-   "msg": "2026-12-03_reel1_r29_home_office: falha ao agendar (Invalid post: Video could not be read from its URL.)",
-   "primeira": "2026-12-03T06:10:34.521Z",
-   "ultima": "2026-12-03T06:10:34.521Z",
-   "seguidas": 1,
-   "avisado_em": null
-  },
-  "falha_publicacao|2026-12-03_reel1_r29_home_office: TikTok falha ao agendar (Invalid post: Video could not be read from its URL.)": {
-   "tipo": "falha_publicacao",
-   "msg": "2026-12-03_reel1_r29_home_office: TikTok falha ao agendar (Invalid post: Video could not be read from its URL.)",
-   "primeira": "2026-12-03T06:10:34.521Z",
-   "ultima": "2026-12-03T06:10:34.521Z",
-   "seguidas": 1,
-   "avisado_em": "2026-12-03T06:10:34.521Z"
-  }
- },
+ "ativos": {},
  "historico": [
   {
    "tipo": "sem_conteudo",
@@ -80,6 +63,24 @@
    "seguidas": 1,
    "avisado_em": "2026-12-03T06:06:25.802Z",
    "resolvido_em": "2026-12-03T06:10:34.521Z"
+  },
+  {
+   "tipo": "tecnica",
+   "msg": "2026-12-03_reel1_r29_home_office: falha ao agendar (Invalid post: Video could not be read from its URL.)",
+   "primeira": "2026-12-03T06:10:34.521Z",
+   "ultima": "2026-12-03T06:10:34.521Z",
+   "seguidas": 1,
+   "avisado_em": null,
+   "resolvido_em": "2026-12-03T06:13:44.834Z"
+  },
+  {
+   "tipo": "falha_publicacao",
+   "msg": "2026-12-03_reel1_r29_home_office: TikTok falha ao agendar (Invalid post: Video could not be read from its URL.)",
+   "primeira": "2026-12-03T06:10:34.521Z",
+   "ultima": "2026-12-03T06:10:34.521Z",
+   "seguidas": 1,
+   "avisado_em": "2026-12-03T06:10:34.521Z",
+   "resolvido_em": "2026-12-03T06:13:44.834Z"
   }
  ]
 }

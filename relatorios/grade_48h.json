@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T05:35:17.301Z",
+ "quando": "2026-12-03T05:47:31.301Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
@@ -27,7 +27,14 @@
    }
   }
  },
- "aguardando_aprovacao": [],
+ "aguardando_aprovacao": [
+  "2026-12-03_img1_l4_cafe_cozinha",
+  "2026-12-03_img2_l4_planos_moedas",
+  "2026-12-04_img1_l4_dormiu_demais",
+  "2026-12-04_img2_l4_dia_de_perna",
+  "2026-12-05_img1_l4_churrasco_premium",
+  "2026-12-06_img1_l4_domingo_praia"
+ ],
  "slots": [
   {
    "horario": "2026-12-03 09:00",

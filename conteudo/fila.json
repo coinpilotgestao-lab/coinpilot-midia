@@ -714,10 +714,19 @@
      "Você trabalha. A rotina das moedas, deixa comigo. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V16",
-   "versao": 2
+   "versao": 2,
+   "buffer_id": "6b110f1d5b599d9ceab6d2cd",
+   "chave": "e01a4d6f860d6bf9",
+   "agendado_em": "2026-12-03T06:41:33.230Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-03T17:00:00.000Z",
+    "buffer_id": "6b110f1e6393f7b525e99fb9",
+    "agendado_em": "2026-12-03T06:41:34.438Z"
+   }
   },
   {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",
@@ -780,14 +789,19 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V15",
    "versao": 2,
-   "buffer_antigos": [
-    "6b1107db29c7a3183cd5e267",
-    "6b1107dcf0f85dd52c5f2265"
-   ]
+   "buffer_id": "6b110f1d6393f7b525e99f87",
+   "chave": "4071125f7719484e",
+   "agendado_em": "2026-12-03T06:41:33.823Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-03T20:15:00.000Z",
+    "buffer_id": "6b110f1ef2ff418fa8b8d3c9",
+    "agendado_em": "2026-12-03T06:41:34.870Z"
+   }
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",
@@ -944,11 +958,7 @@
    "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V14",
-   "versao": 2,
-   "buffer_antigos": [
-    "6b11038d29c7a3183cd3a890",
-    "6b11046dd3dcc50e951c42d2"
-   ]
+   "versao": 2
   },
   {
    "id": "2026-12-04_img1_protecoes_essenciais",
@@ -1378,11 +1388,7 @@
    "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V17",
-   "versao": 2,
-   "buffer_antigos": [
-    "6b110e07f0f85dd52c61ccc9",
-    "6b110e0829c7a3183cd88a8a"
-   ]
+   "versao": 2
   },
   {
    "id": "2026-12-05_reel1_rodar_agora",

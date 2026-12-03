@@ -1645,6 +1645,36 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-06_reel2_r27_tres_coisas_nunca",
+   "tipo": "reel",
+   "tema": "r27_tres_coisas_nunca",
+   "data": "2026-12-07T00:00:00.000Z",
+   "arquivos": [
+    "2026-12-06_reel2_r27_tres_coisas_nunca.mp4"
+   ],
+   "legenda": "3 coisas que a CoinPilot nunca faz. 🛡️\n\n1. Nunca finaliza pedido nem mexe em pagamento.\n2. Nunca troca nem gasta as suas moedas.\n3. Nunca clica em anúncios ou itens patrocinados.\n\nSalve para lembrar 📌\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #seguranca #automacao",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "segurança: as 3 coisas que a CoinPilot nunca faz",
+    "objetivo": "confiança: o que a automação nunca faz, dito pelo Pilot em ritmo de lista",
+    "duracao": "21 s",
+    "ideia": "o Pilot de braços cruzados: \"três coisas que eu NUNCA faço\"",
+    "estrutura": "lista rápida de 3 itens com fecho",
+    "roteiro": [
+     "Três coisas que eu NUNCA faço com a sua conta.",
+     "Um: nunca finalizo pedido nem mexo em pagamento.",
+     "Dois: nunca troco nem gasto as suas moedas.",
+     "Três: nunca clico em anúncios ou itens patrocinados.",
+     "Eu cuido da rotina. A decisão é sempre sua. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V23"
+  },
+  {
    "id": "2026-12-07_img1_moedas_complementares",
    "tipo": "post",
    "tema": "moedas_complementares",

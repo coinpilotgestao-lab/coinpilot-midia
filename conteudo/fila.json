@@ -880,7 +880,7 @@
      "Quantas contas você usa?"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I08",
    "versao": 2,
@@ -892,7 +892,9 @@
     "data": "2026-12-03T22:15:00.000Z",
     "buffer_id": "6b1109f4f2ff418fa8b6b435",
     "agendado_em": "2026-12-03T06:19:33.065Z"
-   }
+   },
+   "publicado_em": "2026-12-03T22:10:04.819Z",
+   "link": "https://www.instagram.com/p/DggGZEplCA5/"
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",
@@ -1345,9 +1347,12 @@
      "Devagar e sempre. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V19"
+   "codigo": "V19",
+   "buffer_id": "6b11e8bcf80adeaeb7cbb001",
+   "chave": "5747b7a669ad9f8b",
+   "agendado_em": "2026-12-03T22:10:04.672Z"
   },
   {
    "id": "2026-12-05_img1_dica_rodar_agora",

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T20:17:24.320Z",
+ "quando": "2026-12-03T22:10:05.206Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
@@ -30,16 +30,10 @@
  "aguardando_aprovacao": [],
  "slots": [
   {
-   "horario": "2026-12-03 16:30",
-   "tipo": "reel",
-   "item": "2026-12-03_reel4_r21_receita_manha_tranquila",
-   "estado": "publicado"
-  },
-  {
    "horario": "2026-12-03 18:30",
    "tipo": "imagem",
    "item": "2026-12-03_img2_l4_planos_moedas",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-03 21:00",
@@ -81,7 +75,7 @@
    "horario": "2026-12-04 21:00",
    "tipo": "reel",
    "item": "2026-12-04_reel2_r31_devagar_e_sempre",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-05 09:00",
@@ -106,6 +100,12 @@
    "tipo": "reel",
    "item": "2026-12-05_reel4_r26_furadeira_do_vizinho",
    "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-05 18:30",
+   "tipo": "imagem",
+   "item": "2026-12-05_img2_l5_standard_ou_premium",
+   "estado": "agendado"
   }
  ]
 }

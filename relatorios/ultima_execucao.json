@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T04:09:15.415Z",
+ "quando": "2026-12-03T05:11:19.145Z",
  "teste": false,
  "modo": "pausado",
  "auto_aprovados": 0,
@@ -12,10 +12,12 @@
   "atraso_min": 45
  },
  "alertas": [
-  "falta de conteúdo: 2026-12-04: faltam 2 imagem(ns) aprovados para a meta (4 Reel, 0 imagem)"
+  "falta de conteúdo: 2026-12-03: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
+  "falta de conteúdo: 2026-12-04: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
  ],
  "avisos": [
   "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01",
-  "2026-12-04: faltam 2 imagem(ns) aprovados para a meta (4 Reel, 0 imagem)"
+  "2026-12-03: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
+  "2026-12-04: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
  ]
 }

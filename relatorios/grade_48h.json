@@ -1,17 +1,17 @@
 {
- "quando": "2026-12-03T04:09:15.414Z",
+ "quando": "2026-12-03T05:11:19.143Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
-   "reel": 4,
-   "imagem": 2,
+   "reel": 0,
+   "imagem": 0,
    "meta": {
     "reel": 3,
     "imagem": 2
    }
   },
   "2026-12-04": {
-   "reel": 4,
+   "reel": 0,
    "imagem": 0,
    "meta": {
     "reel": 3,
@@ -32,38 +32,38 @@
   {
    "horario": "2026-12-03 09:00",
    "tipo": "imagem",
-   "item": "2026-12-03_img1_bom_dia_cafe",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-03 11:00",
    "tipo": "reel",
-   "item": "2026-12-03_reel3_r09_janela_so_minha",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-03 13:15",
    "tipo": "reel",
-   "item": "2026-12-03_reel1_r10_tudo_anotado",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-03 16:30",
    "tipo": "reel",
-   "item": "2026-12-03_reel4_r11_agenda_recomendada",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-03 18:30",
    "tipo": "imagem",
-   "item": "2026-12-03_img2_tarefas_extras_regras",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-03 21:00",
    "tipo": "reel",
-   "item": "2026-12-03_reel2_r12_estatua",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-04 09:00",
@@ -74,20 +74,20 @@
   {
    "horario": "2026-12-04 11:00",
    "tipo": "reel",
-   "item": "2026-12-04_reel3_r13_trinta_horas",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-04 13:15",
    "tipo": "reel",
-   "item": "2026-12-04_reel1_r03_podcast_ep01",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-04 16:30",
    "tipo": "reel",
-   "item": "2026-12-04_reel4_r14_cardapio_moedas",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   },
   {
    "horario": "2026-12-04 18:30",
@@ -98,8 +98,8 @@
   {
    "horario": "2026-12-04 21:00",
    "tipo": "reel",
-   "item": "2026-12-04_reel2_r05_ninguem_cresce_sozinho",
-   "estado": "aprovado"
+   "item": null,
+   "estado": "VAZIO"
   }
  ]
 }

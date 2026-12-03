@@ -826,6 +826,37 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-03_reel2_r22_primeiro_dia_academia",
+   "tipo": "reel",
+   "tema": "r22_primeiro_dia_academia",
+   "data": "2026-12-04T00:00:00.000Z",
+   "arquivos": [
+    "2026-12-03_reel2_r22_primeiro_dia_academia.mp4"
+   ],
+   "legenda": "Primeiro dia de academia. 🏋️😅\n\nA CoinPilot faz o check-in e a coleta das moedas diárias sozinha, sem você clicar em nada. E nunca compra nada nem gasta as suas moedas.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #academia #diadeperna",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo B",
+    "tema": "primeiro dia de academia: não aguenta o halter, mas é craque em não levantar um dedo",
+    "objetivo": "humor físico + automação sem clique + segurança (nunca compra nem gasta moedas)",
+    "duracao": "40 s",
+    "ideia": "o Pilot chega na academia se achando o atleta",
+    "estrutura": "curta de comédia física em 5 cenas com virada e fecho",
+    "roteiro": [
+     "Primeiro dia de academia. Bora ver do que eu sou capaz!",
+     "Ai! Não consigo levantar nem um dedo!",
+     "Pensando bem... não levantar um dedo é a minha especialidade.",
+     "A CoinPilot faz o check-in e a coleta das moedas diárias sozinha, sem você clicar em nada. E nunca compra nada nem gasta as suas moedas.",
+     "Hoje o treino foi só de sorriso. Amanhã eu volto... talvez.",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V14"
+  },
+  {
    "id": "2026-12-04_img1_protecoes_essenciais",
    "tipo": "post",
    "tema": "protecoes_essenciais",

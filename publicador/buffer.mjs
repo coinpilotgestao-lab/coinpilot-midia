@@ -94,7 +94,13 @@ let idsNoBufferInicial;
 const agendados = TESTE ? [] : (await gql(Q_AGENDADOS, { org: BUFFER_ORG, canal: BUFFER_CANAL })).posts.edges.map((e) => e.node);
 idsNoBufferInicial = new Set(agendados.map((p) => p.id));
 const iso = (d) => new Date(d).toISOString();
-const jaNoBuffer = new Set(agendados.filter((p) => idsNoBufferInicial.has(p.id)).map((p) => `${iso(p.dueAt)}|${(p.text || '').slice(0, 60)}`));
+const jaNoBuffer = new Map(agendados.filter((p) => idsNoBufferInicial.has(p.id)).map((p) => [`${iso(p.dueAt)}|${(p.text || '').slice(0, 60)}`, p.id]));
+// 03/12/2026: item marcado "ja-agendado" (post achado no Buffer sem id guardado) recebe o id real, senão nunca vira "publicado".
+for (const it of fila.itens) {
+  if (it.buffer_id !== 'ja-agendado') continue;
+  const inp = entrada(it), id = jaNoBuffer.get(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`);
+  if (id) Object.assign(it, { buffer_id: id, chave: chave(it), agendado_em: it.agendado_em || new Date().toISOString() });
+}
 const aprovacoes = lerAprovacoes(resolve(RAIZ, 'conteudo/aprovacoes.json'));
 const avisos = [];
 // 1b) TRAVA DE APROVAÇÃO: post nosso no Buffer sem aprovação válida do proprietário (ou alterado depois dela) sai do Buffer.
@@ -152,7 +158,8 @@ for (const it of fila.itens.sort((a, b) => Date.parse(a.data) - Date.parse(b.dat
   const erros = validarItem(it, MIDIA_DIR);
   if (erros.length) { it.estado = 'bloqueado'; it.erro = erros.join('; '); alertas.push(`${it.id}: bloqueado (${it.erro})`); continue; }
   const inp = entrada(it);
-  if (jaNoBuffer.has(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`)) { it.buffer_id = 'ja-agendado'; it.estado = 'agendado'; continue; }
+  const idExistente = jaNoBuffer.get(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`);
+  if (idExistente) { Object.assign(it, { estado: 'agendado', buffer_id: idExistente, chave: chave(it), agendado_em: new Date().toISOString() }); continue; }
   if (TESTE) { console.log(`[teste] agendaria ${it.id} (${it.tipo}) para ${inp.dueAt} com ${inp.assets.length} mídia(s)`); criados++; continue; }
   try {
     const r = (await gql(M_CRIAR, { input: inp })).createPost;
@@ -203,7 +210,7 @@ let criadosTT = 0, naFilaTT = 0;
 if (CANAL_TT) {
   const agTT = TESTE ? [] : (await gql(Q_AGENDADOS, { org: BUFFER_ORG, canal: CANAL_TT })).posts.edges.map((e) => e.node);
   const idsTT = new Set(agTT.map((p) => p.id)); naFilaTT = idsTT.size;
-  const jaTT = new Set(agTT.map((p) => `${iso(p.dueAt)}|${(p.text || '').slice(0, 60)}`));
+  const jaTT = new Map(agTT.map((p) => [`${iso(p.dueAt)}|${(p.text || '').slice(0, 60)}`, p.id]));
   // trava: sem aprovação válida (ou pausa administrativa) = sai do TikTok também
   for (const it of fila.itens) {
     const t = it.tiktok; if (!t?.buffer_id || t.estado !== 'agendado') continue;
@@ -223,7 +230,8 @@ if (CANAL_TT) {
     const erros = validarItem(itT, MIDIA_DIR);
     if (erros.length) { it.tiktok = { estado: 'erro', erro: erros.join('; ') }; alertas.push(`${it.id}: TikTok bloqueado (${it.tiktok.erro})`); continue; }
     const inp = entradaTikTok(itT);
-    if (jaTT.has(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`)) { it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: 'ja-agendado' }; continue; }
+    const idTT = jaTT.get(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`);
+  if (idTT) { it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: idTT, agendado_em: new Date().toISOString() }; continue; }
     if (TESTE) { console.log(`[teste] TikTok: agendaria ${it.id} para ${inp.dueAt} (${brt(inp.dueAt)} Brasília) com ${inp.assets.length} vídeo(s); legenda: ${JSON.stringify(inp.text.slice(0, 90))}…`); criadosTT++; continue; }
     try {
       const r = (await gql(M_CRIAR, { input: inp })).createPost;

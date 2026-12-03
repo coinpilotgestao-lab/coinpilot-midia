@@ -1240,6 +1240,36 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-04_reel2_r31_devagar_e_sempre",
+   "tipo": "reel",
+   "tema": "r31_devagar_e_sempre",
+   "data": "2026-12-05T00:00:00.000Z",
+   "arquivos": [
+    "2026-12-04_reel2_r31_devagar_e_sempre.mp4"
+   ],
+   "legenda": "Devagar e sempre. 🐢\n\nA CoinPilot faz a rotina das moedas com calma: uma conta por vez, ritmo tranquilo e tudo anotado no histórico. E nunca clica em anúncios ou itens patrocinados.\n\nSalve para lembrar 📌\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #automacao #seguranca",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "por que a CoinPilot vai com calma: uma conta por vez, tudo no histórico",
+    "objetivo": "confiança: o ritmo calmo é de propósito",
+    "duracao": "25 s",
+    "ideia": "o Pilot de braços cruzados: \"por que eu não faço tudo correndo?\"",
+    "estrutura": "pergunta, 3 respostas curtas e fecho",
+    "roteiro": [
+     "Tem gente que me pergunta: Pilot, por que você não faz tudo correndo?",
+     "Porque pressa não combina com cuidado.",
+     "Eu faço a rotina com calma, uma conta por vez, e anoto tudo no histórico.",
+     "E nunca clico em anúncios ou itens patrocinados.",
+     "Devagar e sempre. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V19"
+  },
+  {
    "id": "2026-12-05_img1_dica_rodar_agora",
    "tipo": "post",
    "tema": "dica_rodar_agora",

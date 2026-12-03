@@ -1,4 +1,13 @@
 {
- "ativos": {},
+ "ativos": {
+  "sem_conteudo|falta de conteúdo: 2026-12-04: faltam 2 imagem(ns) aprovados para a meta (4 Reel, 0 imagem)": {
+   "tipo": "sem_conteudo",
+   "msg": "falta de conteúdo: 2026-12-04: faltam 2 imagem(ns) aprovados para a meta (4 Reel, 0 imagem)",
+   "primeira": "2026-12-03T04:09:14.768Z",
+   "ultima": "2026-12-03T04:09:14.768Z",
+   "seguidas": 1,
+   "avisado_em": null
+  }
+ },
  "historico": []
 }

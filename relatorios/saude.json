@@ -1,10 +1,16 @@
 {
- "quando": "2026-12-03T02:56:27.759Z",
+ "quando": "2026-12-03T04:09:14.768Z",
  "status": "aviso",
  "erro_execucao": null,
- "problemas": [],
+ "problemas": [
+  {
+   "tipo": "sem_conteudo",
+   "msg": "falta de conteúdo: 2026-12-04: faltam 2 imagem(ns) aprovados para a meta (4 Reel, 0 imagem)"
+  }
+ ],
  "avisos": [
-  "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01"
+  "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01",
+  "2026-12-04: faltam 2 imagem(ns) aprovados para a meta (4 Reel, 0 imagem)"
  ],
  "emails_nesta_execucao": []
 }

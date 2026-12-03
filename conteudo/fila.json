@@ -1470,6 +1470,37 @@
    "versao": 2
   },
   {
+   "id": "2026-12-06_reel3_r20_domingo_de_praia",
+   "tipo": "reel",
+   "tema": "r20_domingo_de_praia",
+   "data": "2026-12-06T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-06_reel3_r20_domingo_de_praia.mp4"
+   ],
+   "legenda": "Domingo de praia. 🏖️😅\n\nNo Standard, a CoinPilot faz o check-in e a coleta das moedas diárias todo dia às oito horas, com o computador ligado e o Chrome aberto. Você só aproveita o dia.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #domingo #praia",
+   "capa_s": 6.1,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo B",
+    "tema": "domingo de praia, susto das moedas e alívio: a rodada das 8h já rodou antes de sair de casa",
+    "objetivo": "humor de identificação + rotina automática do Standard (8h)",
+    "duracao": "41 s",
+    "ideia": "o Pilot chega feliz na praia e congela no meio da comemoração",
+    "estrutura": "curta de animação em 6 cenas com virada cômica e fecho de piada",
+    "roteiro": [
+     "Domingo de praia! Hoje ninguém me tira daqui!",
+     "Espera aí... e as minhas moedas de hoje?!",
+     "Ah, não... já foram! Às oito da manhã, antes de eu sair de casa!",
+     "No Standard, a CoinPilot faz o check-in e a coleta das moedas diárias todo dia às oito horas, com o computador ligado e o Chrome aberto.",
+     "Então... alguém aí viu meu protetor solar?",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V20"
+  },
+  {
    "id": "2026-12-06_reel1_tarefas_quiz",
    "tipo": "reel",
    "tema": "tarefas_quiz",

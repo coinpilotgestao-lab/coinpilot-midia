@@ -1162,6 +1162,37 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-05_img2_l5_standard_ou_premium",
+   "titulo": "Standard ou Premium?",
+   "tipo": "carrossel",
+   "tema": "l5_standard_ou_premium",
+   "data": "2026-12-05T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-05_img2_l5_standard_ou_premium_1.jpg",
+    "2026-12-05_img2_l5_standard_ou_premium_2.jpg",
+    "2026-12-05_img2_l5_standard_ou_premium_3.jpg",
+    "2026-12-05_img2_l5_standard_ou_premium_4.jpg"
+   ],
+   "legenda": "Standard ou Premium? 🤔 Arraste para o lado ➡️\n\nStandard: check-in e coleta das moedas diárias todo dia às 8h, 1 Moeda CoinPilot.\nPremium: tudo do Standard + moedas complementares, tarefas de visita, quiz, agenda no seu horário e 2 Moedas CoinPilot.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #PilotExplica #planos",
+   "alt": "diferença entre os planos em 4 telas",
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Carrossel (4 slides)",
+    "tema": "diferença entre os planos em 4 telas",
+    "objetivo": "ajudar a escolher o plano, com o que cada um faz de verdade",
+    "estrutura": "carrossel: capa, Standard, Premium, fecho",
+    "roteiro": [
+     "Arraste ➡️: Standard ou Premium?",
+     "Standard",
+     "Premium",
+     "Cada Moeda = 1 conta sua."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I13"
+  },
+  {
    "id": "2026-12-05_reel2_agenda_premium",
    "tipo": "reel",
    "tema": "agenda_premium",

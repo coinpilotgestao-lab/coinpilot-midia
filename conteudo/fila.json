@@ -748,9 +748,16 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V15"
+   "codigo": "V15",
+   "tentativas": 1,
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "tiktok": {
+    "estado": "pendente",
+    "tentativas": 1,
+    "erro": "Invalid post: Video could not be read from its URL."
+   }
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",

@@ -11,7 +11,7 @@
 // (it.legenda_tiktok, se houver; senão a do Instagram sem linhas que citem o Instagram e com no máx. 5 hashtags).
 // Estado separado em it.tiktok {estado, data, buffer_id, link}; nunca mexe no estado do Instagram.
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validarItem } from './validar.mjs';
@@ -35,6 +35,19 @@ const agora = Date.now();
 const alertas = [];
 const chave = (it) => createHash('sha256').update(`${it.id}|${it.data}|${it.legenda || ''}`).digest('hex').slice(0, 16);
 
+// 03/12/2026: o push de mídia nova dispara este agendador ANTES do GitHub Pages publicar o arquivo; o Buffer respondia
+// "Video could not be read from its URL" e virava erro técnico (e-mail). Agora: mídia ainda fora do ar = espera a próxima rodada.
+// Conteúdo refeito usa o mesmo nome de arquivo: o tamanho no ar tem de ser o do arquivo novo (senão o Buffer pega o velho).
+async function midiaNoAr(arquivos) {
+  for (const a of arquivos || []) {
+    try {
+      const r = await fetch(`${MIDIA}/${encodeURI(a)}`, { method: 'HEAD' }); if (!r.ok) return false;
+      const n = Number(r.headers.get('content-length')), local = resolve(MIDIA_DIR, a);
+      if (n && existsSync(local) && statSync(local).size !== n) return false;
+    } catch { return false; }
+  }
+  return true;
+}
 async function gql(query, variables = {}) {
   if (TESTE) return null;
   for (let t = 0; t < 3; t++) {
@@ -177,6 +190,7 @@ for (const it of fila.itens.sort((a, b) => Date.parse(a.data) - Date.parse(b.dat
   const idExistente = jaNoBuffer.get(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`);
   if (idExistente) { Object.assign(it, { estado: 'agendado', buffer_id: idExistente, chave: chave(it), agendado_em: new Date().toISOString() }); continue; }
   if (TESTE) { console.log(`[teste] agendaria ${it.id} (${it.tipo}) para ${inp.dueAt} com ${inp.assets.length} mídia(s)`); criados++; continue; }
+  if (!(await midiaNoAr(it.arquivos))) { avisos.push(`${it.id}: mídia ainda não publicada no GitHub Pages; agenda na próxima rodada`); continue; }
   try {
     const r = (await gql(M_CRIAR, { input: inp })).createPost;
     if (r.message) throw new Error(r.message);
@@ -249,6 +263,7 @@ if (CANAL_TT) {
     const idTT = jaTT.get(`${inp.dueAt}|${(inp.text || '').slice(0, 60)}`);
   if (idTT) { it.tiktok = { estado: 'agendado', data: inp.dueAt, buffer_id: idTT, agendado_em: new Date().toISOString() }; continue; }
     if (TESTE) { console.log(`[teste] TikTok: agendaria ${it.id} para ${inp.dueAt} (${brt(inp.dueAt)} Brasília) com ${inp.assets.length} vídeo(s); legenda: ${JSON.stringify(inp.text.slice(0, 90))}…`); criadosTT++; continue; }
+    if (!(await midiaNoAr(itT.arquivos))) { avisos.push(`${it.id}: TikTok espera a mídia sair no GitHub Pages`); continue; }
     try {
       const r = (await gql(M_CRIAR, { input: inp })).createPost;
       if (r.message) throw new Error(r.message);

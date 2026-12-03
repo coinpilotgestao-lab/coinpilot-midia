@@ -1,37 +1,19 @@
 [
  {
-  "codigo": "V22",
-  "id": "2026-12-04_reel4_r25_amigo_secreto",
-  "titulo": "amigo secreto da firma: o Pilot tira ele mesmo e se dá de presente uma rotina sem esquecer nada",
-  "formato": "Reel tipo A",
+  "codigo": "V24",
+  "id": "2026-12-05_reel1_r23_churrasco_de_sabado",
+  "titulo": "churrasco de sábado: carne mal passada como a paciência para fazer quiz de moedas todo dia",
+  "formato": "Reel tipo B",
   "serie": "As aventuras do Pilot",
-  "duracao_s": 35,
-  "publicacao": "04/12/2026 às 16h30",
+  "duracao_s": 40,
+  "publicacao": "05/12/2026 às 13h15",
   "estado": "aguardando_aprovacao",
   "nota_ajuste": null,
-  "legenda": "Amigo secreto da firma. 🎁😂\n\nPresente bom é tempo livre: no Standard, a CoinPilot faz o check-in e a coleta das moedas diárias às 8h; no Premium, a rotina completa no horário que você escolher.\n\nVocê já tirou você mesmo no amigo secreto? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #amigosecreto #fimdeano",
+  "legenda": "Churrasco de sábado. 🍖😎\n\nNo Premium, a CoinPilot faz a rotina completa no horário que você escolher: check-in, moedas complementares, tarefas de visita e quiz.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #churrasco #sabado",
   "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_reel4_r25_amigo_secreto.mp4"
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-05_reel1_r23_churrasco_de_sabado.mp4"
   ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-04_reel4_r25_amigo_secreto_capa.jpg",
-  "enviado_chat": null,
-  "grandes": []
- },
- {
-  "codigo": "V23",
-  "id": "2026-12-06_reel2_r27_tres_coisas_nunca",
-  "titulo": "segurança: as 3 coisas que a CoinPilot nunca faz",
-  "formato": "Reel tipo A",
-  "serie": "Pilot explica",
-  "duracao_s": 21,
-  "publicacao": "06/12/2026 às 21h00",
-  "estado": "aguardando_aprovacao",
-  "nota_ajuste": null,
-  "legenda": "3 coisas que a CoinPilot nunca faz. 🛡️\n\n1. Nunca finaliza pedido nem mexe em pagamento.\n2. Nunca troca nem gasta as suas moedas.\n3. Nunca clica em anúncios ou itens patrocinados.\n\nSalve para lembrar 📌\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #seguranca #automacao",
-  "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-06_reel2_r27_tres_coisas_nunca.mp4"
-  ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-06_reel2_r27_tres_coisas_nunca_capa.jpg",
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-05_reel1_r23_churrasco_de_sabado_capa.jpg",
   "enviado_chat": null,
   "grandes": []
  }

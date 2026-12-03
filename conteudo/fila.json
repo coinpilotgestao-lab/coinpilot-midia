@@ -1405,6 +1405,38 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-05_reel1_r23_churrasco_de_sabado",
+   "tipo": "reel",
+   "tema": "r23_churrasco_de_sabado",
+   "data": "2026-12-05T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-05_reel1_r23_churrasco_de_sabado.mp4"
+   ],
+   "legenda": "Churrasco de sábado. 🍖😎\n\nNo Premium, a CoinPilot faz a rotina completa no horário que você escolher: check-in, moedas complementares, tarefas de visita e quiz.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #churrasco #sabado",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo B",
+    "tema": "churrasco de sábado: carne mal passada como a paciência para fazer quiz de moedas todo dia",
+    "objetivo": "humor de identificação + rotina completa do Premium",
+    "duracao": "40 s",
+    "ideia": "o Pilot no quintal, dono da churrasqueira",
+    "estrutura": "curta de humor em 5 cenas com piada de comparação e fecho",
+    "roteiro": [
+     "Sábado, sol e churrasco. Hoje quem manda na churrasqueira sou eu!",
+     "Ponto da carne? Mal passada...",
+     "igual a minha paciência pra fazer quiz de moedas todo dia!",
+     "Ainda bem que no Premium isso já tá resolvido.",
+     "No Premium, a CoinPilot faz a rotina completa no horário que você escolher: check-in, moedas complementares, tarefas de visita e quiz.",
+     "Agora sim... quem trouxe o pão de alho?!",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V24"
+  },
+  {
    "id": "2026-12-05_img2_agenda_seu_jeito",
    "tipo": "post",
    "tema": "agenda_seu_jeito",

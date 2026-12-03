@@ -595,13 +595,15 @@
    "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I07",
-   "buffer_id": "ja-agendado",
+   "buffer_id": "6b1102ee29c7a3183cd36a6f",
    "tiktok": {
     "estado": "agendado",
     "data": "2026-12-03T12:45:00.000Z",
     "buffer_id": "6b11046c29c7a3183cd3f245",
     "agendado_em": "2026-12-03T05:55:56.516Z"
-   }
+   },
+   "chave": "e88d2379caad60fc",
+   "agendado_em": "2026-12-03T05:59:07.357Z"
   },
   {
    "id": "2026-12-03_reel3_r09_janela_so_minha",
@@ -785,13 +787,15 @@
    "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I08",
-   "buffer_id": "ja-agendado",
+   "buffer_id": "6b1102ee6393f7b525e3f19c",
    "tiktok": {
     "estado": "agendado",
     "data": "2026-12-03T22:15:00.000Z",
     "buffer_id": "6b11046c5b599d9ceab161e8",
     "agendado_em": "2026-12-03T05:55:56.882Z"
-   }
+   },
+   "chave": "88f20303ef1259fc",
+   "agendado_em": "2026-12-03T05:59:07.357Z"
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",
@@ -869,13 +873,15 @@
    "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V14",
-   "buffer_id": "ja-agendado",
+   "buffer_id": "6b11038d29c7a3183cd3a890",
    "tiktok": {
     "estado": "agendado",
     "data": "2026-12-04T00:45:00.000Z",
     "buffer_id": "6b11046dd3dcc50e951c42d2",
     "agendado_em": "2026-12-03T05:55:57.585Z"
-   }
+   },
+   "chave": "21d3c3db063048f2",
+   "agendado_em": "2026-12-03T05:59:07.357Z"
   },
   {
    "id": "2026-12-04_img1_protecoes_essenciais",
@@ -915,13 +921,15 @@
    "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I09",
-   "buffer_id": "ja-agendado",
+   "buffer_id": "6b1102ef29c7a3183cd36aa4",
    "tiktok": {
     "estado": "agendado",
     "data": "2026-12-04T12:45:00.000Z",
     "buffer_id": "6b11046df2ff418fa8b39278",
     "agendado_em": "2026-12-03T05:55:57.976Z"
-   }
+   },
+   "chave": "be5bbcf92aa9c062",
+   "agendado_em": "2026-12-03T05:59:07.357Z"
   },
   {
    "id": "2026-12-04_reel3_r13_trinta_horas",
@@ -1075,13 +1083,15 @@
    "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I10",
-   "buffer_id": "ja-agendado",
+   "buffer_id": "6b1102eff0f85dd52c5c8064",
    "tiktok": {
     "estado": "agendado",
     "data": "2026-12-04T22:15:00.000Z",
     "buffer_id": "6b11046ef2ff418fa8b392f2",
     "agendado_em": "2026-12-03T05:55:58.411Z"
-   }
+   },
+   "chave": "790ecdfa2a6306dc",
+   "agendado_em": "2026-12-03T05:59:07.358Z"
   },
   {
    "id": "2026-12-04_reel2_um_dia",
@@ -1167,13 +1177,15 @@
    "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I11",
-   "buffer_id": "ja-agendado",
+   "buffer_id": "6b1102efd3dcc50e951bc0d5",
    "tiktok": {
     "estado": "agendado",
     "data": "2026-12-05T12:45:00.000Z",
     "buffer_id": "6b11046e29c7a3183cd3f388",
     "agendado_em": "2026-12-03T05:55:58.768Z"
-   }
+   },
+   "chave": "04676bb631157184",
+   "agendado_em": "2026-12-03T05:59:07.358Z"
   },
   {
    "id": "2026-12-05_reel1_rodar_agora",

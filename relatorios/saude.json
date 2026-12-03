@@ -1,20 +1,9 @@
 {
- "quando": "2026-12-03T05:55:54.871Z",
+ "quando": "2026-12-03T05:59:06.901Z",
  "status": "aviso",
  "erro_execucao": null,
- "problemas": [
-  {
-   "tipo": "sem_conteudo",
-   "msg": "falta de conteúdo: 2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
-  }
- ],
+ "problemas": [],
  "avisos": [
-  "post 6b11038d29c7a3183cd3a890 (2026-12-04T00:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
-  "post 6b1102eff0f85dd52c5c8064 (2026-12-04T21:30:00.000Z) está no Buffer fora da fila (agendado à mão?)",
-  "post 6b1102efd3dcc50e951bc0d5 (2026-12-05T12:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
-  "post 6b1102ef29c7a3183cd36aa4 (2026-12-04T12:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
-  "post 6b1102ee6393f7b525e3f19c (2026-12-03T21:30:00.000Z) está no Buffer fora da fila (agendado à mão?)",
-  "post 6b1102ee29c7a3183cd36a6f (2026-12-03T12:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
   "2026-12-03: faltam 2 Reel(s) aprovados para a meta (1 Reel, 2 imagem)",
   "2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
  ],

@@ -564,11 +564,12 @@
      "Bom dia. O check-in já foi."
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
    "codigo": "I05",
    "tentativas": 1,
-   "erro": "Invalid post: Image could not be read from its URL."
+   "erro": "Invalid post: Image could not be read from its URL.",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-03_reel3_r09_janela_so_minha",
@@ -597,11 +598,12 @@
      "CoinPilot: eu na minha janela, você na sua. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
    "codigo": "V07",
    "tentativas": 1,
-   "erro": "Invalid post: Video could not be read from its URL."
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-03_reel1_duas_contas",
@@ -644,11 +646,12 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
    "codigo": "V06",
    "tentativas": 1,
-   "erro": "Invalid post: Video could not be read from its URL."
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",
@@ -677,9 +680,10 @@
      "Agenda do seu jeito, no Premium da CoinPilot. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
-   "codigo": "V08"
+   "codigo": "V08",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",
@@ -718,11 +722,12 @@
      "Tarefas extras: o combinado."
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
    "codigo": "I06",
    "tentativas": 1,
-   "erro": "Invalid post: Image could not be read from its URL."
+   "erro": "Invalid post: Image could not be read from its URL.",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",
@@ -765,9 +770,10 @@
      "CoinPilot: você no controle. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
-   "codigo": "V13"
+   "codigo": "V13",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-04_img1_protecoes_essenciais",
@@ -810,9 +816,10 @@
      "CoinPilot: sua rotina de moedas no automático. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
-   "codigo": "V09"
+   "codigo": "V09",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-04_reel1_protecoes",
@@ -857,9 +864,10 @@
      "Podcast do Pilot. Manda a sua pergunta nos comentários! coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
-   "codigo": "V11"
+   "codigo": "V11",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-04_reel4_r14_cardapio_moedas",
@@ -888,9 +896,10 @@
      "Monte o seu cardápio de moedas na CoinPilot. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
-   "codigo": "V12"
+   "codigo": "V12",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-04_img2_premium_completo",
@@ -949,9 +958,10 @@
      "Ninguém cresce sozinho. Conta comigo: coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "substituido",
    "linha": "direcao_criativa_v2",
-   "codigo": "V10"
+   "codigo": "V10",
+   "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
    "id": "2026-12-05_img1_dica_rodar_agora",

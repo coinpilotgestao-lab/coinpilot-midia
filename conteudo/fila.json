@@ -1143,6 +1143,37 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-04_reel4_r25_amigo_secreto",
+   "tipo": "reel",
+   "tema": "r25_amigo_secreto",
+   "data": "2026-12-04T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-04_reel4_r25_amigo_secreto.mp4"
+   ],
+   "legenda": "Amigo secreto da firma. 🎁😂\n\nPresente bom é tempo livre: no Standard, a CoinPilot faz o check-in e a coleta das moedas diárias às 8h; no Premium, a rotina completa no horário que você escolher.\n\nVocê já tirou você mesmo no amigo secreto? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #amigosecreto #fimdeano",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "amigo secreto da firma: o Pilot tira ele mesmo e se dá de presente uma rotina sem esquecer nada",
+    "objetivo": "humor sazonal de dezembro + Standard (8h) e Premium (rotina completa no horário escolhido)",
+    "duracao": "35 s",
+    "ideia": "o Pilot abre o papel do amigo secreto e leva um susto",
+    "estrutura": "curta de humor em 5 cenas com reviravolta e fecho",
+    "roteiro": [
+     "Amigo secreto da firma! Vamos ver quem eu tirei...",
+     "Eu mesmo?!",
+     "Bom... então eu vou me dar um presente: uma rotina sem esquecer nada.",
+     "Presente bom é tempo livre. No Standard, a CoinPilot faz o check-in e a coleta das moedas diárias às oito horas. No Premium, a rotina completa no horário que você escolher.",
+     "Melhor amigo secreto do mundo!",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V22"
+  },
+  {
    "id": "2026-12-04_img2_premium_completo",
    "tipo": "carrossel",
    "tema": "premium_completo",

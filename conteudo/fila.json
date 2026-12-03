@@ -572,6 +572,31 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-03_img1_l4_cafe_cozinha",
+   "titulo": "Café pronto. Rotina no automático.",
+   "tipo": "post",
+   "tema": "l4_cafe_cozinha",
+   "data": "2026-12-03T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-03_img1_l4_cafe_cozinha.jpg"
+   ],
+   "legenda": "Café pronto. ☕\nRotina no automático.\n\nStandard: rodada todo dia às 8h. Premium: rotina completa no horário que você escolher.\n\nQual é o seu café da manhã preferido? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #bomdia #cafe",
+   "alt": "manhã na cozinha com a rotina no automático",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "manhã na cozinha com a rotina no automático",
+    "objetivo": "humor leve de manhã + condições reais",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Café pronto. Rotina no automático."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I07"
+  },
+  {
    "id": "2026-12-03_reel3_r09_janela_so_minha",
    "titulo": "Uma janela só minha",
    "tipo": "reel",
@@ -730,6 +755,31 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-03_img2_l4_planos_moedas",
+   "titulo": "Quantas contas você usa?",
+   "tipo": "post",
+   "tema": "l4_planos_moedas",
+   "data": "2026-12-03T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-03_img2_l4_planos_moedas.jpg"
+   ],
+   "legenda": "Quantas contas você usa? 🪙\n\nCada Moeda CoinPilot é uma vaga para vincular uma conta sua.\nStandard: 1 Moeda CoinPilot.\nPremium: 2 Moedas CoinPilot.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #PilotExplica",
+   "alt": "Moedas CoinPilot: Standard 1, Premium 2",
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Imagem",
+    "tema": "Moedas CoinPilot: Standard 1, Premium 2",
+    "objetivo": "explicar de forma simples o que é a Moeda CoinPilot",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Quantas contas você usa?"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I08"
+  },
+  {
    "id": "2026-12-03_reel2_comprar_moedas",
    "tipo": "reel",
    "tema": "comprar_moedas",
@@ -788,6 +838,31 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-04_img1_l4_dormiu_demais",
+   "titulo": "Dormiu demais? O check-in não.",
+   "tipo": "post",
+   "tema": "l4_dormiu_demais",
+   "data": "2026-12-04T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-04_img1_l4_dormiu_demais.jpg"
+   ],
+   "legenda": "Dormiu demais? 😴\nO check-in não.\n\nNo Standard, a rodada é todo dia às 8h, com o computador ligado e o Chrome aberto.\n\nMarca aqui quem sempre perde a hora 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #sono #rotina",
+   "alt": "acordar tarde com a rodada das 8h feita",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "acordar tarde com a rodada das 8h feita",
+    "objetivo": "humor de identificação + Standard às 8h",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Dormiu demais? O check-in não."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I09"
   },
   {
    "id": "2026-12-04_reel3_r13_trinta_horas",
@@ -918,6 +993,31 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-04_img2_l4_dia_de_perna",
+   "titulo": "Dia de perna. De clicar, não.",
+   "tipo": "post",
+   "tema": "l4_dia_de_perna",
+   "data": "2026-12-04T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-04_img2_l4_dia_de_perna.jpg"
+   ],
+   "legenda": "Hoje é dia de perna. 🏋️\nDe clicar, não.\n\nA coleta das moedas diárias roda sozinha, e a CoinPilot nunca compra nada nem gasta as suas moedas.\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #academia #diadeperna",
+   "alt": "academia: esforço só no treino",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "academia: esforço só no treino",
+    "objetivo": "humor + automação sem clique + segurança",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Dia de perna. De clicar, não."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I10"
+  },
+  {
    "id": "2026-12-04_reel2_um_dia",
    "tipo": "reel",
    "tema": "um_dia",
@@ -978,6 +1078,31 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-05_img1_l4_churrasco_premium",
+   "titulo": "Sábado é de churrasco",
+   "tipo": "post",
+   "tema": "l4_churrasco_premium",
+   "data": "2026-12-05T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-05_img1_l4_churrasco_premium.jpg"
+   ],
+   "legenda": "Sábado é de churrasco. 🍖\n\nNo Premium, a CoinPilot faz a rotina completa no horário que você escolher: check-in, moedas complementares, tarefas de visita e quiz.\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #churrasco #sabado",
+   "alt": "churrasco + rotina completa do Premium",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "churrasco + rotina completa do Premium",
+    "objetivo": "mostrar o que a rotina completa do Premium faz",
+    "estrutura": "pôster com 4 ícones",
+    "roteiro": [
+     "Sábado é de churrasco."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I11"
+  },
+  {
    "id": "2026-12-05_reel1_rodar_agora",
    "tipo": "reel",
    "tema": "rodar_agora",
@@ -1034,6 +1159,31 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-06_img1_l4_domingo_praia",
+   "titulo": "Domingo é pra praia",
+   "tipo": "post",
+   "tema": "l4_domingo_praia",
+   "data": "2026-12-06T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-06_img1_l4_domingo_praia.jpg"
+   ],
+   "legenda": "Domingo é pra praia. 🏖️\n\nNo Standard, a CoinPilot faz o check-in e a coleta das moedas diárias às 8h (computador ligado e Chrome aberto). O resto do dia é seu.\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #domingo #praia",
+   "alt": "domingo livre: a rodada das 8h já foi",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "domingo livre: a rodada das 8h já foi",
+    "objetivo": "humor leve de fim de semana + Standard às 8h",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Domingo é pra praia."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I12"
   },
   {
    "id": "2026-12-06_reel1_tarefas_quiz",

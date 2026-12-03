@@ -1,19 +1,109 @@
 [
  {
-  "codigo": "V13",
-  "id": "2026-12-03_reel2_r12_estatua",
-  "titulo": "Estátua!",
-  "formato": "Reel tipo A",
-  "serie": "Pilot explica",
-  "duracao_s": 28,
-  "publicacao": "03/12/2026 às 21h00",
+  "codigo": "I07",
+  "id": "2026-12-03_img1_l4_cafe_cozinha",
+  "titulo": "Café pronto. Rotina no automático.",
+  "formato": "Imagem",
+  "serie": "Rotina do Pilot",
+  "duracao_s": null,
+  "publicacao": "03/12/2026 às 09h00",
   "estado": "aguardando_aprovacao",
   "nota_ajuste": null,
-  "legenda": "Apertou Parar? Estátua! 🗿\n\nNa CoinPilot quem manda é você: Parar quando quiser e Rodar agora quando quiser de novo (em todos os planos, sem limite por dia).\n\ncoinpilot.com.br\n\n#CoinPilot #humor #automacao #produtividade #rotina",
+  "legenda": "Café pronto. ☕\nRotina no automático.\n\nStandard: rodada todo dia às 8h. Premium: rotina completa no horário que você escolher.\n\nQual é o seu café da manhã preferido? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #bomdia #cafe",
   "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-03_reel2_r12_estatua.mp4"
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-03_img1_l4_cafe_cozinha.jpg"
   ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-03_reel2_r12_estatua_capa.jpg",
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I08",
+  "id": "2026-12-03_img2_l4_planos_moedas",
+  "titulo": "Quantas contas você usa?",
+  "formato": "Imagem",
+  "serie": "Pilot explica",
+  "duracao_s": null,
+  "publicacao": "03/12/2026 às 18h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Quantas contas você usa? 🪙\n\nCada Moeda CoinPilot é uma vaga para vincular uma conta sua.\nStandard: 1 Moeda CoinPilot.\nPremium: 2 Moedas CoinPilot.\n\nCompare os planos em coinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #PilotExplica",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-03_img2_l4_planos_moedas.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I09",
+  "id": "2026-12-04_img1_l4_dormiu_demais",
+  "titulo": "Dormiu demais? O check-in não.",
+  "formato": "Imagem",
+  "serie": "Rotina do Pilot",
+  "duracao_s": null,
+  "publicacao": "04/12/2026 às 09h00",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Dormiu demais? 😴\nO check-in não.\n\nNo Standard, a rodada é todo dia às 8h, com o computador ligado e o Chrome aberto.\n\nMarca aqui quem sempre perde a hora 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #sono #rotina",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_img1_l4_dormiu_demais.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I10",
+  "id": "2026-12-04_img2_l4_dia_de_perna",
+  "titulo": "Dia de perna. De clicar, não.",
+  "formato": "Imagem",
+  "serie": "Rotina do Pilot",
+  "duracao_s": null,
+  "publicacao": "04/12/2026 às 18h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Hoje é dia de perna. 🏋️\nDe clicar, não.\n\nA coleta das moedas diárias roda sozinha, e a CoinPilot nunca compra nada nem gasta as suas moedas.\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #academia #diadeperna",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_img2_l4_dia_de_perna.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I11",
+  "id": "2026-12-05_img1_l4_churrasco_premium",
+  "titulo": "Sábado é de churrasco",
+  "formato": "Imagem",
+  "serie": "Rotina do Pilot",
+  "duracao_s": null,
+  "publicacao": "05/12/2026 às 09h00",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Sábado é de churrasco. 🍖\n\nNo Premium, a CoinPilot faz a rotina completa no horário que você escolher: check-in, moedas complementares, tarefas de visita e quiz.\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #churrasco #sabado",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-05_img1_l4_churrasco_premium.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I12",
+  "id": "2026-12-06_img1_l4_domingo_praia",
+  "titulo": "Domingo é pra praia",
+  "formato": "Imagem",
+  "serie": "Rotina do Pilot",
+  "duracao_s": null,
+  "publicacao": "06/12/2026 às 09h00",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Domingo é pra praia. 🏖️\n\nNo Standard, a CoinPilot faz o check-in e a coleta das moedas diárias às 8h (computador ligado e Chrome aberto). O resto do dia é seu.\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #domingo #praia",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-06_img1_l4_domingo_praia.jpg"
+  ],
+  "capa": null,
   "enviado_chat": null,
   "grandes": []
  }

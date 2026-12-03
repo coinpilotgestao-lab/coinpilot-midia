@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-03T05:47:31.301Z",
+ "quando": "2026-12-03T05:55:59.338Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
-   "reel": 0,
-   "imagem": 0,
+   "reel": 1,
+   "imagem": 2,
    "meta": {
     "reel": 3,
     "imagem": 2
@@ -12,7 +12,7 @@
   },
   "2026-12-04": {
    "reel": 0,
-   "imagem": 0,
+   "imagem": 2,
    "meta": {
     "reel": 3,
     "imagem": 2
@@ -20,27 +20,20 @@
   },
   "2026-12-05": {
    "reel": 0,
-   "imagem": 0,
+   "imagem": 2,
    "meta": {
     "reel": 3,
     "imagem": 2
    }
   }
  },
- "aguardando_aprovacao": [
-  "2026-12-03_img1_l4_cafe_cozinha",
-  "2026-12-03_img2_l4_planos_moedas",
-  "2026-12-04_img1_l4_dormiu_demais",
-  "2026-12-04_img2_l4_dia_de_perna",
-  "2026-12-05_img1_l4_churrasco_premium",
-  "2026-12-06_img1_l4_domingo_praia"
- ],
+ "aguardando_aprovacao": [],
  "slots": [
   {
    "horario": "2026-12-03 09:00",
    "tipo": "imagem",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-03_img1_l4_cafe_cozinha",
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-03 11:00",
@@ -63,20 +56,20 @@
   {
    "horario": "2026-12-03 18:30",
    "tipo": "imagem",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-03_img2_l4_planos_moedas",
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-03 21:00",
    "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-03_reel2_r22_primeiro_dia_academia",
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-04 09:00",
    "tipo": "imagem",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-04_img1_l4_dormiu_demais",
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-04 11:00",
@@ -99,8 +92,8 @@
   {
    "horario": "2026-12-04 18:30",
    "tipo": "imagem",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-04_img2_l4_dia_de_perna",
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-04 21:00",

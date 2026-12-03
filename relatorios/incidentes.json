@@ -1,12 +1,12 @@
 {
  "ativos": {
-  "tecnica|TT_DESDE is not defined": {
-   "tipo": "tecnica",
-   "msg": "TT_DESDE is not defined",
-   "primeira": "2026-12-03T05:49:33.941Z",
-   "ultima": "2026-12-03T05:52:50.130Z",
-   "seguidas": 3,
-   "avisado_em": "2026-12-03T05:52:12.672Z"
+  "sem_conteudo|falta de conteúdo: 2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)": {
+   "tipo": "sem_conteudo",
+   "msg": "falta de conteúdo: 2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)",
+   "primeira": "2026-12-03T05:55:54.871Z",
+   "ultima": "2026-12-03T05:55:54.871Z",
+   "seguidas": 1,
+   "avisado_em": null
   }
  },
  "historico": [
@@ -36,6 +36,15 @@
    "seguidas": 1,
    "avisado_em": null,
    "resolvido_em": "2026-12-03T05:35:16.797Z"
+  },
+  {
+   "tipo": "tecnica",
+   "msg": "TT_DESDE is not defined",
+   "primeira": "2026-12-03T05:49:33.941Z",
+   "ultima": "2026-12-03T05:52:50.130Z",
+   "seguidas": 3,
+   "avisado_em": "2026-12-03T05:52:12.672Z",
+   "resolvido_em": "2026-12-03T05:55:54.871Z"
   }
  ]
 }

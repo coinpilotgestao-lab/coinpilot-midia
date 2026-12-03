@@ -1,20 +1,27 @@
 {
- "quando": "2026-12-03T05:47:31.302Z",
+ "quando": "2026-12-03T05:55:59.339Z",
  "teste": false,
- "modo": "pausado",
- "auto_aprovados": 0,
- "criados": 0,
+ "modo": "automatica",
+ "auto_aprovados": 9,
+ "criados": 1,
  "removidos_sem_aprovacao": 0,
- "naFila": 0,
+ "naFila": 7,
  "tiktok": {
-  "criados": 0,
-  "na_fila": 0,
+  "criados": 7,
+  "na_fila": 7,
   "atraso_min": 45
  },
- "alertas": [],
+ "alertas": [
+  "falta de conteúdo: 2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
+ ],
  "avisos": [
-  "PUBLICAÇÕES PAUSADAS: 02/12 Donelli: reformulacao completa dos conteudos; fila antiga suspensa ate refazer no padrao R01",
-  "2026-12-03: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
-  "2026-12-04: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+  "post 6b11038d29c7a3183cd3a890 (2026-12-04T00:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
+  "post 6b1102eff0f85dd52c5c8064 (2026-12-04T21:30:00.000Z) está no Buffer fora da fila (agendado à mão?)",
+  "post 6b1102efd3dcc50e951bc0d5 (2026-12-05T12:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
+  "post 6b1102ef29c7a3183cd36aa4 (2026-12-04T12:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
+  "post 6b1102ee6393f7b525e3f19c (2026-12-03T21:30:00.000Z) está no Buffer fora da fila (agendado à mão?)",
+  "post 6b1102ee29c7a3183cd36a6f (2026-12-03T12:00:00.000Z) está no Buffer fora da fila (agendado à mão?)",
+  "2026-12-03: faltam 2 Reel(s) aprovados para a meta (1 Reel, 2 imagem)",
+  "2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
  ]
 }

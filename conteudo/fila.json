@@ -1032,6 +1032,37 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-04_reel3_r24_grupo_da_familia",
+   "tipo": "reel",
+   "tema": "r24_grupo_da_familia",
+   "data": "2026-12-04T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-04_reel3_r24_grupo_da_familia.mp4"
+   ],
+   "legenda": "O grupo da família às 6h da manhã. 📱😂\n\nEnquanto isso, a CoinPilot cuida da rotina de moedas: no Standard, todo dia às 8h, com o computador ligado e o Chrome aberto.\n\nMarca alguém do seu grupo da família 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #grupodafamilia #bomdia",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo B",
+    "tema": "o grupo da família de manhã cedo: flor brilhante, corrente do tio, áudio da tia; a rotina de moedas no automático",
+    "objetivo": "humor de identificação brasileiro + Standard às 8h",
+    "duracao": "41 s",
+    "ideia": "o Pilot no café da manhã, já cansado do grupo da família",
+    "estrutura": "curta de humor em 5 cenas com lista cômica e fecho",
+    "roteiro": [
+     "Seis da manhã e o grupo da família já tá a mil.",
+     "Bom dia com flor brilhante... corrente do tio... áudio de quatro minutos da tia...",
+     "E eu? Eu só respondo depois do café.",
+     "Enquanto isso, a CoinPilot cuida da rotina de moedas: no Standard, todo dia às oito horas, com o computador ligado e o Chrome aberto.",
+     "Bom dia, família! Figurinha de bom dia enviada com sucesso.",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V18"
+  },
+  {
    "id": "2026-12-04_reel1_protecoes",
    "tipo": "reel",
    "tema": "protecoes",

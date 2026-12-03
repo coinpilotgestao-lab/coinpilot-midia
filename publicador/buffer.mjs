@@ -121,11 +121,16 @@ let removidos = 0;
 const idsNoBuffer = new Set(agendados.map((p) => p.id));
 // 1a) VERSÃO ANTIGA (03/12/2026): conteúdo refeito (enviar_revisao) traz os ids da versão anterior no Buffer, no Instagram
 // e no TikTok. Apaga antes de tudo, para a versão velha nunca sair e o post novo não ser confundido com o antigo.
+let vivosTT = null;
 for (const it of fila.itens) {
   if (!it.buffer_antigos?.length) continue;
   if (TESTE) { console.log('[teste] apagaria a versão antiga de', it.id, it.buffer_antigos.join(',')); continue; }
   const resta = [];
+  // Só apaga o que ainda está agendado (Instagram ou TikTok). Id que já saiu da fila (apagado, enviado) dá
+  // VoidMutationError no deletePost: conta como resolvido (alarme falso de 03/12/2026).
+  vivosTT ??= CANAL_TT ? new Set((await gql(Q_AGENDADOS, { org: BUFFER_ORG, canal: CANAL_TT })).posts.edges.map((e) => e.node.id)) : new Set();
   for (const id of it.buffer_antigos) {
+    if (!idsNoBuffer.has(id) && !vivosTT.has(id)) { for (const [k, v] of jaNoBuffer) if (v === id) jaNoBuffer.delete(k); continue; }
     try {
       const r = (await gql(M_APAGAR, { input: { id } })).deletePost;
       if (!r || (/Failure|Error/.test(r.__typename) && !/NotFound/i.test(r.__typename))) throw new Error(r?.__typename || 'sem resposta');

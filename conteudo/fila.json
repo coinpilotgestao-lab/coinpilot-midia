@@ -780,7 +780,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V15",
    "versao": 2,
@@ -941,7 +941,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V14",
    "versao": 2,
@@ -1058,7 +1058,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V18"
   },
@@ -1265,7 +1265,7 @@
      "Devagar e sempre. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V19"
   },
@@ -1408,10 +1408,19 @@
      "Cada Moeda = 1 conta sua."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I13",
-   "versao": 2
+   "versao": 2,
+   "buffer_id": "6b110e29f0f85dd52c61d6ad",
+   "chave": "e8d10616dd9fa95f",
+   "agendado_em": "2026-12-03T06:38:06.738Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-05T22:15:00.000Z",
+    "buffer_id": "6b110e2bd3dcc50e9520db91",
+    "agendado_em": "2026-12-03T06:38:07.192Z"
+   }
   },
   {
    "id": "2026-12-05_reel2_agenda_premium",

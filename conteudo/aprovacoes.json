@@ -194,9 +194,9 @@
    "automatica": true
   },
   "2026-12-03_reel2_r22_primeiro_dia_academia": {
-   "hash": "ac2a9017861857a5201eea1e7e845a5a9fedcc41fa12328fe85a9f0d533ecc02",
+   "hash": "d347702e34764561457d90e67abda6ae72f240b6a99d2ce47a73e26d6da17e88",
    "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
-   "aprovado_em": "2026-12-03T05:55:55.314Z",
+   "aprovado_em": "2026-12-03T06:38:06.064Z",
    "automatica": true
   },
   "2026-12-04_img1_l4_dormiu_demais": {
@@ -236,9 +236,9 @@
    "automatica": true
   },
   "2026-12-03_reel4_r21_receita_manha_tranquila": {
-   "hash": "db697d14cb798c77efdf51aacb10e2f979c0a605f8a406216453bed26c8ad1bb",
+   "hash": "572cbceffc87aebc8c9f82454beec3b9f315f1dcbc30bdd18ecd505c4581d5ae",
    "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
-   "aprovado_em": "2026-12-03T06:06:26.163Z",
+   "aprovado_em": "2026-12-03T06:38:06.049Z",
    "automatica": true
   },
   "2026-12-03_reel1_r29_home_office": {
@@ -251,6 +251,18 @@
    "hash": "0aa0ed23b0b1727817c150f95cbd97508b13905fe4e764c49d21aaad27fbec43",
    "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
    "aprovado_em": "2026-12-03T06:13:45.344Z",
+   "automatica": true
+  },
+  "2026-12-04_reel3_r24_grupo_da_familia": {
+   "hash": "45d43d44cf5c5a4521a083b07a6d1ad036d0ae86dfda5a232de1705ccd7ecffc",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-03T06:38:06.083Z",
+   "automatica": true
+  },
+  "2026-12-04_reel2_r31_devagar_e_sempre": {
+   "hash": "943d811ac1c36ae498b760b2ec992419b716e776cd0d1fe8bd2d6e414fbaa261",
+   "por": "aprovação interna automática (QC + revisão do diretor); Donelli, chat 01/12/2026: autorização permanente de publicação autônoma (vídeos, imagens e carrosséis), até ele pedir mudança",
+   "aprovado_em": "2026-12-03T06:38:06.094Z",
    "automatica": true
   }
  }

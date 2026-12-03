@@ -688,6 +688,36 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-03_reel1_r29_home_office",
+   "tipo": "reel",
+   "tema": "r29_home_office",
+   "data": "2026-12-03T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-03_reel1_r29_home_office.mp4"
+   ],
+   "legenda": "Home office com a rotina no automático. 💻☕\n\nEnquanto você trabalha, a CoinPilot faz a rotina das moedas no Chrome do seu computador: ritmo calmo, uma conta por vez, e tudo fica no histórico.\n\nQual é a sua bebida oficial do home office? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #homeoffice #automacao",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "home office: o Pilot trabalha e a rotina das moedas roda no Chrome, com calma e tudo no histórico",
+    "objetivo": "identificação (trabalho remoto) + como a automação se comporta de verdade",
+    "duracao": "24 s",
+    "ideia": "o Pilot digitando sem parar: \"reunião às duas, relatório às três...\"",
+    "estrutura": "rotina corrida com virada e fecho",
+    "roteiro": [
+     "Reunião às duas, relatório às três, e-mail pra responder...",
+     "E as moedas de hoje? Opa, nem precisei lembrar.",
+     "A CoinPilot faz a rotina no Chrome do computador, com calma, uma conta por vez.",
+     "E tudo fica no histórico, pra você conferir quando quiser.",
+     "Você trabalha. A rotina das moedas, deixa comigo. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V16"
+  },
+  {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",
    "titulo": "Nem robô gosta de rotina engessada",
    "tipo": "reel",

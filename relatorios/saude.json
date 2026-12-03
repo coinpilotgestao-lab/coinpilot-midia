@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-03T05:49:33.941Z",
- "status": "instavel",
+ "quando": "2026-12-03T05:52:12.672Z",
+ "status": "falha",
  "erro_execucao": "TT_DESDE is not defined",
  "problemas": [
   {
@@ -9,5 +9,7 @@
   }
  ],
  "avisos": [],
- "emails_nesta_execucao": []
+ "emails_nesta_execucao": [
+  "tecnica: TT_DESDE is not defined"
+ ]
 }

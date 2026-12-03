@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T17:22:24.738Z",
+ "quando": "2026-12-03T20:17:24.320Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -72,6 +72,12 @@
    "tipo": "reel",
    "horario": "2026-12-03 13:15",
    "link": "https://www.instagram.com/reel/DgfiTZZOSmS/"
+  },
+  {
+   "id": "2026-12-03_reel4_r21_receita_manha_tranquila",
+   "tipo": "reel",
+   "horario": "2026-12-03 16:30",
+   "link": "https://www.instagram.com/reel/Dgf4qXJJqfy/"
   }
  ],
  "perdidos": [],

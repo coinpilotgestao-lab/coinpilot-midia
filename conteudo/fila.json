@@ -797,7 +797,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V15",
    "versao": 2,
@@ -805,11 +805,15 @@
    "chave": "4071125f7719484e",
    "agendado_em": "2026-12-03T06:41:33.823Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-03T20:15:00.000Z",
     "buffer_id": "6b110f1ef2ff418fa8b8d3c9",
-    "agendado_em": "2026-12-03T06:41:34.870Z"
-   }
+    "agendado_em": "2026-12-03T06:41:34.870Z",
+    "publicado_em": "2026-12-03T20:17:24.307Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715174013928033588"
+   },
+   "publicado_em": "2026-12-03T20:17:23.633Z",
+   "link": "https://www.instagram.com/reel/Dgf4qXJJqfy/"
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",
@@ -1205,9 +1209,18 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V22"
+   "codigo": "V22",
+   "buffer_id": "6b11ce53ee1c4715d3f5d24d",
+   "chave": "940bc462ccd4a3fa",
+   "agendado_em": "2026-12-03T20:17:23.526Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-04T20:15:00.000Z",
+    "buffer_id": "6b11ce54ec832d74e3108ab7",
+    "agendado_em": "2026-12-03T20:17:24.221Z"
+   }
   },
   {
    "id": "2026-12-04_img2_premium_completo",

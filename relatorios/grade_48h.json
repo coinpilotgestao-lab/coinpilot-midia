@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-02T22:54:47.341Z",
+ "quando": "2026-12-03T00:16:41.566Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-02": {
@@ -100,6 +100,12 @@
    "tipo": "imagem",
    "item": null,
    "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-04 21:00",
+   "tipo": "reel",
+   "item": "2026-12-04_reel2_r05_ninguem_cresce_sozinho",
+   "estado": "aprovado"
   }
  ]
 }

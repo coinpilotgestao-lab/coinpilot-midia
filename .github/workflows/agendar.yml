@@ -18,7 +18,7 @@ jobs:
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
           BUFFER_ORG: ${{ vars.BUFFER_ORG }}
           BUFFER_CANAL: ${{ vars.BUFFER_CANAL }}
-          BUFFER_CANAL_TIKTOK: ${{ vars.BUFFER_CANAL_TIKTOK }}   # vazio = TikTok desligado (padrão)
+          BUFFER_CANAL_TIKTOK: ${{ vars.BUFFER_CANAL_TIKTOK || '6b10ead68541f09ecb293f39' }}   # canal TikTok coinpilotbr no Buffer (ligado 03/12/2026; id público, não é segredo)
           MIDIA_BASE: https://coinpilotgestao-lab.github.io/coinpilot-midia/midia
         run: node publicador/rodar.mjs   # 02/12/2026: classifica os problemas; só falha (e-mail) em erro técnico real, 1 vez por dia por problema
       - name: Registrar estado da fila

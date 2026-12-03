@@ -25,6 +25,9 @@ const { BUFFER_TOKEN, BUFFER_ORG, BUFFER_CANAL } = process.env;
 const TESTE = !BUFFER_TOKEN || process.argv.includes('--teste');
 const CANAL_TT = process.env.BUFFER_CANAL_TIKTOK || '';           // vazio = TikTok desligado (padrão)
 const ATRASO_TT = Number(process.env.TIKTOK_ATRASO_MIN ?? 45) * 60000;
+// 03/12/2026 (Donelli): no TikTok só conteúdo NOVO. Nada que já saiu no Instagram antes da ligação vai para lá:
+// o item precisa ter aprovação registrada a partir de TIKTOK_DESDE e nenhum arquivo dele pode ter sido publicado antes.
+const TT_DESDE = Date.parse(process.env.TIKTOK_DESDE || '2026-12-03T12:00:00Z');
 const JANELA_H = Number(process.env.JANELA_H || 72);       // agenda só o que vence nas próximas 72 h
 const MAX_NA_FILA = Number(process.env.MAX_NA_FILA || 8);   // folga abaixo do limite da fila grátis
 const agora = Date.now();
@@ -68,8 +71,18 @@ function legendaTikTok(it) {
 const itemTikTok = (it) => ({ ...it, legenda: legendaTikTok(it), data: it.tiktok?.data || new Date(Date.parse(it.data_aprovada ?? it.data) + ATRASO_TT).toISOString() });
 function entradaTikTok(itT) {
   const url = (a) => `${MIDIA}/${encodeURI(a)}`;
-  return { text: itT.legenda, channelId: CANAL_TT, schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false, dueAt: new Date(itT.data).toISOString(),
-    assets: itT.arquivos.filter((a) => /\.mp4$/i.test(a)).map((a) => ({ video: { url: url(a), metadata: { thumbnailOffset: Math.round((itT.capa_s ?? 3.2) * 1000) } } })) };
+  const videos = itT.arquivos.filter((a) => /\.mp4$/i.test(a));
+  const assets = videos.length // vídeo (Reel) ou, sem vídeo, foto/carrossel do TikTok (modo foto)
+    ? videos.map((a) => ({ video: { url: url(a), metadata: { thumbnailOffset: Math.round((itT.capa_s ?? 3.2) * 1000) } } }))
+    : itT.arquivos.filter((a) => /\.(jpe?g|png)$/i.test(a)).map((a) => ({ image: { url: url(a), metadata: { altText: itT.alt || itT.tema || 'CoinPilot' } } }));
+  return { text: itT.legenda, channelId: CANAL_TT, schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false, dueAt: new Date(itT.data).toISOString(), assets };
+}
+// Arquivos que já saíram no Instagram antes do TikTok ser ligado: nunca vão para o TikTok.
+function novoParaTikTok(it, aprovacoes, fila) {
+  const a = aprovacoes.itens?.[it.id];
+  if (!a?.aprovado_em || Date.parse(a.aprovado_em) < TT_DESDE) return false;
+  const antigos = new Set(fila.itens.filter((i) => i !== it && i.estado === 'publicado' && Date.parse(i.data) < TT_DESDE).flatMap((i) => i.arquivos || []));
+  return !(it.arquivos || []).some((f) => antigos.has(f));
 }
 
 const fila = JSON.parse(readFileSync(FILA, 'utf8'));
@@ -201,8 +214,8 @@ if (CANAL_TT) {
   }
   for (const it of [...fila.itens].sort((a, b) => Date.parse(a.data) - Date.parse(b.data))) {
     if (CONFIG.pausado) break;
-    if (it.tipo !== 'reel' || !['aprovado', 'agendado', 'publicado'].includes(it.estado) || ['agendado', 'publicado', 'erro'].includes(it.tiktok?.estado)) continue;
-    if (!aprovacaoValida(it, aprovacoes, MIDIA_DIR)) continue;
+    if (!['reel', 'post', 'carrossel'].includes(it.tipo) || !['aprovado', 'agendado', 'publicado'].includes(it.estado) || ['agendado', 'publicado', 'erro'].includes(it.tiktok?.estado)) continue;
+    if (!aprovacaoValida(it, aprovacoes, MIDIA_DIR) || !novoParaTikTok(it, aprovacoes, fila)) continue;
     const itT = itemTikTok(it); const quando = Date.parse(itT.data);
     if (quando < agora + 10 * 60000 || quando > agora + JANELA_H * 3600000) continue;
     if (naFilaTT >= MAX_NA_FILA) break;

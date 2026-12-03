@@ -1,22 +1,21 @@
 {
- "quando": "2026-12-03T06:06:25.802Z",
+ "quando": "2026-12-03T06:10:34.521Z",
  "status": "falha",
  "erro_execucao": null,
  "problemas": [
   {
    "tipo": "tecnica",
-   "msg": "2026-12-03_reel4_r21_receita_manha_tranquila: falha ao agendar (Invalid post: Video could not be read from its URL.)"
+   "msg": "2026-12-03_reel1_r29_home_office: falha ao agendar (Invalid post: Video could not be read from its URL.)"
   },
   {
    "tipo": "falha_publicacao",
-   "msg": "2026-12-03_reel4_r21_receita_manha_tranquila: TikTok falha ao agendar (Invalid post: Video could not be read from its URL.)"
+   "msg": "2026-12-03_reel1_r29_home_office: TikTok falha ao agendar (Invalid post: Video could not be read from its URL.)"
   }
  ],
  "avisos": [
-  "2026-12-03: faltam 1 Reel(s) aprovados para a meta (2 Reel, 2 imagem)",
   "2026-12-04: faltam 3 Reel(s) aprovados para a meta (0 Reel, 2 imagem)"
  ],
  "emails_nesta_execucao": [
-  "falha_publicacao: 2026-12-03_reel4_r21_receita_manha_tranquila: TikTok falha ao agendar (Invalid post: Video could not be read from its URL.)"
+  "falha_publicacao: 2026-12-03_reel1_r29_home_office: TikTok falha ao agendar (Invalid post: Video could not be read from its URL.)"
  ]
 }

@@ -713,9 +713,16 @@
      "Você trabalha. A rotina das moedas, deixa comigo. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V16"
+   "codigo": "V16",
+   "tentativas": 1,
+   "erro": "Invalid post: Video could not be read from its URL.",
+   "tiktok": {
+    "estado": "pendente",
+    "tentativas": 1,
+    "erro": "Invalid post: Video could not be read from its URL."
+   }
   },
   {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",
@@ -778,16 +785,20 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V15",
    "tentativas": 1,
    "erro": "Invalid post: Video could not be read from its URL.",
    "tiktok": {
-    "estado": "pendente",
-    "tentativas": 1,
-    "erro": "Invalid post: Video could not be read from its URL."
-   }
+    "estado": "agendado",
+    "data": "2026-12-03T20:15:00.000Z",
+    "buffer_id": "6b1107dcf0f85dd52c5f2265",
+    "agendado_em": "2026-12-03T06:10:36.526Z"
+   },
+   "buffer_id": "6b1107db29c7a3183cd5e267",
+   "chave": "4071125f7719484e",
+   "agendado_em": "2026-12-03T06:10:35.667Z"
   },
   {
    "id": "2026-12-03_img2_moedas_coinpilot",

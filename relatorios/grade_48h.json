@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-03T06:06:27.239Z",
+ "quando": "2026-12-03T06:10:36.724Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
-   "reel": 2,
+   "reel": 3,
    "imagem": 2,
    "meta": {
     "reel": 3,
@@ -44,14 +44,14 @@
   {
    "horario": "2026-12-03 13:15",
    "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
+   "item": "2026-12-03_reel1_r29_home_office",
+   "estado": "aprovado"
   },
   {
    "horario": "2026-12-03 16:30",
    "tipo": "reel",
    "item": "2026-12-03_reel4_r21_receita_manha_tranquila",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-03 18:30",

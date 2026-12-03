@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T11:41:54.031Z",
+ "quando": "2026-12-03T14:39:44.011Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -60,6 +60,12 @@
    "tipo": "post",
    "horario": "2026-12-02 18:30",
    "link": "https://www.instagram.com/p/Dgdhkd6lPdI/"
+  },
+  {
+   "id": "2026-12-03_img1_l4_cafe_cozinha",
+   "tipo": "post",
+   "horario": "2026-12-03 09:00",
+   "link": "https://www.instagram.com/p/DgfFUQ7G47P/"
   }
  ],
  "perdidos": [],

@@ -592,7 +592,7 @@
      "Café pronto. Rotina no automático."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I07",
    "versao": 2,
@@ -600,11 +600,15 @@
    "chave": "e88d2379caad60fc",
    "agendado_em": "2026-12-03T06:19:30.133Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-03T12:45:00.000Z",
     "buffer_id": "6b1109f45b599d9ceab49927",
-    "agendado_em": "2026-12-03T06:19:32.431Z"
-   }
+    "agendado_em": "2026-12-03T06:19:32.431Z",
+    "publicado_em": "2026-12-03T14:39:43.995Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715057922060995841"
+   },
+   "publicado_em": "2026-12-03T14:39:42.968Z",
+   "link": "https://www.instagram.com/p/DgfFUQ7G47P/"
   },
   {
    "id": "2026-12-03_reel3_r09_janela_so_minha",
@@ -955,10 +959,19 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V14",
-   "versao": 2
+   "versao": 2,
+   "buffer_id": "6b117f2eb513ce20872783be",
+   "chave": "21d3c3db063048f2",
+   "agendado_em": "2026-12-03T14:39:42.756Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-04T00:45:00.000Z",
+    "buffer_id": "6b117f2fa4f6933b6cc6536d",
+    "agendado_em": "2026-12-03T14:39:43.841Z"
+   }
   },
   {
    "id": "2026-12-04_img1_protecoes_essenciais",

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T11:41:54.031Z",
+ "quando": "2026-12-03T14:39:44.011Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
@@ -30,12 +30,6 @@
  "aguardando_aprovacao": [],
  "slots": [
   {
-   "horario": "2026-12-03 09:00",
-   "tipo": "imagem",
-   "item": "2026-12-03_img1_l4_cafe_cozinha",
-   "estado": "agendado"
-  },
-  {
    "horario": "2026-12-03 11:00",
    "tipo": "reel",
    "item": null,
@@ -63,7 +57,7 @@
    "horario": "2026-12-03 21:00",
    "tipo": "reel",
    "item": "2026-12-03_reel2_r22_primeiro_dia_academia",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-04 09:00",
@@ -99,6 +93,18 @@
    "horario": "2026-12-04 21:00",
    "tipo": "reel",
    "item": "2026-12-04_reel2_r31_devagar_e_sempre",
+   "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-05 09:00",
+   "tipo": "imagem",
+   "item": "2026-12-05_img1_l4_churrasco_premium",
+   "estado": "agendado"
+  },
+  {
+   "horario": "2026-12-05 11:00",
+   "tipo": "reel",
+   "item": "2026-12-05_reel3_r28_pontual",
    "estado": "aprovado"
   }
  ]

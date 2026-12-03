@@ -1179,7 +1179,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V22"
   },
@@ -1670,7 +1670,7 @@
      "Eu cuido da rotina. A decisão é sempre sua. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V23"
   },

@@ -1,10 +1,8 @@
 {
- "quando": "2026-12-03T06:41:32.349Z",
- "status": "aviso",
+ "quando": "2026-12-03T06:55:47.493Z",
+ "status": "ok",
  "erro_execucao": null,
  "problemas": [],
- "avisos": [
-  "2026-12-04: faltam 1 Reel(s) aprovados para a meta (2 Reel, 2 imagem)"
- ],
+ "avisos": [],
  "emails_nesta_execucao": []
 }

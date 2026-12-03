@@ -720,6 +720,39 @@
    "nota_ajuste": "03/12/2026: retirado na reformulação completa dos conteúdos (padrão R01, informações atuais); será refeito com ideia nova"
   },
   {
+   "id": "2026-12-03_reel4_r21_receita_manha_tranquila",
+   "tipo": "reel",
+   "tema": "r21_receita_manha_tranquila",
+   "data": "2026-12-03T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-03_reel4_r21_receita_manha_tranquila.mp4"
+   ],
+   "legenda": "Receita da manhã tranquila. ☕😌\n\nIngredientes: computador ligado, Chrome aberto e CoinPilot. No Standard, a rodada automática é todo dia às oito horas. No Premium, a rotina completa roda no horário que você escolher.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #cafedamanha #rotina",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo B",
+    "tema": "o Pilot apresenta uma receita de culinária cujo modo de preparo é não fazer nada",
+    "objetivo": "humor de paródia + condições reais da rodada automática (Standard 8h, Premium no horário escolhido)",
+    "duracao": "43 s",
+    "ideia": "o Pilot abre o programa como apresentador animado de TV da manhã",
+    "estrutura": "paródia em 6 cenas com pausa cômica e fecho",
+    "roteiro": [
+     "Bom dia, bom dia! Hoje no programa: a receita da manhã tranquila!",
+     "Ingredientes: um computador ligado, o Chrome aberto... e a CoinPilot.",
+     "Modo de preparo:",
+     "não faça nada!",
+     "Sério! Às oito da manhã ela faz o check-in e coleta as moedas diárias sozinha.",
+     "Enquanto isso, eu cuido do mais importante: o café.",
+     "No Standard, a rodada automática é todo dia às oito horas. No Premium, a rotina completa roda no horário que você escolher.",
+     "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V15"
+  },
+  {
    "id": "2026-12-03_img2_moedas_coinpilot",
    "tipo": "carrossel",
    "tema": "moedas_coinpilot",

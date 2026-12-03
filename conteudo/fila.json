@@ -714,20 +714,14 @@
      "Você trabalha. A rotina das moedas, deixa comigo. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "aguardando_aprovacao",
    "linha": "direcao_criativa_v2",
    "codigo": "V16",
-   "tentativas": 1,
-   "erro": "Invalid post: Video could not be read from its URL.",
-   "tiktok": {
-    "estado": "agendado",
-    "data": "2026-12-03T17:00:00.000Z",
-    "buffer_id": "6b1109f45b599d9ceab49972",
-    "agendado_em": "2026-12-03T06:19:32.836Z"
-   },
-   "buffer_id": "6b1109f2d3dcc50e951f3439",
-   "chave": "e01a4d6f860d6bf9",
-   "agendado_em": "2026-12-03T06:19:30.722Z"
+   "versao": 2,
+   "buffer_antigos": [
+    "6b1109f2d3dcc50e951f3439",
+    "6b1109f45b599d9ceab49972"
+   ]
   },
   {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",

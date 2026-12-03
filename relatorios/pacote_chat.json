@@ -1,77 +1,5 @@
 [
  {
-  "codigo": "V15",
-  "id": "2026-12-03_reel4_r21_receita_manha_tranquila",
-  "titulo": "o Pilot apresenta uma receita de culinária cujo modo de preparo é não fazer nada",
-  "formato": "Reel tipo B",
-  "serie": "As aventuras do Pilot",
-  "duracao_s": 43,
-  "publicacao": "03/12/2026 às 16h30",
-  "estado": "aguardando_aprovacao",
-  "nota_ajuste": null,
-  "legenda": "Receita da manhã tranquila. ☕😌\n\nIngredientes: computador ligado, Chrome aberto e CoinPilot. No Standard, a rodada automática é todo dia às oito horas. No Premium, a rotina completa roda no horário que você escolher.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #cafedamanha #rotina",
-  "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-03_reel4_r21_receita_manha_tranquila.mp4"
-  ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-03_reel4_r21_receita_manha_tranquila_capa.jpg",
-  "enviado_chat": null,
-  "grandes": []
- },
- {
-  "codigo": "V14",
-  "id": "2026-12-03_reel2_r22_primeiro_dia_academia",
-  "titulo": "primeiro dia de academia: não aguenta o halter, mas é craque em não levantar um dedo",
-  "formato": "Reel tipo B",
-  "serie": "As aventuras do Pilot",
-  "duracao_s": 40,
-  "publicacao": "03/12/2026 às 21h00",
-  "estado": "aguardando_aprovacao",
-  "nota_ajuste": null,
-  "legenda": "Primeiro dia de academia. 🏋️😅\n\nA CoinPilot faz o check-in e a coleta das moedas diárias sozinha, sem você clicar em nada. E nunca compra nada nem gasta as suas moedas.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #academia #diadeperna",
-  "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-03_reel2_r22_primeiro_dia_academia.mp4"
-  ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-03_reel2_r22_primeiro_dia_academia_capa.jpg",
-  "enviado_chat": null,
-  "grandes": []
- },
- {
-  "codigo": "V18",
-  "id": "2026-12-04_reel3_r24_grupo_da_familia",
-  "titulo": "o grupo da família de manhã cedo: flor brilhante, corrente do tio, áudio da tia; a rotina de moedas no automático",
-  "formato": "Reel tipo B",
-  "serie": "As aventuras do Pilot",
-  "duracao_s": 41,
-  "publicacao": "04/12/2026 às 11h00",
-  "estado": "aguardando_aprovacao",
-  "nota_ajuste": null,
-  "legenda": "O grupo da família às 6h da manhã. 📱😂\n\nEnquanto isso, a CoinPilot cuida da rotina de moedas: no Standard, todo dia às 8h, com o computador ligado e o Chrome aberto.\n\nMarca alguém do seu grupo da família 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #grupodafamilia #bomdia",
-  "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_reel3_r24_grupo_da_familia.mp4"
-  ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-04_reel3_r24_grupo_da_familia_capa.jpg",
-  "enviado_chat": null,
-  "grandes": []
- },
- {
-  "codigo": "V19",
-  "id": "2026-12-04_reel2_r31_devagar_e_sempre",
-  "titulo": "por que a CoinPilot vai com calma: uma conta por vez, tudo no histórico",
-  "formato": "Reel tipo A",
-  "serie": "Pilot explica",
-  "duracao_s": 25,
-  "publicacao": "04/12/2026 às 21h00",
-  "estado": "aguardando_aprovacao",
-  "nota_ajuste": null,
-  "legenda": "Devagar e sempre. 🐢\n\nA CoinPilot faz a rotina das moedas com calma: uma conta por vez, ritmo tranquilo e tudo anotado no histórico. E nunca clica em anúncios ou itens patrocinados.\n\nSalve para lembrar 📌\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #automacao #seguranca",
-  "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-04_reel2_r31_devagar_e_sempre.mp4"
-  ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-04_reel2_r31_devagar_e_sempre_capa.jpg",
-  "enviado_chat": null,
-  "grandes": []
- },
- {
   "codigo": "V17",
   "id": "2026-12-05_reel3_r28_pontual",
   "titulo": "pontualidade: a rodada das 8h no Standard e a agenda no seu horário no Premium",
@@ -104,6 +32,24 @@
    "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-06_reel3_r20_domingo_de_praia.mp4"
   ],
   "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-06_reel3_r20_domingo_de_praia_capa.jpg",
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "V21",
+  "id": "2026-12-06_reel4_r30_domingo_no_sofa",
+  "titulo": "domingo de sofá: o Pilot descansa e a rotina das moedas não tira folga",
+  "formato": "Reel tipo A",
+  "serie": "As aventuras do Pilot",
+  "duracao_s": 33,
+  "publicacao": "06/12/2026 às 16h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Domingo é sagrado. 🛋️👍\n\nVocê descansa e a rotina das moedas não tira folga: no Standard, check-in e coleta das moedas diárias todo dia às 8h, inclusive domingo (computador ligado e Chrome aberto).\nE a CoinPilot nunca gasta nem troca as suas moedas.\n\nMarca quem passa o domingo inteiro no sofá 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #domingo #humor",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-06_reel4_r30_domingo_no_sofa.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-06_reel4_r30_domingo_no_sofa_capa.jpg",
   "enviado_chat": null,
   "grandes": []
  }

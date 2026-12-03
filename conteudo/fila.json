@@ -1524,6 +1524,36 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-06_reel4_r30_domingo_no_sofa",
+   "tipo": "reel",
+   "tema": "r30_domingo_no_sofa",
+   "data": "2026-12-06T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-06_reel4_r30_domingo_no_sofa.mp4"
+   ],
+   "legenda": "Domingo é sagrado. 🛋️👍\n\nVocê descansa e a rotina das moedas não tira folga: no Standard, check-in e coleta das moedas diárias todo dia às 8h, inclusive domingo (computador ligado e Chrome aberto).\nE a CoinPilot nunca gasta nem troca as suas moedas.\n\nMarca quem passa o domingo inteiro no sofá 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #domingo #humor",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "domingo de sofá: o Pilot descansa e a rotina das moedas não tira folga",
+    "objetivo": "humor de domingo + rodada todo dia, inclusive fim de semana",
+    "duracao": "33 s",
+    "ideia": "o Pilot deitado fazendo joinha: \"domingo é sagrado\"",
+    "estrutura": "piada curta com virada e fecho",
+    "roteiro": [
+     "Domingo é sagrado. Hoje eu não levanto desse sofá por nada.",
+     "Mas e as moedas de hoje?",
+     "Relaxa: no Standard, o check-in e a coleta das moedas diárias rodam todo dia às oito horas. Domingo também.",
+     "E eu nunca gasto nem troco as suas moedas. Só coleto.",
+     "Agora, licença, que o sofá me chama. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V21"
+  },
+  {
    "id": "2026-12-06_img2_pergunta_horario",
    "tipo": "post",
    "tema": "pergunta_horario",

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T00:16:41.566Z",
+ "quando": "2026-12-03T02:56:28.482Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-02": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-02 21:00",
-   "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
-  },
   {
    "horario": "2026-12-03 09:00",
    "tipo": "imagem",

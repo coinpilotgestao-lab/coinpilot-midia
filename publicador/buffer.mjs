@@ -27,7 +27,7 @@ const CANAL_TT = process.env.BUFFER_CANAL_TIKTOK || '';           // vazio = Tik
 const ATRASO_TT = Number(process.env.TIKTOK_ATRASO_MIN ?? 45) * 60000;
 // 03/12/2026 (Donelli): no TikTok só conteúdo NOVO. Nada que já saiu no Instagram antes da ligação vai para lá:
 // o item precisa ter aprovação registrada a partir de TIKTOK_DESDE e nenhum arquivo dele pode ter sido publicado antes.
-const TT_DESDE = Date.parse(process.env.TIKTOK_DESDE || '2026-12-03T12:00:00Z');
+// 03/12/2026 05:40Z: corte = antes da 1ª aprovação dos conteúdos novos (lote 4); nada aprovado antes entra no TikTok\nconst TT_DESDE = Date.parse(process.env.TIKTOK_DESDE || '2026-12-03T05:40:00Z');
 const JANELA_H = Number(process.env.JANELA_H || 72);       // agenda só o que vence nas próximas 72 h
 const MAX_NA_FILA = Number(process.env.MAX_NA_FILA || 8);   // folga abaixo do limite da fila grátis
 const agora = Date.now();

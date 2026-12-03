@@ -145,5 +145,23 @@
   "capa": null,
   "enviado_chat": null,
   "grandes": []
+ },
+ {
+  "codigo": "I14",
+  "id": "2026-12-06_img2_l5_rodar_agora",
+  "titulo": "Chegou agora? Rodar agora.",
+  "formato": "Imagem",
+  "serie": "Pilot explica",
+  "duracao_s": null,
+  "publicacao": "06/12/2026 às 18h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Chegou do treino? ▶️ Rodar agora.\n\nAlém da rodada automática, você pode rodar na hora com um clique. Ritmo calmo, uma conta por vez, e tudo fica no histórico.\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #automacao",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-06_img2_l5_rodar_agora.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
  }
 ]

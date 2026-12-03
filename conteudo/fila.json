@@ -1276,6 +1276,31 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-06_img2_l5_rodar_agora",
+   "titulo": "Chegou agora? Rodar agora.",
+   "tipo": "post",
+   "tema": "l5_rodar_agora",
+   "data": "2026-12-06T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-06_img2_l5_rodar_agora.jpg"
+   ],
+   "legenda": "Chegou do treino? ▶️ Rodar agora.\n\nAlém da rodada automática, você pode rodar na hora com um clique. Ritmo calmo, uma conta por vez, e tudo fica no histórico.\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #automacao",
+   "alt": "botão Rodar agora (Standard e Premium)",
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Imagem",
+    "tema": "botão Rodar agora (Standard e Premium)",
+    "objetivo": "mostrar o controle na mão do cliente, com proteções reais",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Chegou do treino? Rodar agora."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I14"
+  },
+  {
    "id": "2026-12-06_reel2_instalar",
    "tipo": "reel",
    "tema": "instalar",

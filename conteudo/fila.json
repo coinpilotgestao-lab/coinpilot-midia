@@ -592,14 +592,19 @@
      "Café pronto. Rotina no automático."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I07",
    "versao": 2,
-   "buffer_antigos": [
-    "6b1102ee29c7a3183cd36a6f",
-    "6b11046c29c7a3183cd3f245"
-   ]
+   "buffer_id": "6b1109f25b599d9ceab497e5",
+   "chave": "e88d2379caad60fc",
+   "agendado_em": "2026-12-03T06:19:30.133Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-03T12:45:00.000Z",
+    "buffer_id": "6b1109f45b599d9ceab49927",
+    "agendado_em": "2026-12-03T06:19:32.431Z"
+   }
   },
   {
    "id": "2026-12-03_reel3_r09_janela_so_minha",
@@ -709,16 +714,20 @@
      "Você trabalha. A rotina das moedas, deixa comigo. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "V16",
    "tentativas": 1,
    "erro": "Invalid post: Video could not be read from its URL.",
    "tiktok": {
-    "estado": "pendente",
-    "tentativas": 1,
-    "erro": "Invalid post: Video could not be read from its URL."
-   }
+    "estado": "agendado",
+    "data": "2026-12-03T17:00:00.000Z",
+    "buffer_id": "6b1109f45b599d9ceab49972",
+    "agendado_em": "2026-12-03T06:19:32.836Z"
+   },
+   "buffer_id": "6b1109f2d3dcc50e951f3439",
+   "chave": "e01a4d6f860d6bf9",
+   "agendado_em": "2026-12-03T06:19:30.722Z"
   },
   {
    "id": "2026-12-03_reel4_r11_agenda_recomendada",
@@ -861,14 +870,19 @@
      "Quantas contas você usa?"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I08",
    "versao": 2,
-   "buffer_antigos": [
-    "6b1102ee6393f7b525e3f19c",
-    "6b11046c5b599d9ceab161e8"
-   ]
+   "buffer_id": "6b1109f2f2ff418fa8b6b361",
+   "chave": "88f20303ef1259fc",
+   "agendado_em": "2026-12-03T06:19:30.920Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-03T22:15:00.000Z",
+    "buffer_id": "6b1109f4f2ff418fa8b6b435",
+    "agendado_em": "2026-12-03T06:19:33.065Z"
+   }
   },
   {
    "id": "2026-12-03_reel2_comprar_moedas",
@@ -991,14 +1005,19 @@
      "Dormiu demais? O check-in não."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I09",
    "versao": 2,
-   "buffer_antigos": [
-    "6b1102ef29c7a3183cd36aa4",
-    "6b11046df2ff418fa8b39278"
-   ]
+   "buffer_id": "6b1109f35b599d9ceab49892",
+   "chave": "be5bbcf92aa9c062",
+   "agendado_em": "2026-12-03T06:19:31.144Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-04T12:45:00.000Z",
+    "buffer_id": "6b1109f55b599d9ceab499d8",
+    "agendado_em": "2026-12-03T06:19:33.487Z"
+   }
   },
   {
    "id": "2026-12-04_reel3_r13_trinta_horas",
@@ -1149,14 +1168,19 @@
      "Dia de perna. De clicar, não."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I10",
    "versao": 2,
-   "buffer_antigos": [
-    "6b1102eff0f85dd52c5c8064",
-    "6b11046ef2ff418fa8b392f2"
-   ]
+   "buffer_id": "6b1109f329c7a3183cd6e53a",
+   "chave": "790ecdfa2a6306dc",
+   "agendado_em": "2026-12-03T06:19:31.513Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-04T22:15:00.000Z",
+    "buffer_id": "6b1109f5d3dcc50e951f360e",
+    "agendado_em": "2026-12-03T06:19:33.745Z"
+   }
   },
   {
    "id": "2026-12-04_reel2_um_dia",
@@ -1239,14 +1263,19 @@
      "Sábado é de churrasco."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I11",
    "versao": 2,
-   "buffer_antigos": [
-    "6b1102efd3dcc50e951bc0d5",
-    "6b11046e29c7a3183cd3f388"
-   ]
+   "buffer_id": "6b1109f3f2ff418fa8b6b3e0",
+   "chave": "04676bb631157184",
+   "agendado_em": "2026-12-03T06:19:31.760Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-05T12:45:00.000Z",
+    "buffer_id": "6b1109f56393f7b525e77a25",
+    "agendado_em": "2026-12-03T06:19:33.970Z"
+   }
   },
   {
    "id": "2026-12-05_reel3_r28_pontual",
@@ -1333,14 +1362,10 @@
      "Cada Moeda = 1 conta sua."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I13",
-   "versao": 2,
-   "buffer_antigos": [
-    "6b11046b6393f7b525e47698",
-    "6b11046f5b599d9ceab162d5"
-   ]
+   "versao": 2
   },
   {
    "id": "2026-12-05_reel2_agenda_premium",
@@ -1393,7 +1418,7 @@
      "Domingo é pra praia."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I12",
    "versao": 2
@@ -1447,7 +1472,7 @@
      "Chegou do treino? Rodar agora."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I14",
    "versao": 2

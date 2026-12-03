@@ -1,13 +1,13 @@
 {
- "quando": "2026-12-03T06:18:53.840Z",
+ "quando": "2026-12-03T06:19:34.099Z",
  "teste": false,
  "modo": "automatica",
- "auto_aprovados": 0,
- "criados": 0,
+ "auto_aprovados": 8,
+ "criados": 6,
  "removidos_sem_aprovacao": 0,
  "naFila": 8,
  "tiktok": {
-  "criados": 0,
+  "criados": 6,
   "na_fila": 8,
   "atraso_min": 45
  },

@@ -1817,6 +1817,61 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-07_img1_l6_segunda_comecou",
+   "titulo": "Segunda começou. As moedas também.",
+   "tipo": "post",
+   "tema": "l6_segunda_comecou",
+   "data": "2026-12-07T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-07_img1_l6_segunda_comecou.jpg"
+   ],
+   "legenda": "Segunda começou. ⏰\nAs moedas também.\n\nNo Standard, check-in e coleta das moedas diárias todo dia às 8h (computador ligado e Chrome aberto).\n\nBoa semana pra você! 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #segundafeira #boasemana",
+   "alt": "segunda-feira cedo com a rodada das 8h feita",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "segunda-feira cedo com a rodada das 8h feita",
+    "objetivo": "identificação de começo de semana + Standard às 8h",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Segunda começou. As moedas também."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I15"
+  },
+  {
+   "id": "2026-12-07_reel3_r32_segunda_feira",
+   "tipo": "reel",
+   "tema": "r32_segunda_feira",
+   "data": "2026-12-07T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-07_reel3_r32_segunda_feira.mp4"
+   ],
+   "legenda": "Segunda-feira. De novo. 😴☕\n\nA semana pode até começar devagar, mas a rodada das moedas não atrasa: no Standard, check-in e coleta das moedas diárias todo dia às 8h (computador ligado e Chrome aberto).\n\nComo está a sua segunda até agora? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #segundafeira #humor",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "segunda-feira: o Pilot ainda acordando e a rodada das 8h já feita",
+    "objetivo": "identificação (segunda-feira) + rodada automática às 8h",
+    "duracao": "31 s",
+    "ideia": "o Pilot bocejando: \"segunda-feira. De novo.\"",
+    "estrutura": "desabafo com virada e fecho",
+    "roteiro": [
+     "Segunda-feira. De novo.",
+     "Oito e meia e eu ainda nem acordei direito.",
+     "Mas a rodada das oito já foi: check-in e coleta das moedas diárias, feitos.",
+     "No Standard é assim, todo dia. É só deixar o computador ligado e o Chrome aberto.",
+     "A segunda continua difícil. As moedas, não. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V26"
+  },
+  {
    "id": "2026-12-07_reel1_fim_de_semana",
    "tipo": "reel",
    "tema": "fim_de_semana",
@@ -1829,6 +1884,66 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-07_reel1_r33_precisa_do_chrome",
+   "tipo": "reel",
+   "tema": "r33_precisa_do_chrome",
+   "data": "2026-12-07T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-07_reel1_r33_precisa_do_chrome.mp4"
+   ],
+   "legenda": "Precisa deixar o Chrome aberto? Precisa, sim. 💻\n\nA CoinPilot é uma extensão: ela faz a rotina no Chrome do seu computador. Então, no horário da rodada, o computador precisa estar ligado e o Chrome aberto. E tudo o que ela fez fica no histórico.\n\nTem outra dúvida? Manda nos comentários que o Pilot responde 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotResponde #duvidas #automacao",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot responde",
+    "formato": "Reel tipo A",
+    "tema": "pergunta frequente: precisa deixar o computador ligado e o Chrome aberto?",
+    "objetivo": "tirar dúvida real de quem vai assinar, com honestidade",
+    "duracao": "24 s",
+    "ideia": "o Pilot lendo no celular: \"chegou pergunta!\"",
+    "estrutura": "pergunta e resposta direta",
+    "roteiro": [
+     "Chegou pergunta! Precisa deixar o Chrome aberto?",
+     "Precisa, sim. A CoinPilot é uma extensão: ela trabalha dentro do Chrome do seu computador.",
+     "Então, no horário da rodada, computador ligado e Chrome aberto.",
+     "E tudo o que ela fez fica no histórico, pra você conferir.",
+     "Tem outra dúvida? Manda nos comentários. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V27"
+  },
+  {
+   "id": "2026-12-07_reel4_r37_carta_papai_noel",
+   "tipo": "reel",
+   "tema": "r37_carta_papai_noel",
+   "data": "2026-12-07T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-07_reel4_r37_carta_papai_noel.mp4"
+   ],
+   "legenda": "Querido Papai Noel... 🎅✉️\n\nEsse ano o Pilot pediu alguém que fizesse o check-in das moedas por ele todo dia. Pedido atendido: no Standard, a rodada é todo dia às 8h (computador ligado e Chrome aberto); no Premium, a rotina completa no horário que você escolher.\n\nE você, o que vai pedir esse ano? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #natal #dezembro",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "As aventuras do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "carta de Natal: o pedido de alguém que faça o check-in todo dia já foi atendido",
+    "objetivo": "humor de dezembro + rodada automática",
+    "duracao": "28 s",
+    "ideia": "o Pilot escrevendo no celular: \"querido Papai Noel...\"",
+    "estrutura": "carta com pedido e virada",
+    "roteiro": [
+     "Querido Papai Noel, esse ano eu me comportei. Quase sempre.",
+     "Eu queria alguém que fizesse o check-in das moedas por mim, todo santo dia.",
+     "Opa! Pedido atendido antes do Natal?",
+     "No Standard, a rodada é todo dia às oito. No Premium, a rotina completa no horário que você escolher.",
+     "Valeu, Papai Noel! coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V28"
   },
   {
    "id": "2026-12-07_img2_semana_resumo",
@@ -1845,6 +1960,31 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-07_img2_l6_verdade_ou_mito",
+   "titulo": "Verdade ou mito?",
+   "tipo": "post",
+   "tema": "l6_verdade_ou_mito",
+   "data": "2026-12-07T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-07_img2_l6_verdade_ou_mito.jpg"
+   ],
+   "legenda": "Verdade ou mito? 🤔\n\n❌ Gasta as minhas moedas: MITO.\n✅ Precisa do computador ligado e do Chrome aberto: VERDADE.\n✅ No Premium eu escolho o horário: VERDADE.\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #verdadeoumito",
+   "alt": "verdade ou mito sobre moedas, Chrome e horário",
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Imagem",
+    "tema": "verdade ou mito sobre moedas, Chrome e horário",
+    "objetivo": "derrubar dúvidas comuns com honestidade",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Verdade ou mito?"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I16"
+  },
+  {
    "id": "2026-12-07_reel2_resumo_planos",
    "tipo": "reel",
    "tema": "resumo_planos",
@@ -1857,6 +1997,146 @@
    "estado": "substituido",
    "nota_ajuste": "Donelli 30/11: PARADO, não gostou (repetitivo, parece cópia); refazer em estilo novo",
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
+  },
+  {
+   "id": "2026-12-08_img1_l6_antes_de_viajar",
+   "titulo": "Vai viajar? Leia antes.",
+   "tipo": "post",
+   "tema": "l6_antes_de_viajar",
+   "data": "2026-12-08T12:00:00.000Z",
+   "arquivos": [
+    "2026-12-08_img1_l6_antes_de_viajar.jpg"
+   ],
+   "legenda": "Vai viajar nas férias? 🧳\n\nA CoinPilot faz a rotina no Chrome do seu computador. Pra rodada acontecer, ele precisa estar ligado e com o Chrome aberto. E o histórico mostra tudo o que foi feito.\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #ferias #fimdeano",
+   "alt": "viagem de fim de ano: a rodada depende do PC ligado e do Chrome aberto",
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Imagem",
+    "tema": "viagem de fim de ano: a rodada depende do PC ligado e do Chrome aberto",
+    "objetivo": "informar com honestidade antes das férias",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Vai viajar? Leia antes."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I17"
+  },
+  {
+   "id": "2026-12-08_reel3_r34_metas_2027",
+   "tipo": "reel",
+   "tema": "r34_metas_2027",
+   "data": "2026-12-08T14:00:00.000Z",
+   "arquivos": [
+    "2026-12-08_reel3_r34_metas_2027.mp4"
+   ],
+   "legenda": "Metas pra 2027: academia, ler mais, dormir cedo... 📝\n\nE nunca mais esquecer o check-in das moedas. Essa já está resolvida: no Standard, a rodada é todo dia às 8h; no Premium, a rotina completa no horário que você escolher.\n\nQual é a sua meta número 1 pra 2027? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #metas2027 #anonovo",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Reel tipo A",
+    "tema": "metas de ano novo: a meta de não esquecer o check-in já está resolvida",
+    "objetivo": "humor de fim de ano + Standard às 8h e Premium no seu horário",
+    "duracao": "25 s",
+    "ideia": "o Pilot pensativo listando metas: \"academia, ler mais, dormir cedo...\"",
+    "estrutura": "lista de metas com virada e fecho",
+    "roteiro": [
+     "Minhas metas pro ano novo: academia, ler mais, dormir cedo...",
+     "E nunca mais esquecer o check-in das moedas.",
+     "Essa daí eu já resolvi. No Standard, a rodada é todo dia às oito.",
+     "No Premium, a rotina completa no horário que você escolher.",
+     "Uma meta a menos pro ano que vem. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V29"
+  },
+  {
+   "id": "2026-12-08_reel1_r36_verdade_ou_mito",
+   "tipo": "reel",
+   "tema": "r36_verdade_ou_mito",
+   "data": "2026-12-08T16:15:00.000Z",
+   "arquivos": [
+    "2026-12-08_reel1_r36_verdade_ou_mito.mp4"
+   ],
+   "legenda": "Verdade ou mito? 🤔\n\n❌ A CoinPilot gasta as minhas moedas: MITO. Ela nunca gasta nem troca.\n✅ Precisa do computador ligado e do Chrome aberto: VERDADE.\n✅ No Premium eu escolho o horário: VERDADE.\n\nQuer mais uma rodada? Manda a sua pergunta 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #verdadeoumito",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "verdade ou mito: gasta moedas? precisa do PC ligado? Premium escolhe o horário?",
+    "objetivo": "derrubar dúvidas comuns em formato de jogo rápido",
+    "duracao": "29 s",
+    "ideia": "o Pilot de braços cruzados: \"verdade ou mito?\"",
+    "estrutura": "três rodadas de verdade ou mito e fecho",
+    "roteiro": [
+     "Verdade ou mito? Vamos lá!",
+     "A CoinPilot gasta as minhas moedas? Mito! Ela nunca gasta nem troca as suas moedas.",
+     "Precisa do computador ligado e do Chrome aberto? Verdade!",
+     "No Premium eu escolho o horário? Verdade! A rotina completa, na hora que você quiser.",
+     "Quer mais uma rodada? Manda a sua pergunta. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V30"
+  },
+  {
+   "id": "2026-12-08_reel4_r35_antes_de_viajar",
+   "tipo": "reel",
+   "tema": "r35_antes_de_viajar",
+   "data": "2026-12-08T19:30:00.000Z",
+   "arquivos": [
+    "2026-12-08_reel4_r35_antes_de_viajar.mp4"
+   ],
+   "legenda": "Vai viajar nas férias de fim de ano? 🧳🏖️\n\nAntes, vale saber: a CoinPilot faz a rotina no Chrome do seu computador. Para a rodada acontecer, o computador precisa estar ligado e o Chrome aberto. E o histórico mostra tudo o que foi feito.\n\nPra onde você vai nessas férias? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #ferias #fimdeano",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo A",
+    "tema": "férias de fim de ano: a rodada depende do computador ligado e do Chrome aberto",
+    "objetivo": "informar com honestidade como funciona antes das viagens de dezembro",
+    "duracao": "26 s",
+    "ideia": "o Pilot de mala pronta na praia: \"férias chegando!\"",
+    "estrutura": "aviso útil com explicação e fecho",
+    "roteiro": [
+     "Férias de fim de ano chegando! Mala pronta, protetor solar...",
+     "Opa, peraí. E a rotina das moedas?",
+     "A CoinPilot trabalha no Chrome do seu computador. Pra rodada acontecer, ele precisa estar ligado, com o Chrome aberto.",
+     "E quando voltar, o histórico mostra tudo o que foi feito.",
+     "Agora sim: boas férias! coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V31"
+  },
+  {
+   "id": "2026-12-08_img2_l6_metas_2027",
+   "titulo": "Metas pra 2027",
+   "tipo": "post",
+   "tema": "l6_metas_2027",
+   "data": "2026-12-08T21:30:00.000Z",
+   "arquivos": [
+    "2026-12-08_img2_l6_metas_2027.jpg"
+   ],
+   "legenda": "Metas pra 2027. 📝\n\nAcademia? A confirmar. Ler mais? Quem sabe.\nCheck-in das moedas? Já está no automático: no Standard, todo dia às 8h; no Premium, no horário que você escolher.\n\nQual é a sua meta número 1? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #metas2027 #anonovo",
+   "alt": "lista de metas de ano novo com o check-in já resolvido",
+   "ficha": {
+    "serie": "Rotina do Pilot",
+    "formato": "Imagem",
+    "tema": "lista de metas de ano novo com o check-in já resolvido",
+    "objetivo": "humor de fim de ano + rodada automática",
+    "estrutura": "pôster com 3 ícones",
+    "roteiro": [
+     "Metas pra 2027."
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "I18"
   }
  ]
 }

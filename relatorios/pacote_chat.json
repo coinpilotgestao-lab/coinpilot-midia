@@ -1,37 +1,181 @@
 [
  {
-  "codigo": "V24",
-  "id": "2026-12-05_reel1_r23_churrasco_de_sabado",
-  "titulo": "churrasco de sábado: carne mal passada como a paciência para fazer quiz de moedas todo dia",
-  "formato": "Reel tipo B",
-  "serie": "As aventuras do Pilot",
-  "duracao_s": 40,
-  "publicacao": "05/12/2026 às 13h15",
+  "codigo": "I15",
+  "id": "2026-12-07_img1_l6_segunda_comecou",
+  "titulo": "Segunda começou. As moedas também.",
+  "formato": "Imagem",
+  "serie": "Rotina do Pilot",
+  "duracao_s": null,
+  "publicacao": "07/12/2026 às 09h00",
   "estado": "aguardando_aprovacao",
   "nota_ajuste": null,
-  "legenda": "Churrasco de sábado. 🍖😎\n\nNo Premium, a CoinPilot faz a rotina completa no horário que você escolher: check-in, moedas complementares, tarefas de visita e quiz.\n\nCoinPilot: simplifique sua rotina. coinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #churrasco #sabado",
+  "legenda": "Segunda começou. ⏰\nAs moedas também.\n\nNo Standard, check-in e coleta das moedas diárias todo dia às 8h (computador ligado e Chrome aberto).\n\nBoa semana pra você! 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #segundafeira #boasemana",
   "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-05_reel1_r23_churrasco_de_sabado.mp4"
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-07_img1_l6_segunda_comecou.jpg"
   ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-05_reel1_r23_churrasco_de_sabado_capa.jpg",
+  "capa": null,
   "enviado_chat": null,
   "grandes": []
  },
  {
-  "codigo": "V25",
-  "id": "2026-12-05_reel4_r26_furadeira_do_vizinho",
-  "titulo": "sábado, 8h da manhã: a furadeira do vizinho acorda o Pilot; pelo menos a rodada das 8h já rodou",
-  "formato": "Reel tipo B",
-  "serie": "As aventuras do Pilot",
-  "duracao_s": 42,
-  "publicacao": "05/12/2026 às 16h30",
+  "codigo": "V26",
+  "id": "2026-12-07_reel3_r32_segunda_feira",
+  "titulo": "segunda-feira: o Pilot ainda acordando e a rodada das 8h já feita",
+  "formato": "Reel tipo A",
+  "serie": "Rotina do Pilot",
+  "duracao_s": 31,
+  "publicacao": "07/12/2026 às 11h00",
   "estado": "aguardando_aprovacao",
   "nota_ajuste": null,
-  "legenda": "Sábado, 8h da manhã. A furadeira do vizinho. 🔩😤\n\nPelo menos uma coisa boa acontece nessa hora: no Standard, a CoinPilot faz o check-in e a coleta das moedas diárias às 8h (computador ligado e Chrome aberto).\n\nMarca aqui o seu vizinho 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #humor #vizinho #sabado",
+  "legenda": "Segunda-feira. De novo. 😴☕\n\nA semana pode até começar devagar, mas a rodada das moedas não atrasa: no Standard, check-in e coleta das moedas diárias todo dia às 8h (computador ligado e Chrome aberto).\n\nComo está a sua segunda até agora? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #segundafeira #humor",
   "arquivos": [
-   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-05_reel4_r26_furadeira_do_vizinho.mp4"
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-07_reel3_r32_segunda_feira.mp4"
   ],
-  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-05_reel4_r26_furadeira_do_vizinho_capa.jpg",
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-07_reel3_r32_segunda_feira_capa.jpg",
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "V27",
+  "id": "2026-12-07_reel1_r33_precisa_do_chrome",
+  "titulo": "pergunta frequente: precisa deixar o computador ligado e o Chrome aberto?",
+  "formato": "Reel tipo A",
+  "serie": "Pilot responde",
+  "duracao_s": 24,
+  "publicacao": "07/12/2026 às 13h15",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Precisa deixar o Chrome aberto? Precisa, sim. 💻\n\nA CoinPilot é uma extensão: ela faz a rotina no Chrome do seu computador. Então, no horário da rodada, o computador precisa estar ligado e o Chrome aberto. E tudo o que ela fez fica no histórico.\n\nTem outra dúvida? Manda nos comentários que o Pilot responde 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotResponde #duvidas #automacao",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-07_reel1_r33_precisa_do_chrome.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-07_reel1_r33_precisa_do_chrome_capa.jpg",
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "V28",
+  "id": "2026-12-07_reel4_r37_carta_papai_noel",
+  "titulo": "carta de Natal: o pedido de alguém que faça o check-in todo dia já foi atendido",
+  "formato": "Reel tipo A",
+  "serie": "As aventuras do Pilot",
+  "duracao_s": 28,
+  "publicacao": "07/12/2026 às 16h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Querido Papai Noel... 🎅✉️\n\nEsse ano o Pilot pediu alguém que fizesse o check-in das moedas por ele todo dia. Pedido atendido: no Standard, a rodada é todo dia às 8h (computador ligado e Chrome aberto); no Premium, a rotina completa no horário que você escolher.\n\nE você, o que vai pedir esse ano? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #AsAventurasDoPilot #natal #dezembro",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-07_reel4_r37_carta_papai_noel.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-07_reel4_r37_carta_papai_noel_capa.jpg",
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I16",
+  "id": "2026-12-07_img2_l6_verdade_ou_mito",
+  "titulo": "Verdade ou mito?",
+  "formato": "Imagem",
+  "serie": "Pilot explica",
+  "duracao_s": null,
+  "publicacao": "07/12/2026 às 18h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Verdade ou mito? 🤔\n\n❌ Gasta as minhas moedas: MITO.\n✅ Precisa do computador ligado e do Chrome aberto: VERDADE.\n✅ No Premium eu escolho o horário: VERDADE.\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #verdadeoumito",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-07_img2_l6_verdade_ou_mito.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I17",
+  "id": "2026-12-08_img1_l6_antes_de_viajar",
+  "titulo": "Vai viajar? Leia antes.",
+  "formato": "Imagem",
+  "serie": "Pilot explica",
+  "duracao_s": null,
+  "publicacao": "08/12/2026 às 09h00",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Vai viajar nas férias? 🧳\n\nA CoinPilot faz a rotina no Chrome do seu computador. Pra rodada acontecer, ele precisa estar ligado e com o Chrome aberto. E o histórico mostra tudo o que foi feito.\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #ferias #fimdeano",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-08_img1_l6_antes_de_viajar.jpg"
+  ],
+  "capa": null,
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "V29",
+  "id": "2026-12-08_reel3_r34_metas_2027",
+  "titulo": "metas de ano novo: a meta de não esquecer o check-in já está resolvida",
+  "formato": "Reel tipo A",
+  "serie": "Rotina do Pilot",
+  "duracao_s": 25,
+  "publicacao": "08/12/2026 às 11h00",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Metas pra 2027: academia, ler mais, dormir cedo... 📝\n\nE nunca mais esquecer o check-in das moedas. Essa já está resolvida: no Standard, a rodada é todo dia às 8h; no Premium, a rotina completa no horário que você escolher.\n\nQual é a sua meta número 1 pra 2027? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #metas2027 #anonovo",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-08_reel3_r34_metas_2027.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-08_reel3_r34_metas_2027_capa.jpg",
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "V30",
+  "id": "2026-12-08_reel1_r36_verdade_ou_mito",
+  "titulo": "verdade ou mito: gasta moedas? precisa do PC ligado? Premium escolhe o horário?",
+  "formato": "Reel tipo A",
+  "serie": "Pilot explica",
+  "duracao_s": 29,
+  "publicacao": "08/12/2026 às 13h15",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Verdade ou mito? 🤔\n\n❌ A CoinPilot gasta as minhas moedas: MITO. Ela nunca gasta nem troca.\n✅ Precisa do computador ligado e do Chrome aberto: VERDADE.\n✅ No Premium eu escolho o horário: VERDADE.\n\nQuer mais uma rodada? Manda a sua pergunta 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #verdadeoumito",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-08_reel1_r36_verdade_ou_mito.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-08_reel1_r36_verdade_ou_mito_capa.jpg",
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "V31",
+  "id": "2026-12-08_reel4_r35_antes_de_viajar",
+  "titulo": "férias de fim de ano: a rodada depende do computador ligado e do Chrome aberto",
+  "formato": "Reel tipo A",
+  "serie": "Pilot explica",
+  "duracao_s": 26,
+  "publicacao": "08/12/2026 às 16h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Vai viajar nas férias de fim de ano? 🧳🏖️\n\nAntes, vale saber: a CoinPilot faz a rotina no Chrome do seu computador. Para a rodada acontecer, o computador precisa estar ligado e o Chrome aberto. E o histórico mostra tudo o que foi feito.\n\nPra onde você vai nessas férias? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #ferias #fimdeano",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-08_reel4_r35_antes_de_viajar.mp4"
+  ],
+  "capa": "C:\\Users\\donel\\CoinPilot-midia\\revisao\\capas\\2026-12-08_reel4_r35_antes_de_viajar_capa.jpg",
+  "enviado_chat": null,
+  "grandes": []
+ },
+ {
+  "codigo": "I18",
+  "id": "2026-12-08_img2_l6_metas_2027",
+  "titulo": "Metas pra 2027",
+  "formato": "Imagem",
+  "serie": "Rotina do Pilot",
+  "duracao_s": null,
+  "publicacao": "08/12/2026 às 18h30",
+  "estado": "aguardando_aprovacao",
+  "nota_ajuste": null,
+  "legenda": "Metas pra 2027. 📝\n\nAcademia? A confirmar. Ler mais? Quem sabe.\nCheck-in das moedas? Já está no automático: no Standard, todo dia às 8h; no Premium, no horário que você escolher.\n\nQual é a sua meta número 1? 👇\n\ncoinpilot.com.br\n\n#CoinPilot #RotinaDoPilot #metas2027 #anonovo",
+  "arquivos": [
+   "C:\\Users\\donel\\CoinPilot-midia\\midia\\2026-12-08_img2_l6_metas_2027.jpg"
+  ],
+  "capa": null,
   "enviado_chat": null,
   "grandes": []
  }

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T00:00:51.157Z",
+ "quando": "2026-12-04T02:40:38.619Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-03 21:00",
-   "tipo": "reel",
-   "item": "2026-12-03_reel2_r22_primeiro_dia_academia",
-   "estado": "agendado"
-  },
   {
    "horario": "2026-12-04 09:00",
    "tipo": "imagem",
@@ -81,7 +75,7 @@
    "horario": "2026-12-05 11:00",
    "tipo": "reel",
    "item": "2026-12-05_reel3_r28_pontual",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-05 13:15",

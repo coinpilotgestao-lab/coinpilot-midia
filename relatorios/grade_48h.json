@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T22:10:05.206Z",
+ "quando": "2026-12-04T00:00:51.157Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-03": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-03 18:30",
-   "tipo": "imagem",
-   "item": "2026-12-03_img2_l4_planos_moedas",
-   "estado": "publicado"
-  },
   {
    "horario": "2026-12-03 21:00",
    "tipo": "reel",
@@ -106,6 +100,12 @@
    "tipo": "imagem",
    "item": "2026-12-05_img2_l5_standard_ou_premium",
    "estado": "agendado"
+  },
+  {
+   "horario": "2026-12-05 21:00",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
   }
  ]
 }

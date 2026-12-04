@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T18:15:16.889Z",
+ "quando": "2026-12-04T19:32:04.532Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-04": {
@@ -100,6 +100,12 @@
    "tipo": "reel",
    "item": null,
    "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-06 16:30",
+   "tipo": "reel",
+   "item": "2026-12-06_reel4_r30_domingo_no_sofa",
+   "estado": "aprovado"
   }
  ]
 }

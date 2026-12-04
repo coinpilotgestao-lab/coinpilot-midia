@@ -1108,10 +1108,12 @@
    "chave": "7216f8dbfff0b558",
    "agendado_em": "2026-12-03T17:22:23.419Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-04T14:45:00.000Z",
     "buffer_id": "6b11a5501ce1754c00d90859",
-    "agendado_em": "2026-12-03T17:22:24.480Z"
+    "agendado_em": "2026-12-03T17:22:24.480Z",
+    "publicado_em": "2026-12-04T16:21:29.456Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715460084209356038"
    },
    "publicado_em": "2026-12-04T14:35:23.844Z",
    "link": "https://www.instagram.com/reel/Dgh4A2XRZKy/"
@@ -1548,7 +1550,13 @@
    "codigo": "V25",
    "buffer_id": "6b12cfabe4daf1cde2d472fe",
    "chave": "59146922ef75d410",
-   "agendado_em": "2026-12-04T14:35:23.735Z"
+   "agendado_em": "2026-12-04T14:35:23.735Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-05T20:15:00.000Z",
+    "buffer_id": "6b12e889955a075d98abec22",
+    "agendado_em": "2026-12-04T16:21:29.170Z"
+   }
   },
   {
    "id": "2026-12-05_img2_agenda_seu_jeito",

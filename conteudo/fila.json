@@ -1287,10 +1287,12 @@
    "chave": "790ecdfa2a6306dc",
    "agendado_em": "2026-12-03T06:19:31.513Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-04T22:15:00.000Z",
     "buffer_id": "6b1109f5d3dcc50e951f360e",
-    "agendado_em": "2026-12-03T06:19:33.745Z"
+    "agendado_em": "2026-12-03T06:19:33.745Z",
+    "publicado_em": "2026-12-04T23:12:18.327Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715575875172912392"
    },
    "publicado_em": "2026-12-04T22:08:56.085Z",
    "link": "https://www.instagram.com/p/DgirNLlGzht/"
@@ -1716,7 +1718,13 @@
    "codigo": "V20",
    "buffer_id": "6b1339f7553e4aa09cc24507",
    "chave": "2d9fecf14bb19667",
-   "agendado_em": "2026-12-04T22:08:55.926Z"
+   "agendado_em": "2026-12-04T22:08:55.926Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-06T14:45:00.000Z",
+    "buffer_id": "6b1348d2553e4aa09cc9a2f1",
+    "agendado_em": "2026-12-04T23:12:18.187Z"
+   }
   },
   {
    "id": "2026-12-06_reel1_tarefas_quiz",

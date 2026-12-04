@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T10:32:53.444Z",
+ "quando": "2026-12-04T12:22:27.797Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-04": {
@@ -33,7 +33,7 @@
    "horario": "2026-12-04 09:00",
    "tipo": "imagem",
    "item": "2026-12-04_img1_l4_dormiu_demais",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-04 11:00",
@@ -81,7 +81,7 @@
    "horario": "2026-12-05 13:15",
    "tipo": "reel",
    "item": "2026-12-05_reel1_r23_churrasco_de_sabado",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-05 16:30",
@@ -100,6 +100,12 @@
    "tipo": "reel",
    "item": null,
    "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-06 09:00",
+   "tipo": "imagem",
+   "item": "2026-12-06_img1_l4_domingo_praia",
+   "estado": "aprovado"
   }
  ]
 }

@@ -1024,7 +1024,7 @@
      "Dormiu demais? O check-in não."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I09",
    "versao": 2,
@@ -1036,7 +1036,9 @@
     "data": "2026-12-04T12:45:00.000Z",
     "buffer_id": "6b1109f55b599d9ceab499d8",
     "agendado_em": "2026-12-03T06:19:33.487Z"
-   }
+   },
+   "publicado_em": "2026-12-04T12:22:27.335Z",
+   "link": "https://www.instagram.com/p/DghqSygFVeH/"
   },
   {
    "id": "2026-12-04_reel3_r13_trinta_horas",
@@ -1497,9 +1499,12 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V24"
+   "codigo": "V24",
+   "buffer_id": "6b12b083de3aca96b11d3862",
+   "chave": "41907f38b64435ea",
+   "agendado_em": "2026-12-04T12:22:27.148Z"
   },
   {
    "id": "2026-12-05_reel4_r26_furadeira_do_vizinho",

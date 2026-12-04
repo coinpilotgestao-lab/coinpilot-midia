@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-04T10:24:51.106Z",
+ "quando": "2026-12-04T10:32:53.445Z",
  "teste": false,
  "modo": "automatica",
- "auto_aprovados": 0,
+ "auto_aprovados": 10,
  "criados": 0,
  "removidos_sem_aprovacao": 0,
  "naFila": 8,

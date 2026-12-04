@@ -1837,7 +1837,7 @@
      "Segunda começou. As moedas também."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I15"
   },
@@ -1867,7 +1867,7 @@
      "A segunda continua difícil. As moedas, não. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V26"
   },
@@ -1911,7 +1911,7 @@
      "Tem outra dúvida? Manda nos comentários. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V27"
   },
@@ -1941,7 +1941,7 @@
      "Valeu, Papai Noel! coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V28"
   },
@@ -1980,7 +1980,7 @@
      "Verdade ou mito?"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I16"
   },
@@ -2019,7 +2019,7 @@
      "Vai viajar? Leia antes."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I17"
   },
@@ -2049,7 +2049,7 @@
      "Uma meta a menos pro ano que vem. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V29"
   },
@@ -2079,7 +2079,7 @@
      "Quer mais uma rodada? Manda a sua pergunta. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V30"
   },
@@ -2109,7 +2109,7 @@
      "Agora sim: boas férias! coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "V31"
   },
@@ -2134,7 +2134,7 @@
      "Metas pra 2027."
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "aprovado",
    "linha": "direcao_criativa_v2",
    "codigo": "I18"
   }

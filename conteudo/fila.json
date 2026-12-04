@@ -1032,10 +1032,12 @@
    "chave": "be5bbcf92aa9c062",
    "agendado_em": "2026-12-03T06:19:31.144Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-04T12:45:00.000Z",
     "buffer_id": "6b1109f55b599d9ceab499d8",
-    "agendado_em": "2026-12-03T06:19:33.487Z"
+    "agendado_em": "2026-12-03T06:19:33.487Z",
+    "publicado_em": "2026-12-04T14:35:25.367Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715429118480895240"
    },
    "publicado_em": "2026-12-04T12:22:27.335Z",
    "link": "https://www.instagram.com/p/DghqSygFVeH/"
@@ -1099,7 +1101,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V18",
    "buffer_id": "6b11a54fd7c7b7aee4eddf9b",
@@ -1110,7 +1112,9 @@
     "data": "2026-12-04T14:45:00.000Z",
     "buffer_id": "6b11a5501ce1754c00d90859",
     "agendado_em": "2026-12-03T17:22:24.480Z"
-   }
+   },
+   "publicado_em": "2026-12-04T14:35:23.844Z",
+   "link": "https://www.instagram.com/reel/Dgh4A2XRZKy/"
   },
   {
    "id": "2026-12-04_reel1_protecoes",
@@ -1504,7 +1508,13 @@
    "codigo": "V24",
    "buffer_id": "6b12b083de3aca96b11d3862",
    "chave": "41907f38b64435ea",
-   "agendado_em": "2026-12-04T12:22:27.148Z"
+   "agendado_em": "2026-12-04T12:22:27.148Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-05T17:00:00.000Z",
+    "buffer_id": "6b12cfad27b613328e97ebb6",
+    "agendado_em": "2026-12-04T14:35:25.259Z"
+   }
   },
   {
    "id": "2026-12-05_reel4_r26_furadeira_do_vizinho",
@@ -1533,9 +1543,12 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V25"
+   "codigo": "V25",
+   "buffer_id": "6b12cfabe4daf1cde2d472fe",
+   "chave": "59146922ef75d410",
+   "agendado_em": "2026-12-04T14:35:23.735Z"
   },
   {
    "id": "2026-12-05_img2_agenda_seu_jeito",

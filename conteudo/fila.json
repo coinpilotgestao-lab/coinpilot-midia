@@ -1279,7 +1279,7 @@
      "Dia de perna. De clicar, não."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I10",
    "versao": 2,
@@ -1291,7 +1291,9 @@
     "data": "2026-12-04T22:15:00.000Z",
     "buffer_id": "6b1109f5d3dcc50e951f360e",
     "agendado_em": "2026-12-03T06:19:33.745Z"
-   }
+   },
+   "publicado_em": "2026-12-04T22:08:56.085Z",
+   "link": "https://www.instagram.com/p/DgirNLlGzht/"
   },
   {
    "id": "2026-12-04_reel2_um_dia",
@@ -1709,9 +1711,12 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V20"
+   "codigo": "V20",
+   "buffer_id": "6b1339f7553e4aa09cc24507",
+   "chave": "2d9fecf14bb19667",
+   "agendado_em": "2026-12-04T22:08:55.926Z"
   },
   {
    "id": "2026-12-06_reel1_tarefas_quiz",

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T19:32:04.532Z",
+ "quando": "2026-12-04T21:07:50.135Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-04": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-04 16:30",
-   "tipo": "reel",
-   "item": "2026-12-04_reel4_r25_amigo_secreto",
-   "estado": "agendado"
-  },
   {
    "horario": "2026-12-04 18:30",
    "tipo": "imagem",
@@ -87,7 +81,7 @@
    "horario": "2026-12-06 09:00",
    "tipo": "imagem",
    "item": "2026-12-06_img1_l4_domingo_praia",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-06 11:00",

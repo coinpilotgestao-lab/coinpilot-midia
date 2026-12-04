@@ -1225,18 +1225,22 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V22",
    "buffer_id": "6b11ce53ee1c4715d3f5d24d",
    "chave": "940bc462ccd4a3fa",
    "agendado_em": "2026-12-03T20:17:23.526Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-04T20:15:00.000Z",
     "buffer_id": "6b11ce54ec832d74e3108ab7",
-    "agendado_em": "2026-12-03T20:17:24.221Z"
-   }
+    "agendado_em": "2026-12-03T20:17:24.221Z",
+    "publicado_em": "2026-12-04T21:07:50.067Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715545016751394069"
+   },
+   "publicado_em": "2026-12-04T21:07:49.311Z",
+   "link": "https://www.instagram.com/reel/Dgidjr6hCXi/"
   },
   {
    "id": "2026-12-04_img2_premium_completo",
@@ -1664,10 +1668,19 @@
      "Domingo é pra praia."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I12",
-   "versao": 2
+   "versao": 2,
+   "buffer_id": "6b132ba56a4ff8487fb88627",
+   "chave": "3d5e27c860bb5298",
+   "agendado_em": "2026-12-04T21:07:49.177Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-06T12:45:00.000Z",
+    "buffer_id": "6b132ba56a4ff8487fb88682",
+    "agendado_em": "2026-12-04T21:07:49.933Z"
+   }
   },
   {
    "id": "2026-12-06_reel3_r20_domingo_de_praia",

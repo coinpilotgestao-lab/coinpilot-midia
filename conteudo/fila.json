@@ -1576,10 +1576,12 @@
    "chave": "59146922ef75d410",
    "agendado_em": "2026-12-04T14:35:23.735Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-05T20:15:00.000Z",
     "buffer_id": "6b12e889955a075d98abec22",
-    "agendado_em": "2026-12-04T16:21:29.170Z"
+    "agendado_em": "2026-12-04T16:21:29.170Z",
+    "publicado_em": "2026-12-05T21:04:15.356Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715916087950462229"
    },
    "publicado_em": "2026-12-05T20:11:53.723Z",
    "link": "https://www.instagram.com/reel/DglCOpLAVQ-/"
@@ -2011,7 +2013,13 @@
    "codigo": "V26",
    "buffer_id": "6b1470091c202fc1dc1d4a86",
    "chave": "3365dccbdbd07268",
-   "agendado_em": "2026-12-05T20:11:53.492Z"
+   "agendado_em": "2026-12-05T20:11:53.492Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-07T14:45:00.000Z",
+    "buffer_id": "6b147c4f917a597feb5ac1b2",
+    "agendado_em": "2026-12-05T21:04:15.185Z"
+   }
   },
   {
    "id": "2026-12-07_reel1_fim_de_semana",

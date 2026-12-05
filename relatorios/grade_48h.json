@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T20:11:54.695Z",
+ "quando": "2026-12-05T21:04:15.408Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-05": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-05 16:30",
-   "tipo": "reel",
-   "item": "2026-12-05_reel4_r26_furadeira_do_vizinho",
-   "estado": "publicado"
-  },
   {
    "horario": "2026-12-05 18:30",
    "tipo": "imagem",

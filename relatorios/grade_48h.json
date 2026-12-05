@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T00:10:46.307Z",
+ "quando": "2026-12-05T01:46:49.233Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-04": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-04 21:00",
-   "tipo": "reel",
-   "item": "2026-12-04_reel2_r31_devagar_e_sempre",
-   "estado": "publicado"
-  },
   {
    "horario": "2026-12-05 09:00",
    "tipo": "imagem",

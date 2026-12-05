@@ -1376,10 +1376,12 @@
    "chave": "5747b7a669ad9f8b",
    "agendado_em": "2026-12-03T22:10:04.672Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-05T00:45:00.000Z",
     "buffer_id": "6b1202b22171fcbd6bf08389",
-    "agendado_em": "2026-12-04T00:00:51.008Z"
+    "agendado_em": "2026-12-04T00:00:51.008Z",
+    "publicado_em": "2026-12-05T01:46:49.213Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715614607389347092"
    },
    "publicado_em": "2026-12-05T00:10:45.851Z",
    "link": "https://www.instagram.com/reel/Dgi8idPzABw/"
@@ -1773,7 +1775,13 @@
    "codigo": "V21",
    "buffer_id": "6b135685440ea31429451220",
    "chave": "706db8b32e3b9959",
-   "agendado_em": "2026-12-05T00:10:45.683Z"
+   "agendado_em": "2026-12-05T00:10:45.683Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-06T20:15:00.000Z",
+    "buffer_id": "6b136d08eaa13026b62c2a3b",
+    "agendado_em": "2026-12-05T01:46:49.062Z"
+   }
   },
   {
    "id": "2026-12-06_img2_pergunta_horario",

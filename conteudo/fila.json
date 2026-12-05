@@ -1627,7 +1627,7 @@
      "Cada Moeda = 1 conta sua."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I13",
    "versao": 2,
@@ -1639,7 +1639,9 @@
     "data": "2026-12-05T22:15:00.000Z",
     "buffer_id": "6b110e2bd3dcc50e9520db91",
     "agendado_em": "2026-12-03T06:38:07.192Z"
-   }
+   },
+   "publicado_em": "2026-12-05T22:01:55.902Z",
+   "link": "https://www.instagram.com/p/DglQDfUHUvi/"
   },
   {
    "id": "2026-12-05_reel2_agenda_premium",
@@ -2061,9 +2063,12 @@
      "Tem outra dúvida? Manda nos comentários. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V27"
+   "codigo": "V27",
+   "buffer_id": "6b1489d36f7991d6c5e874ae",
+   "chave": "a0ec61c199e44e45",
+   "agendado_em": "2026-12-05T22:01:55.671Z"
   },
   {
    "id": "2026-12-07_reel4_r37_carta_papai_noel",

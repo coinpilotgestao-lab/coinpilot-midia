@@ -1652,6 +1652,38 @@
    "substituido_por": "linha criativa nova (direcao_criativa_v2)"
   },
   {
+   "id": "2026-12-05_reel2_r38_como_usar",
+   "tipo": "reel",
+   "tema": "r38_como_usar",
+   "data": "2026-12-06T00:00:00.000Z",
+   "arquivos": [
+    "2026-12-05_reel2_r38_como_usar.mp4"
+   ],
+   "legenda": "Como usar a CoinPilot em 4 passos 📌\n\n1️⃣ Deixe o AliExpress aberto e logado no seu Chrome. Na CoinPilot, abra a aba Contas e clique em \"Vincular a conta aberta\". A CoinPilot só trabalha nas contas vinculadas.\n2️⃣ Na aba Início, ligue as coletas que você quer (o check-in diário é de todos os planos).\n3️⃣ Em Ajustes, escolha quando rodar (no Standard, todo dia às 8h).\n4️⃣ Clique em \"Rodar agora\" ou espere o horário, com o computador ligado e o Chrome aberto.\n\nSalva este vídeo pra consultar depois 👇\n\ncoinpilot.com.br\n\n#CoinPilot #PilotExplica #tutorial #comousar",
+   "capa_s": 1.2,
+   "ficha": {
+    "serie": "Pilot explica",
+    "formato": "Reel tipo B",
+    "tema": "tutorial: como usar a CoinPilot em 4 passos (vincular a conta, ligar coletas, horário, rodar)",
+    "objetivo": "vídeo fixado: ensinar o cliente novo a usar a extensão, começando por vincular a conta do AliExpress",
+    "duracao": "46 s",
+    "ideia": "o Pilot no palco: \"acabou de assinar? Em 4 passos eu te mostro\"",
+    "estrutura": "tutorial em passos com as telas reais da extensão",
+    "roteiro": [
+     "Acabou de assinar a CoinPilot? Em quatro passos eu te mostro como usar.",
+     "Passo um: deixe o AliExpress aberto e logado no seu Chrome. Na CoinPilot, abra a aba Contas e clique em Vincular a conta aberta.",
+     "Pronto, conta vinculada. A CoinPilot só trabalha nas contas vinculadas, e assim cuida de cada uma com segurança.",
+     "Passo dois: na aba Início, ligue as coletas que você quer. O check-in diário é de todos os planos.",
+     "Passo três: em Ajustes, escolha quando rodar. No Standard, é todo dia às oito.",
+     "Passo quatro: clique em Rodar agora ou espere o horário, com o computador ligado e o Chrome aberto.",
+     "Salva esse vídeo pra consultar depois. coinpilot.com.br"
+    ]
+   },
+   "estado": "aguardando_aprovacao",
+   "linha": "direcao_criativa_v2",
+   "codigo": "V32"
+  },
+  {
    "id": "2026-12-06_img1_primeiros_passos",
    "tipo": "carrossel",
    "tema": "primeiros_passos",

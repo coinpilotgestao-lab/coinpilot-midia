@@ -1421,7 +1421,7 @@
      "Sábado é de churrasco."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I11",
    "versao": 2,
@@ -1433,7 +1433,9 @@
     "data": "2026-12-05T12:45:00.000Z",
     "buffer_id": "6b1109f56393f7b525e77a25",
     "agendado_em": "2026-12-03T06:19:33.970Z"
-   }
+   },
+   "publicado_em": "2026-12-05T12:08:52.175Z",
+   "link": "https://www.instagram.com/p/DgkPAjsIaJZ/"
   },
   {
    "id": "2026-12-05_reel3_r28_pontual",
@@ -1818,10 +1820,13 @@
      "Chegou do treino? Rodar agora."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
    "codigo": "I14",
-   "versao": 2
+   "versao": 2,
+   "buffer_id": "6b13fed3c85efce53b0625b3",
+   "chave": "9a8b51aca424f8f9",
+   "agendado_em": "2026-12-05T12:08:51.995Z"
   },
   {
    "id": "2026-12-06_reel2_instalar",

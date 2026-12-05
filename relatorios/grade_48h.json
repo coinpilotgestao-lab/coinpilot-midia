@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T11:13:09.657Z",
+ "quando": "2026-12-05T12:08:52.608Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-05": {
@@ -33,7 +33,7 @@
    "horario": "2026-12-05 09:00",
    "tipo": "imagem",
    "item": "2026-12-05_img1_l4_churrasco_premium",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-05 11:00",
@@ -93,12 +93,18 @@
    "horario": "2026-12-06 18:30",
    "tipo": "imagem",
    "item": "2026-12-06_img2_l5_rodar_agora",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-06 21:00",
    "tipo": "reel",
    "item": "2026-12-06_reel2_r27_tres_coisas_nunca",
+   "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-07 09:00",
+   "tipo": "imagem",
+   "item": "2026-12-07_img1_l6_segunda_comecou",
    "estado": "aprovado"
   }
  ]

@@ -1679,9 +1679,10 @@
      "Salva esse vídeo pra consultar depois. coinpilot.com.br"
     ]
    },
-   "estado": "aguardando_aprovacao",
+   "estado": "bloqueado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V32"
+   "codigo": "V32",
+   "erro": "cita AliExpress"
   },
   {
    "id": "2026-12-06_img1_primeiros_passos",

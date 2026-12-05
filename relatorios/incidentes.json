@@ -1,5 +1,14 @@
 {
- "ativos": {},
+ "ativos": {
+  "tecnica|2026-12-05_reel2_r38_como_usar: bloqueado na aprovação automática (cita AliExpress)": {
+   "tipo": "tecnica",
+   "msg": "2026-12-05_reel2_r38_como_usar: bloqueado na aprovação automática (cita AliExpress)",
+   "primeira": "2026-12-05T18:40:41.171Z",
+   "ultima": "2026-12-05T18:40:41.171Z",
+   "seguidas": 1,
+   "avisado_em": null
+  }
+ },
  "historico": [
   {
    "tipo": "sem_conteudo",

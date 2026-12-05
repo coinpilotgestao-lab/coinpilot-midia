@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T17:59:43.121Z",
+ "quando": "2026-12-05T18:40:42.325Z",
  "teste": false,
  "modo": "automatica",
  "auto_aprovados": 0,
@@ -11,6 +11,8 @@
   "na_fila": 8,
   "atraso_min": 45
  },
- "alertas": [],
+ "alertas": [
+  "2026-12-05_reel2_r38_como_usar: bloqueado na aprovação automática (cita AliExpress)"
+ ],
  "avisos": []
 }

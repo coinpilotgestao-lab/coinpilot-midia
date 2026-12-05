@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T16:02:05.052Z",
+ "quando": "2026-12-05T17:07:28.067Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -132,6 +132,12 @@
    "tipo": "reel",
    "horario": "2026-12-05 11:00",
    "link": "https://www.instagram.com/reel/Dgkc1N4AhpZ/"
+  },
+  {
+   "id": "2026-12-05_reel1_r23_churrasco_de_sabado",
+   "tipo": "reel",
+   "horario": "2026-12-05 13:15",
+   "link": "https://www.instagram.com/reel/Dgkr3SNhKNM/"
   }
  ],
  "perdidos": [],

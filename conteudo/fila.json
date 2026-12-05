@@ -1635,10 +1635,12 @@
    "chave": "e8d10616dd9fa95f",
    "agendado_em": "2026-12-03T06:38:06.738Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-05T22:15:00.000Z",
     "buffer_id": "6b110e2bd3dcc50e9520db91",
-    "agendado_em": "2026-12-03T06:38:07.192Z"
+    "agendado_em": "2026-12-03T06:38:07.192Z",
+    "publicado_em": "2026-12-05T22:59:48.830Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715946977803914503"
    },
    "publicado_em": "2026-12-05T22:01:55.902Z",
    "link": "https://www.instagram.com/p/DglQDfUHUvi/"
@@ -2068,7 +2070,13 @@
    "codigo": "V27",
    "buffer_id": "6b1489d36f7991d6c5e874ae",
    "chave": "a0ec61c199e44e45",
-   "agendado_em": "2026-12-05T22:01:55.671Z"
+   "agendado_em": "2026-12-05T22:01:55.671Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-07T17:00:00.000Z",
+    "buffer_id": "6b149764b4760ec00e2331b4",
+    "agendado_em": "2026-12-05T22:59:48.737Z"
+   }
   },
   {
    "id": "2026-12-07_reel4_r37_carta_papai_noel",

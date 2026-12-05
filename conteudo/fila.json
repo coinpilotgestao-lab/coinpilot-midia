@@ -1569,7 +1569,7 @@
      "CoinPilot. Simplifique sua rotina. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V25",
    "buffer_id": "6b12cfabe4daf1cde2d472fe",
@@ -1580,7 +1580,9 @@
     "data": "2026-12-05T20:15:00.000Z",
     "buffer_id": "6b12e889955a075d98abec22",
     "agendado_em": "2026-12-04T16:21:29.170Z"
-   }
+   },
+   "publicado_em": "2026-12-05T20:11:53.723Z",
+   "link": "https://www.instagram.com/reel/DglCOpLAVQ-/"
   },
   {
    "id": "2026-12-05_img2_agenda_seu_jeito",
@@ -2004,9 +2006,12 @@
      "A segunda continua difícil. As moedas, não. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V26"
+   "codigo": "V26",
+   "buffer_id": "6b1470091c202fc1dc1d4a86",
+   "chave": "3365dccbdbd07268",
+   "agendado_em": "2026-12-05T20:11:53.492Z"
   },
   {
    "id": "2026-12-07_reel1_fim_de_semana",

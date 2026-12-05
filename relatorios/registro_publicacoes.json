@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T19:14:18.185Z",
+ "quando": "2026-12-05T20:11:54.695Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -138,6 +138,12 @@
    "tipo": "reel",
    "horario": "2026-12-05 13:15",
    "link": "https://www.instagram.com/reel/Dgkr3SNhKNM/"
+  },
+  {
+   "id": "2026-12-05_reel4_r26_furadeira_do_vizinho",
+   "tipo": "reel",
+   "horario": "2026-12-05 16:30",
+   "link": "https://www.instagram.com/reel/DglCOpLAVQ-/"
   }
  ],
  "perdidos": [

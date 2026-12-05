@@ -1,13 +1,8 @@
 {
- "quando": "2026-12-05T18:40:41.171Z",
- "status": "instavel",
+ "quando": "2026-12-05T19:14:17.123Z",
+ "status": "ok",
  "erro_execucao": null,
- "problemas": [
-  {
-   "tipo": "tecnica",
-   "msg": "2026-12-05_reel2_r38_como_usar: bloqueado na aprovação automática (cita AliExpress)"
-  }
- ],
+ "problemas": [],
  "avisos": [],
  "emails_nesta_execucao": []
 }

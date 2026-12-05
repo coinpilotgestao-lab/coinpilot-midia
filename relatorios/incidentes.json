@@ -1,14 +1,5 @@
 {
- "ativos": {
-  "tecnica|2026-12-05_reel2_r38_como_usar: bloqueado na aprovação automática (cita AliExpress)": {
-   "tipo": "tecnica",
-   "msg": "2026-12-05_reel2_r38_como_usar: bloqueado na aprovação automática (cita AliExpress)",
-   "primeira": "2026-12-05T18:40:41.171Z",
-   "ultima": "2026-12-05T18:40:41.171Z",
-   "seguidas": 1,
-   "avisado_em": null
-  }
- },
+ "ativos": {},
  "historico": [
   {
    "tipo": "sem_conteudo",
@@ -153,6 +144,15 @@
    "seguidas": 1,
    "avisado_em": null,
    "resolvido_em": "2026-12-03T06:41:32.349Z"
+  },
+  {
+   "tipo": "tecnica",
+   "msg": "2026-12-05_reel2_r38_como_usar: bloqueado na aprovação automática (cita AliExpress)",
+   "primeira": "2026-12-05T18:40:41.171Z",
+   "ultima": "2026-12-05T18:40:41.171Z",
+   "seguidas": 1,
+   "avisado_em": null,
+   "resolvido_em": "2026-12-05T19:14:17.123Z"
   }
  ]
 }

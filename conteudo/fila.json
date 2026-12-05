@@ -1369,7 +1369,7 @@
      "Devagar e sempre. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V19",
    "buffer_id": "6b11e8bcf80adeaeb7cbb001",
@@ -1380,7 +1380,9 @@
     "data": "2026-12-05T00:45:00.000Z",
     "buffer_id": "6b1202b22171fcbd6bf08389",
     "agendado_em": "2026-12-04T00:00:51.008Z"
-   }
+   },
+   "publicado_em": "2026-12-05T00:10:45.851Z",
+   "link": "https://www.instagram.com/reel/Dgi8idPzABw/"
   },
   {
    "id": "2026-12-05_img1_dica_rodar_agora",
@@ -1766,9 +1768,12 @@
      "Agora, licença, que o sofá me chama. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V21"
+   "codigo": "V21",
+   "buffer_id": "6b135685440ea31429451220",
+   "chave": "706db8b32e3b9959",
+   "agendado_em": "2026-12-05T00:10:45.683Z"
   },
   {
    "id": "2026-12-06_img2_pergunta_horario",

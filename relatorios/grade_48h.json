@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T23:12:18.342Z",
+ "quando": "2026-12-05T00:10:46.307Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-04": {
@@ -33,7 +33,7 @@
    "horario": "2026-12-04 21:00",
    "tipo": "reel",
    "item": "2026-12-04_reel2_r31_devagar_e_sempre",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-05 09:00",
@@ -93,12 +93,18 @@
    "horario": "2026-12-06 16:30",
    "tipo": "reel",
    "item": "2026-12-06_reel4_r30_domingo_no_sofa",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-06 18:30",
    "tipo": "imagem",
    "item": "2026-12-06_img2_l5_rodar_agora",
+   "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-06 21:00",
+   "tipo": "reel",
+   "item": "2026-12-06_reel2_r27_tres_coisas_nunca",
    "estado": "aprovado"
   }
  ]

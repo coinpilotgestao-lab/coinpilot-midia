@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T23:12:18.342Z",
+ "quando": "2026-12-05T00:10:46.307Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -114,6 +114,12 @@
    "tipo": "post",
    "horario": "2026-12-04 18:30",
    "link": "https://www.instagram.com/p/DgirNLlGzht/"
+  },
+  {
+   "id": "2026-12-04_reel2_r31_devagar_e_sempre",
+   "tipo": "reel",
+   "horario": "2026-12-04 21:00",
+   "link": "https://www.instagram.com/reel/Dgi8idPzABw/"
   }
  ],
  "perdidos": [],

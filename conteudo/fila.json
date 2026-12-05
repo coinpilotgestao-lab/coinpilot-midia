@@ -1465,7 +1465,7 @@
      "Pontualidade é comigo mesmo. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V17",
    "versao": 2,
@@ -1473,11 +1473,15 @@
    "chave": "654b23795a55e78e",
    "agendado_em": "2026-12-04T02:40:37.047Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-05T14:45:00.000Z",
     "buffer_id": "6b12282687adb08dd0b8f1d5",
-    "agendado_em": "2026-12-04T02:40:38.418Z"
-   }
+    "agendado_em": "2026-12-04T02:40:38.418Z",
+    "publicado_em": "2026-12-05T15:00:29.743Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7715831081060011272"
+   },
+   "publicado_em": "2026-12-05T15:00:26.610Z",
+   "link": "https://www.instagram.com/reel/Dgkc1N4AhpZ/"
   },
   {
    "id": "2026-12-05_reel1_rodar_agora",
@@ -1876,9 +1880,18 @@
      "Eu cuido da rotina. A decisão é sempre sua. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V23"
+   "codigo": "V23",
+   "buffer_id": "6b14270713cbf22499fb01e2",
+   "chave": "06a2a53f5a128920",
+   "agendado_em": "2026-12-05T15:00:26.151Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-07T00:45:00.000Z",
+    "buffer_id": "6b14270da0f36ef161e97627",
+    "agendado_em": "2026-12-05T15:00:29.469Z"
+   }
   },
   {
    "id": "2026-12-07_img1_moedas_complementares",

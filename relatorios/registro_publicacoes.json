@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-05T13:26:14.404Z",
+ "quando": "2026-12-05T15:00:29.759Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -126,6 +126,12 @@
    "tipo": "post",
    "horario": "2026-12-05 09:00",
    "link": "https://www.instagram.com/p/DgkPAjsIaJZ/"
+  },
+  {
+   "id": "2026-12-05_reel3_r28_pontual",
+   "tipo": "reel",
+   "horario": "2026-12-05 11:00",
+   "link": "https://www.instagram.com/reel/Dgkc1N4AhpZ/"
   }
  ],
  "perdidos": [],

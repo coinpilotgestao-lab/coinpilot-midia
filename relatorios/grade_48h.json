@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-06T11:07:46.676Z",
+ "quando": "2026-12-06T12:03:25.359Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-06": {
@@ -100,6 +100,12 @@
    "tipo": "reel",
    "item": null,
    "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-08 09:00",
+   "tipo": "imagem",
+   "item": "2026-12-08_img1_l6_antes_de_viajar",
+   "estado": "aprovado"
   }
  ]
 }

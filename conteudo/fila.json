@@ -1838,10 +1838,12 @@
    "chave": "706db8b32e3b9959",
    "agendado_em": "2026-12-05T00:10:45.683Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-06T20:15:00.000Z",
     "buffer_id": "6b136d08eaa13026b62c2a3b",
-    "agendado_em": "2026-12-05T01:46:49.062Z"
+    "agendado_em": "2026-12-05T01:46:49.062Z",
+    "publicado_em": "2026-12-06T21:06:13.516Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7716287179428875541"
    },
    "publicado_em": "2026-12-06T20:12:03.960Z",
    "link": "https://www.instagram.com/reel/DgnnFbUTm7F/"
@@ -2215,7 +2217,13 @@
    "codigo": "I17",
    "buffer_id": "6b15c19353f3e69d92ea4a36",
    "chave": "0d5a8b4b8334dfee",
-   "agendado_em": "2026-12-06T20:12:03.798Z"
+   "agendado_em": "2026-12-06T20:12:03.798Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-08T12:45:00.000Z",
+    "buffer_id": "6b15ce4447f48793951e216a",
+    "agendado_em": "2026-12-06T21:06:13.174Z"
+   }
   },
   {
    "id": "2026-12-08_reel3_r34_metas_2027",

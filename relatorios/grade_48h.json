@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-06T12:03:25.359Z",
+ "quando": "2026-12-06T13:20:34.461Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-06": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-06 09:00",
-   "tipo": "imagem",
-   "item": "2026-12-06_img1_l4_domingo_praia",
-   "estado": "agendado"
-  },
   {
    "horario": "2026-12-06 11:00",
    "tipo": "reel",
@@ -87,7 +81,7 @@
    "horario": "2026-12-07 16:30",
    "tipo": "reel",
    "item": "2026-12-07_reel4_r37_carta_papai_noel",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-07 18:30",

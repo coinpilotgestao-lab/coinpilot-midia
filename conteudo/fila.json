@@ -1891,10 +1891,12 @@
    "chave": "9a8b51aca424f8f9",
    "agendado_em": "2026-12-05T12:08:51.995Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-06T22:15:00.000Z",
     "buffer_id": "6b1410f6d6128a66aca89b25",
-    "agendado_em": "2026-12-05T13:26:14.233Z"
+    "agendado_em": "2026-12-05T13:26:14.233Z",
+    "publicado_em": "2026-12-06T23:02:05.050Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7716318074663652628"
    },
    "publicado_em": "2026-12-06T22:04:03.068Z",
    "link": "https://www.instagram.com/p/Dgn0wMiiarz/"
@@ -2258,7 +2260,13 @@
    "codigo": "V29",
    "buffer_id": "6b15dbd2083dff6f3f79cfdc",
    "chave": "12fff85b7cd28a73",
-   "agendado_em": "2026-12-06T22:04:02.762Z"
+   "agendado_em": "2026-12-06T22:04:02.762Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-08T14:45:00.000Z",
+    "buffer_id": "6b15e96aae5ec0475a739708",
+    "agendado_em": "2026-12-06T23:02:03.911Z"
+   }
   },
   {
    "id": "2026-12-08_reel1_r36_verdade_ou_mito",

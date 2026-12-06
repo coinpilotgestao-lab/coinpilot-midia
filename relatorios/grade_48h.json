@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-06T22:04:03.561Z",
+ "quando": "2026-12-06T23:02:05.069Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-06": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-06 18:30",
-   "tipo": "imagem",
-   "item": "2026-12-06_img2_l5_rodar_agora",
-   "estado": "publicado"
-  },
   {
    "horario": "2026-12-06 21:00",
    "tipo": "reel",

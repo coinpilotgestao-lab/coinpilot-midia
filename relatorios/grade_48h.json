@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-06T16:02:22.958Z",
+ "quando": "2026-12-06T17:05:20.561Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-06": {
@@ -99,6 +99,12 @@
    "horario": "2026-12-08 11:00",
    "tipo": "reel",
    "item": "2026-12-08_reel3_r34_metas_2027",
+   "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-08 13:15",
+   "tipo": "reel",
+   "item": "2026-12-08_reel1_r36_verdade_ou_mito",
    "estado": "aprovado"
   }
  ]

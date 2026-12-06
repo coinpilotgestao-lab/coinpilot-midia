@@ -1831,7 +1831,7 @@
      "Agora, licença, que o sofá me chama. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V21",
    "buffer_id": "6b135685440ea31429451220",
@@ -1842,7 +1842,9 @@
     "data": "2026-12-06T20:15:00.000Z",
     "buffer_id": "6b136d08eaa13026b62c2a3b",
     "agendado_em": "2026-12-05T01:46:49.062Z"
-   }
+   },
+   "publicado_em": "2026-12-06T20:12:03.960Z",
+   "link": "https://www.instagram.com/reel/DgnnFbUTm7F/"
   },
   {
    "id": "2026-12-06_img2_pergunta_horario",
@@ -2208,9 +2210,12 @@
      "Vai viajar? Leia antes."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "I17"
+   "codigo": "I17",
+   "buffer_id": "6b15c19353f3e69d92ea4a36",
+   "chave": "0d5a8b4b8334dfee",
+   "agendado_em": "2026-12-06T20:12:03.798Z"
   },
   {
    "id": "2026-12-08_reel3_r34_metas_2027",

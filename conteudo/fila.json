@@ -1883,7 +1883,7 @@
      "Chegou do treino? Rodar agora."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I14",
    "versao": 2,
@@ -1895,7 +1895,9 @@
     "data": "2026-12-06T22:15:00.000Z",
     "buffer_id": "6b1410f6d6128a66aca89b25",
     "agendado_em": "2026-12-05T13:26:14.233Z"
-   }
+   },
+   "publicado_em": "2026-12-06T22:04:03.068Z",
+   "link": "https://www.instagram.com/p/Dgn0wMiiarz/"
   },
   {
    "id": "2026-12-06_reel2_instalar",
@@ -2251,9 +2253,12 @@
      "Uma meta a menos pro ano que vem. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V29"
+   "codigo": "V29",
+   "buffer_id": "6b15dbd2083dff6f3f79cfdc",
+   "chave": "12fff85b7cd28a73",
+   "agendado_em": "2026-12-06T22:04:02.762Z"
   },
   {
    "id": "2026-12-08_reel1_r36_verdade_ou_mito",

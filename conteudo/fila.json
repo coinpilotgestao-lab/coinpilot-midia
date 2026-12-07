@@ -2136,7 +2136,7 @@
      "Valeu, Papai Noel! coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V28",
    "buffer_id": "6b1561211c202fc1dc8d8533",
@@ -2147,7 +2147,9 @@
     "data": "2026-12-07T20:15:00.000Z",
     "buffer_id": "6b156122b4760ec00e813dc4",
     "agendado_em": "2026-12-06T13:20:34.180Z"
-   }
+   },
+   "publicado_em": "2026-12-07T19:45:05.401Z",
+   "link": "https://www.instagram.com/reel/DgqL6uezH5t/"
   },
   {
    "id": "2026-12-07_img2_semana_resumo",

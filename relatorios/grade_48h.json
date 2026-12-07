@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-07T19:45:06.342Z",
+ "quando": "2026-12-07T21:16:28.010Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-07": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-07 16:30",
-   "tipo": "reel",
-   "item": "2026-12-07_reel4_r37_carta_papai_noel",
-   "estado": "publicado"
-  },
   {
    "horario": "2026-12-07 18:30",
    "tipo": "imagem",

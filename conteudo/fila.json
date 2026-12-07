@@ -2036,18 +2036,22 @@
      "A segunda continua difícil. As moedas, não. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V26",
    "buffer_id": "6b1470091c202fc1dc1d4a86",
    "chave": "3365dccbdbd07268",
    "agendado_em": "2026-12-05T20:11:53.492Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-07T14:45:00.000Z",
     "buffer_id": "6b147c4f917a597feb5ac1b2",
-    "agendado_em": "2026-12-05T21:04:15.185Z"
-   }
+    "agendado_em": "2026-12-05T21:04:15.185Z",
+    "publicado_em": "2026-12-07T15:27:18.597Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7716573607501057281"
+   },
+   "publicado_em": "2026-12-07T15:27:17.472Z",
+   "link": "https://www.instagram.com/reel/DgpmdypKKfa/"
   },
   {
    "id": "2026-12-07_reel1_fim_de_semana",
@@ -2375,9 +2379,18 @@
      "Metas pra 2027."
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "I18"
+   "codigo": "I18",
+   "buffer_id": "6b16d05547b9bc0d1dd296b1",
+   "chave": "78dc5870e24c02ac",
+   "agendado_em": "2026-12-07T15:27:17.259Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-08T22:15:00.000Z",
+    "buffer_id": "6b16d05647b9bc0d1dd2999a",
+    "agendado_em": "2026-12-07T15:27:18.456Z"
+   }
   }
  ]
 }

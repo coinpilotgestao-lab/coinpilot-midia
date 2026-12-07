@@ -1993,18 +1993,22 @@
      "Segunda começou. As moedas também."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I15",
    "buffer_id": "6b1444ceb72dcf877c5103d6",
    "chave": "8bb043cd839a5de3",
    "agendado_em": "2026-12-05T17:07:26.877Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-07T12:45:00.000Z",
     "buffer_id": "6b1444cfa0f36ef161fa1bae",
-    "agendado_em": "2026-12-05T17:07:27.855Z"
-   }
+    "agendado_em": "2026-12-05T17:07:27.855Z",
+    "publicado_em": "2026-12-07T13:41:42.981Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7716542321478733077"
+   },
+   "publicado_em": "2026-12-07T13:41:41.635Z",
+   "link": "https://www.instagram.com/p/DgpYs72lP_U/"
   },
   {
    "id": "2026-12-07_reel3_r32_segunda_feira",
@@ -2337,9 +2341,18 @@
      "Agora sim: boas férias! coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V31"
+   "codigo": "V31",
+   "buffer_id": "6b16b7958eac4f3b92f0386e",
+   "chave": "a936f8406132e2c4",
+   "agendado_em": "2026-12-07T13:41:41.383Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-08T20:15:00.000Z",
+    "buffer_id": "6b16b796a69bda72a9d176af",
+    "agendado_em": "2026-12-07T13:41:42.814Z"
+   }
   },
   {
    "id": "2026-12-08_img2_l6_metas_2027",

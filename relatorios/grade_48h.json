@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-06T23:59:12.768Z",
+ "quando": "2026-12-07T01:40:05.449Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-06": {
@@ -29,12 +29,6 @@
  },
  "aguardando_aprovacao": [],
  "slots": [
-  {
-   "horario": "2026-12-06 21:00",
-   "tipo": "reel",
-   "item": "2026-12-06_reel2_r27_tres_coisas_nunca",
-   "estado": "agendado"
-  },
   {
    "horario": "2026-12-07 09:00",
    "tipo": "imagem",
@@ -87,7 +81,7 @@
    "horario": "2026-12-08 13:15",
    "tipo": "reel",
    "item": "2026-12-08_reel1_r36_verdade_ou_mito",
-   "estado": "aprovado"
+   "estado": "agendado"
   },
   {
    "horario": "2026-12-08 16:30",
@@ -100,6 +94,12 @@
    "tipo": "imagem",
    "item": "2026-12-08_img2_l6_metas_2027",
    "estado": "aprovado"
+  },
+  {
+   "horario": "2026-12-08 21:00",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
   }
  ]
 }

@@ -1941,18 +1941,22 @@
      "Eu cuido da rotina. A decisão é sempre sua. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V23",
    "buffer_id": "6b14270713cbf22499fb01e2",
    "chave": "06a2a53f5a128920",
    "agendado_em": "2026-12-05T15:00:26.151Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-07T00:45:00.000Z",
     "buffer_id": "6b14270da0f36ef161e97627",
-    "agendado_em": "2026-12-05T15:00:29.469Z"
-   }
+    "agendado_em": "2026-12-05T15:00:29.469Z",
+    "publicado_em": "2026-12-07T01:40:05.247Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7716356704857771270"
+   },
+   "publicado_em": "2026-12-07T01:40:03.813Z",
+   "link": "https://www.instagram.com/reel/DgoGGTEO-XN/"
   },
   {
    "id": "2026-12-07_img1_moedas_complementares",
@@ -2294,9 +2298,18 @@
      "Quer mais uma rodada? Manda a sua pergunta. coinpilot.com.br"
     ]
    },
-   "estado": "aprovado",
+   "estado": "agendado",
    "linha": "direcao_criativa_v2",
-   "codigo": "V30"
+   "codigo": "V30",
+   "buffer_id": "6b160e731a952c2c383a7448",
+   "chave": "e9cd4cee3c9d9495",
+   "agendado_em": "2026-12-07T01:40:03.575Z",
+   "tiktok": {
+    "estado": "agendado",
+    "data": "2026-12-08T17:00:00.000Z",
+    "buffer_id": "6b160e7433eb5c4cdc5de6ed",
+    "agendado_em": "2026-12-07T01:40:05.049Z"
+   }
   },
   {
    "id": "2026-12-08_reel4_r35_antes_de_viajar",

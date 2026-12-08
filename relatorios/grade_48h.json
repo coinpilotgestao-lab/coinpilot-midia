@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T14:33:45.381Z",
+ "quando": "2026-12-08T16:26:29.079Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-08": {
@@ -32,16 +32,10 @@
  ],
  "slots": [
   {
-   "horario": "2026-12-08 11:00",
-   "tipo": "reel",
-   "item": "2026-12-08_reel3_r34_metas_2027",
-   "estado": "publicado"
-  },
-  {
    "horario": "2026-12-08 13:15",
    "tipo": "reel",
    "item": "2026-12-08_reel1_r36_verdade_ou_mito",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-08 16:30",
@@ -105,6 +99,12 @@
   },
   {
    "horario": "2026-12-10 11:00",
+   "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-10 13:15",
    "tipo": "reel",
    "item": null,
    "estado": "VAZIO"

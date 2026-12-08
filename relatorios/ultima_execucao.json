@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T22:13:57.667Z",
+ "quando": "2026-12-08T23:19:54.100Z",
  "teste": false,
  "modo": "automatica",
  "auto_aprovados": 0,
@@ -8,7 +8,7 @@
  "naFila": 0,
  "tiktok": {
   "criados": 0,
-  "na_fila": 1,
+  "na_fila": 0,
   "atraso_min": 45
  },
  "alertas": [],

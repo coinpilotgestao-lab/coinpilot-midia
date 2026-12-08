@@ -2415,10 +2415,12 @@
    "chave": "78dc5870e24c02ac",
    "agendado_em": "2026-12-07T15:27:17.259Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-08T22:15:00.000Z",
     "buffer_id": "6b16d05647b9bc0d1dd2999a",
-    "agendado_em": "2026-12-07T15:27:18.456Z"
+    "agendado_em": "2026-12-07T15:27:18.456Z",
+    "publicado_em": "2026-12-08T23:19:54.085Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7717060254202187026"
    },
    "publicado_em": "2026-12-08T22:13:57.181Z",
    "link": "https://www.instagram.com/p/Dgs-Xx_mPAu/"

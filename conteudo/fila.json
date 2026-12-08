@@ -2248,10 +2248,12 @@
    "chave": "0d5a8b4b8334dfee",
    "agendado_em": "2026-12-06T20:12:03.798Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-08T12:45:00.000Z",
     "buffer_id": "6b15ce4447f48793951e216a",
-    "agendado_em": "2026-12-06T21:06:13.174Z"
+    "agendado_em": "2026-12-06T21:06:13.174Z",
+    "publicado_em": "2026-12-08T14:33:45.370Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7716913414798331154"
    },
    "publicado_em": "2026-12-08T12:24:44.767Z",
    "link": "https://www.instagram.com/p/Dgr9hFdm0hS/"
@@ -2282,7 +2284,7 @@
      "Uma meta a menos pro ano que vem. coinpilot.com.br"
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "V29",
    "buffer_id": "6b15dbd2083dff6f3f79cfdc",
@@ -2293,7 +2295,9 @@
     "data": "2026-12-08T14:45:00.000Z",
     "buffer_id": "6b15e96aae5ec0475a739708",
     "agendado_em": "2026-12-06T23:02:03.911Z"
-   }
+   },
+   "publicado_em": "2026-12-08T14:33:44.957Z",
+   "link": "https://www.instagram.com/reel/DgsLNqkx8G2/"
   },
   {
    "id": "2026-12-08_reel1_r36_verdade_ou_mito",

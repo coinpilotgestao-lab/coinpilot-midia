@@ -1,14 +1,14 @@
 {
- "quando": "2026-12-08T12:24:45.207Z",
+ "quando": "2026-12-08T14:33:45.382Z",
  "teste": false,
  "modo": "automatica",
  "auto_aprovados": 0,
  "criados": 0,
  "removidos_sem_aprovacao": 0,
- "naFila": 4,
+ "naFila": 3,
  "tiktok": {
   "criados": 0,
-  "na_fila": 5,
+  "na_fila": 4,
   "atraso_min": 45
  },
  "alertas": [],

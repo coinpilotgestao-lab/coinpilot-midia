@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T12:24:45.206Z",
+ "quando": "2026-12-08T14:33:45.381Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-08": {
@@ -32,16 +32,10 @@
  ],
  "slots": [
   {
-   "horario": "2026-12-08 09:00",
-   "tipo": "imagem",
-   "item": "2026-12-08_img1_l6_antes_de_viajar",
-   "estado": "publicado"
-  },
-  {
    "horario": "2026-12-08 11:00",
    "tipo": "reel",
    "item": "2026-12-08_reel3_r34_metas_2027",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-08 13:15",
@@ -106,6 +100,12 @@
   {
    "horario": "2026-12-10 09:00",
    "tipo": "imagem",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-10 11:00",
+   "tipo": "reel",
    "item": null,
    "estado": "VAZIO"
   }

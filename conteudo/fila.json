@@ -2334,10 +2334,12 @@
    "chave": "e9cd4cee3c9d9495",
    "agendado_em": "2026-12-07T01:40:03.575Z",
    "tiktok": {
-    "estado": "agendado",
+    "estado": "publicado",
     "data": "2026-12-08T17:00:00.000Z",
     "buffer_id": "6b160e7433eb5c4cdc5de6ed",
-    "agendado_em": "2026-12-07T01:40:05.049Z"
+    "agendado_em": "2026-12-07T01:40:05.049Z",
+    "publicado_em": "2026-12-08T18:07:45.464Z",
+    "link": "https://tiktok.com/@coinpilotbr/video/7716980234054094132"
    },
    "publicado_em": "2026-12-08T16:26:28.643Z",
    "link": "https://www.instagram.com/reel/DgsaQVpBNA8/"

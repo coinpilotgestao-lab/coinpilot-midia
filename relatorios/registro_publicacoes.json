@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T09:30:26.825Z",
+ "quando": "2026-12-08T10:01:13.729Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -212,13 +212,6 @@
    "link": "https://www.instagram.com/p/DgqZkx8CXuH/"
   }
  ],
- "perdidos": [
-  {
-   "id": "2026-12-05_reel2_r38_como_usar",
-   "tipo": "reel",
-   "horario": "2026-12-05 21:00",
-   "motivo": "cita AliExpress"
-  }
- ],
+ "perdidos": [],
  "reagendados": []
 }

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T01:38:53.905Z",
+ "quando": "2026-12-08T03:19:08.322Z",
  "teste": false,
  "modo": "automatica",
  "auto_aprovados": 0,
@@ -11,6 +11,10 @@
   "na_fila": 5,
   "atraso_min": 45
  },
- "alertas": [],
- "avisos": []
+ "alertas": [
+  "falta de conteúdo: 2026-12-09: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+ ],
+ "avisos": [
+  "2026-12-09: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+ ]
 }

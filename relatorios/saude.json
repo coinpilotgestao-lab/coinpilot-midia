@@ -1,8 +1,15 @@
 {
- "quando": "2026-12-08T01:38:53.154Z",
- "status": "ok",
+ "quando": "2026-12-08T03:19:07.281Z",
+ "status": "aviso",
  "erro_execucao": null,
- "problemas": [],
- "avisos": [],
+ "problemas": [
+  {
+   "tipo": "sem_conteudo",
+   "msg": "falta de conteúdo: 2026-12-09: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+  }
+ ],
+ "avisos": [
+  "2026-12-09: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+ ],
  "emails_nesta_execucao": []
 }

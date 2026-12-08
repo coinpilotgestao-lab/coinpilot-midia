@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T11:17:22.132Z",
+ "quando": "2026-12-08T12:24:45.206Z",
  "publicados": [
   {
    "id": "teste-story-dica-checkin",
@@ -210,6 +210,12 @@
    "tipo": "post",
    "horario": "2026-12-07 18:30",
    "link": "https://www.instagram.com/p/DgqZkx8CXuH/"
+  },
+  {
+   "id": "2026-12-08_img1_l6_antes_de_viajar",
+   "tipo": "post",
+   "horario": "2026-12-08 09:00",
+   "link": "https://www.instagram.com/p/Dgr9hFdm0hS/"
   }
  ],
  "perdidos": [],

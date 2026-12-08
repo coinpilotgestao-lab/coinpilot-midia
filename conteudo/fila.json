@@ -2241,7 +2241,7 @@
      "Vai viajar? Leia antes."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I17",
    "buffer_id": "6b15c19353f3e69d92ea4a36",
@@ -2252,7 +2252,9 @@
     "data": "2026-12-08T12:45:00.000Z",
     "buffer_id": "6b15ce4447f48793951e216a",
     "agendado_em": "2026-12-06T21:06:13.174Z"
-   }
+   },
+   "publicado_em": "2026-12-08T12:24:44.767Z",
+   "link": "https://www.instagram.com/p/Dgr9hFdm0hS/"
   },
   {
    "id": "2026-12-08_reel3_r34_metas_2027",

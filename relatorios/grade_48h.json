@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T21:09:32.958Z",
+ "quando": "2026-12-08T22:13:57.666Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-08": {
@@ -35,7 +35,7 @@
    "horario": "2026-12-08 18:30",
    "tipo": "imagem",
    "item": "2026-12-08_img2_l6_metas_2027",
-   "estado": "agendado"
+   "estado": "publicado"
   },
   {
    "horario": "2026-12-08 21:00",
@@ -100,6 +100,12 @@
   {
    "horario": "2026-12-10 16:30",
    "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-10 18:30",
+   "tipo": "imagem",
    "item": null,
    "estado": "VAZIO"
   }

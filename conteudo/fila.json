@@ -2408,7 +2408,7 @@
      "Metas pra 2027."
     ]
    },
-   "estado": "agendado",
+   "estado": "publicado",
    "linha": "direcao_criativa_v2",
    "codigo": "I18",
    "buffer_id": "6b16d05547b9bc0d1dd296b1",
@@ -2419,7 +2419,9 @@
     "data": "2026-12-08T22:15:00.000Z",
     "buffer_id": "6b16d05647b9bc0d1dd2999a",
     "agendado_em": "2026-12-07T15:27:18.456Z"
-   }
+   },
+   "publicado_em": "2026-12-08T22:13:57.181Z",
+   "link": "https://www.instagram.com/p/Dgs-Xx_mPAu/"
   }
  ]
 }

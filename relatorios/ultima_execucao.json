@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-11T00:23:27.717Z",
+ "quando": "2026-12-11T03:00:21.372Z",
  "teste": false,
  "modo": "automatica",
  "auto_aprovados": 0,
@@ -11,9 +11,11 @@
   "na_fila": 0,
   "atraso_min": 45
  },
- "alertas": [],
+ "alertas": [
+  "falta de conteúdo: 2026-12-12: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+ ],
  "avisos": [
-  "2026-12-10: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
-  "2026-12-11: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
+  "2026-12-11: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
+  "2026-12-12: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
  ]
 }

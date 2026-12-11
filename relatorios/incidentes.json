@@ -1,5 +1,14 @@
 {
- "ativos": {},
+ "ativos": {
+  "sem_conteudo|falta de conteúdo: 2026-12-12: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)": {
+   "tipo": "sem_conteudo",
+   "msg": "falta de conteúdo: 2026-12-12: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
+   "primeira": "2026-12-11T03:00:20.340Z",
+   "ultima": "2026-12-11T03:00:20.340Z",
+   "seguidas": 1,
+   "avisado_em": null
+  }
+ },
  "historico": [
   {
    "tipo": "sem_conteudo",

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-11T22:25:51.401Z",
+ "quando": "2026-12-12T00:17:33.568Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-11": {
@@ -31,12 +31,6 @@
   "2026-12-05_reel2_r38_como_usar"
  ],
  "slots": [
-  {
-   "horario": "2026-12-11 18:30",
-   "tipo": "imagem",
-   "item": null,
-   "estado": "VAZIO"
-  },
   {
    "horario": "2026-12-11 21:00",
    "tipo": "reel",
@@ -106,6 +100,12 @@
   {
    "horario": "2026-12-13 18:30",
    "tipo": "imagem",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-13 21:00",
+   "tipo": "reel",
    "item": null,
    "estado": "VAZIO"
   }

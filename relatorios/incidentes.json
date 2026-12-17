@@ -1,14 +1,5 @@
 {
- "ativos": {
-  "sem_conteudo|falta de conteúdo: 2026-12-18: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)": {
-   "tipo": "sem_conteudo",
-   "msg": "falta de conteúdo: 2026-12-18: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
-   "primeira": "2026-12-17T03:56:38.868Z",
-   "ultima": "2026-12-17T03:56:38.868Z",
-   "seguidas": 1,
-   "avisado_em": null
-  }
- },
+ "ativos": {},
  "historico": [
   {
    "tipo": "sem_conteudo",
@@ -243,6 +234,15 @@
    "seguidas": 1,
    "avisado_em": null,
    "resolvido_em": "2026-12-16T04:57:58.323Z"
+  },
+  {
+   "tipo": "sem_conteudo",
+   "msg": "falta de conteúdo: 2026-12-18: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
+   "primeira": "2026-12-17T03:56:38.868Z",
+   "ultima": "2026-12-17T03:56:38.868Z",
+   "seguidas": 1,
+   "avisado_em": null,
+   "resolvido_em": "2026-12-17T04:59:50.667Z"
   }
  ]
 }

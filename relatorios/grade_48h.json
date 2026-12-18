@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-18T20:52:42.668Z",
+ "quando": "2026-12-18T21:50:22.892Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-18": {
@@ -100,6 +100,12 @@
   {
    "horario": "2026-12-20 16:30",
    "tipo": "reel",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2026-12-20 18:30",
+   "tipo": "imagem",
    "item": null,
    "estado": "VAZIO"
   }

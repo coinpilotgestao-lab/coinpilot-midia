@@ -1,5 +1,14 @@
 {
- "ativos": {},
+ "ativos": {
+  "tecnica|Buffer: An unexpected error occurred": {
+   "tipo": "tecnica",
+   "msg": "Buffer: An unexpected error occurred",
+   "primeira": "2026-12-21T16:00:25.572Z",
+   "ultima": "2026-12-21T16:00:25.572Z",
+   "seguidas": 1,
+   "avisado_em": null
+  }
+ },
  "historico": [
   {
    "tipo": "sem_conteudo",

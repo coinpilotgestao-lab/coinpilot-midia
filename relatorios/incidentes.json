@@ -1,14 +1,5 @@
 {
- "ativos": {
-  "tecnica|Buffer: An unexpected error occurred": {
-   "tipo": "tecnica",
-   "msg": "Buffer: An unexpected error occurred",
-   "primeira": "2026-12-21T16:00:25.572Z",
-   "ultima": "2026-12-21T16:00:25.572Z",
-   "seguidas": 1,
-   "avisado_em": null
-  }
- },
+ "ativos": {},
  "historico": [
   {
    "tipo": "sem_conteudo",
@@ -288,6 +279,15 @@
    "seguidas": 1,
    "avisado_em": null,
    "resolvido_em": "2026-12-21T04:11:15.158Z"
+  },
+  {
+   "tipo": "tecnica",
+   "msg": "Buffer: An unexpected error occurred",
+   "primeira": "2026-12-21T16:00:25.572Z",
+   "ultima": "2026-12-21T16:00:25.572Z",
+   "seguidas": 1,
+   "avisado_em": null,
+   "resolvido_em": "2026-12-21T17:00:28.390Z"
   }
  ]
 }

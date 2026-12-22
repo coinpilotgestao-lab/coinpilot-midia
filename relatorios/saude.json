@@ -1,13 +1,8 @@
 {
- "quando": "2026-12-22T03:05:09.917Z",
+ "quando": "2026-12-22T04:03:44.053Z",
  "status": "aviso",
  "erro_execucao": null,
- "problemas": [
-  {
-   "tipo": "sem_conteudo",
-   "msg": "falta de conteúdo: 2026-12-23: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
-  }
- ],
+ "problemas": [],
  "avisos": [
   "2026-12-22: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
   "2026-12-23: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"

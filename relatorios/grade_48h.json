@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-23T21:54:26.119Z",
+ "quando": "2026-12-23T22:54:33.925Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
   "2026-12-23": {
@@ -31,12 +31,6 @@
   "2026-12-05_reel2_r38_como_usar"
  ],
  "slots": [
-  {
-   "horario": "2026-12-23 18:30",
-   "tipo": "imagem",
-   "item": null,
-   "estado": "VAZIO"
-  },
   {
    "horario": "2026-12-23 21:00",
    "tipo": "reel",

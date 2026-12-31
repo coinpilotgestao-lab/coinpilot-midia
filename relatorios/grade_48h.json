@@ -1,15 +1,7 @@
 {
- "quando": "2026-12-30T23:41:31.789Z",
+ "quando": "2026-12-31T06:36:28.666Z",
  "fuso": "Brasília (UTC-3)",
  "por_dia": {
-  "2026-12-30": {
-   "reel": 0,
-   "imagem": 0,
-   "meta": {
-    "reel": 3,
-    "imagem": 2
-   }
-  },
   "2026-12-31": {
    "reel": 0,
    "imagem": 0,
@@ -25,18 +17,20 @@
     "reel": 3,
     "imagem": 2
    }
+  },
+  "2027-01-02": {
+   "reel": 0,
+   "imagem": 0,
+   "meta": {
+    "reel": 3,
+    "imagem": 2
+   }
   }
  },
  "aguardando_aprovacao": [
   "2026-12-05_reel2_r38_como_usar"
  ],
  "slots": [
-  {
-   "horario": "2026-12-30 21:00",
-   "tipo": "reel",
-   "item": null,
-   "estado": "VAZIO"
-  },
   {
    "horario": "2026-12-31 09:00",
    "tipo": "imagem",
@@ -100,6 +94,12 @@
   {
    "horario": "2027-01-01 18:30",
    "tipo": "imagem",
+   "item": null,
+   "estado": "VAZIO"
+  },
+  {
+   "horario": "2027-01-01 21:00",
+   "tipo": "reel",
    "item": null,
    "estado": "VAZIO"
   }

@@ -1,7 +1,7 @@
 {
- "quando": "2027-01-01T18:55:41.011Z",
+ "quando": "2027-01-01T22:25:07.647Z",
  "teste": false,
- "modo": "automatica",
+ "modo": "pausado",
  "auto_aprovados": 0,
  "criados": 0,
  "removidos_sem_aprovacao": 0,
@@ -13,6 +13,7 @@
  },
  "alertas": [],
  "avisos": [
+  "PUBLICAÇÕES PAUSADAS: CoinPilot saiu de venda (Donelli, chat 01/01/2027): nada mais é publicado",
   "2027-01-01: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)",
   "2027-01-02: faltam 3 Reel(s) e 2 imagem(ns) aprovados para a meta (0 Reel, 0 imagem)"
  ]
